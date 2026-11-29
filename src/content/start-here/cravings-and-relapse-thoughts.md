@@ -122,10 +122,10 @@ break autopilot and change your physical state right now:
   take a steep walk. When you are breathing hard, you have less mental
   room to argue with yourself.
 - **Occupy your hands and eyes together.** Your brain feeds a craving
-  with mental pictures of buying and dosing. Play a fast puzzle or
-  driving game like Tetris, or take a shower and shave. Skip scrolling
-  your phone or zoning out in front of TV, which leaves the imagery loop
-  wide open.
+  with mental pictures of buying and dosing. Play a fast puzzle game
+  like Tetris, fire up GTA VI, or take a shower and shave. Skip
+  scrolling your phone or zoning out in front of TV, which leaves the
+  imagery loop wide open.
 - **Play the tape to tomorrow morning.** 7-OH wears off within a few
   hours. Open your phone notes and write five blunt lines covering the
   crash tonight, the pull to redose before bed, morning withdrawal
