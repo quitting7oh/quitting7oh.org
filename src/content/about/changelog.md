@@ -16,31 +16,26 @@ This page tracks substantive changes to the site: new pages, rewrites, layout wo
 
 ## 2026-11-28
 
-### Practical craving playbook and analysis tools
+### Practical craving playbook
 
 - Expanded [Thinking About Using? (The Fuck Its)](/start-here/cravings-and-relapse-thoughts)
-  with a top-of-page **Quick things to do right now** menu (split by at
-  work, in the car, and at home) and three craving windows: acute spikes (15 to 45 minutes), extended cravings (hours to
-  a weekend), and cravings that persist for days or weeks.
-- Added concrete behavioral and logistical moves tailored to 7-OH and
-  kratom access, including leaving smoke-shop parking lots, shutting off
-  vendor promo texts, freezing cards or handing off keys for a weekend,
-  outlasting shop closing hours, borrowing another person's schedule,
-  stacking meetings via `/next-kratom-support-meeting`,
-  `/resources/meeting-schedules`, and `/virtual-na-meetings-now`, and
-  redirecting smoke-shop money.
-- Added a dedicated section for days- or weeks-long cravings covering a
-  six-point baseline audit (sleep debt, anhedonia, intermittent slips,
-  daily cues, caffeine overload, and underlying conditions), cue
-  cleanup, a fixed daily floor, and prescriber or structured-support
-  escalation.
-- Added a two-part craving analysis section: a 60-second in-the-moment
-  check and a 3-minute post-wave debrief to spot recurring triggers and
-  build upstream fixes.
-- Ran a stop-slop cleanup across the page, trimmed the top crisis block
-  to a single link to `/resources/crisis-hotlines`, updated the meta
-  description to remove the leftover "post-abstinence tolerance"
-  phrasing, and added a voice-memo prompt under "Save this page."
+  from a mostly mindset page into a set of things to do. A new **While
+  you wait for a reply** list follows the text-someone step, grouped by
+  at work, in the car, at home, and anywhere, and covers the 7-OH
+  specifics: leaving a smoke-shop parking lot, flushing a backup stash,
+  logging out of vendor sites, the lunch-break car and the 2 p.m. slump.
+- Tightened **When ten minutes isn't enough** for cravings that last
+  hours or a weekend (taking money and keys off the table, shop closing
+  times, borrowing someone else's day, stacked meetings) and added
+  **Cravings that last days or weeks**, which looks for what is feeding
+  a long craving (sleep, flat mood, use outside a plan, cues, caffeine,
+  untreated pain or ADHD) and when to bring in a prescriber.
+- Added the pitch-and-job questions to **Naming the feeling**, a
+  four-line **After a wave** debrief, and linked 988 and SAMHSA in the
+  reach-out ladder. The top crisis block is now a single link to
+  `/resources/crisis-hotlines`.
+- Kept the page's original wording everywhere it was not adding new
+  material.
 
 ## 2026-11-21
 
