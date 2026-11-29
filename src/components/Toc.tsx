@@ -1,26 +1,10 @@
 import * as React from 'react';
 import type { MarkdownHeading } from 'astro';
 import { cn } from '~/lib/utils';
+import { activeHeadingId } from '~/lib/active-heading';
 
 interface Props {
   headings: MarkdownHeading[];
-}
-
-function readingLine(): number {
-  const offset = Number.parseFloat(
-    window.getComputedStyle(document.documentElement).scrollPaddingTop,
-  );
-  const anchorLine = Number.isFinite(offset) ? offset + 1 : 105;
-
-  // Near the end of a page, later headings cannot always reach the normal
-  // anchor line. Pull the reading line down gradually so short final sections
-  // still receive an active state before the reader hits the absolute bottom.
-  const remaining = Math.max(
-    0,
-    document.documentElement.scrollHeight - window.innerHeight - window.scrollY,
-  );
-  const pullRange = Math.min(220, window.innerHeight * 0.24);
-  return anchorLine + Math.max(0, pullRange - remaining);
 }
 
 export function useActiveSlug(slugs: string[]): string | null {
@@ -36,25 +20,7 @@ export function useActiveSlug(slugs: string[]): string | null {
     let frame = 0;
     const update = () => {
       frame = 0;
-      // At the very bottom of the page, the last section is the one
-      // being read even if its heading never reaches the reading line.
-      const atBottom =
-        window.innerHeight + window.scrollY >=
-        document.documentElement.scrollHeight - 2;
-      if (atBottom) {
-        setActive(targets[targets.length - 1].id);
-        return;
-      }
-      const line = readingLine();
-      let current: string | null = null;
-      for (const el of targets) {
-        if (el.getBoundingClientRect().top <= line) {
-          current = el.id;
-        } else {
-          break;
-        }
-      }
-      setActive(current);
+      setActive(activeHeadingId(targets));
     };
     const schedule = () => {
       if (!frame) frame = window.requestAnimationFrame(update);

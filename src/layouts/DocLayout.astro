@@ -46,6 +46,13 @@ const updatedStr = lastUpdated
     })
   : undefined;
 
+// The sections the URL hash follows while reading: the same H2/H3 set the
+// table of contents lists.
+const sectionSlugs = headings
+  .filter((h) => h.depth >= 2 && h.depth <= 3)
+  .map((h) => h.slug)
+  .join(' ');
+
 const sidebarCategories = await getSidebarCategories();
 const currentPath = routePath(Astro.url.pathname);
 const { prev, next } = await getPrevNext(currentPath);
@@ -107,7 +114,10 @@ const structuredData = [
       <div class:list={['grid min-w-0', !wide && 'xl:grid-cols-[minmax(0,1fr)_15rem]']}>
         <div class="min-w-0 px-4 py-7 sm:px-8 sm:py-8 lg:px-10 lg:py-9">
           <div class:list={['mx-auto min-w-0', wide ? 'max-w-6xl' : 'max-w-[50rem]']}>
-            <article class:list={['prose-recovery dark:prose-invert', wide && 'prose-wide']}>
+            <article
+              class:list={['prose-recovery dark:prose-invert', wide && 'prose-wide']}
+              data-section-slugs={sectionSlugs}
+            >
               <slot />
             </article>
 
@@ -173,6 +183,7 @@ const structuredData = [
     if (!heading) return;
 
     event.preventDefault();
+    window.dispatchEvent(new Event('section-navigation'));
     if (window.location.hash === hash) {
       history.replaceState(null, '', hash);
     } else {
@@ -300,4 +311,81 @@ const structuredData = [
 
   window.addEventListener('hashchange', stabilizeHeadingHash);
   stabilizeHeadingHash();
+</script>
+
+<script>
+  import { activeHeadingId } from '~/lib/active-heading';
+
+  // Keep the URL hash on the section being read, so a refresh or a copied
+  // address bar returns the reader to where they were. replaceState keeps
+  // this out of history: Back still goes to the previous page or clicked
+  // anchor, not to every section scrolled past.
+  //
+  // Only reader-driven scrolling writes the hash. Scrolls the page makes on
+  // its own (a clicked TOC link, back/forward, the initial hash alignment)
+  // already put the hash they want in the URL, and near the bottom of a page
+  // the scroll-spy can name a later section than the one that was asked for.
+  const article = document.querySelector('article[data-section-slugs]');
+  const targets = (article?.getAttribute('data-section-slugs') ?? '')
+    .split(' ')
+    .filter(Boolean)
+    .map((slug) => document.getElementById(slug))
+    .filter((el): el is HTMLElement => el !== null);
+
+  if (targets.length > 0) {
+    let pageDriven = window.location.hash !== '';
+    let settleTimer = 0;
+
+    const currentHashId = () => {
+      try {
+        return decodeURIComponent(window.location.hash.slice(1));
+      } catch {
+        return window.location.hash.slice(1);
+      }
+    };
+
+    const sync = () => {
+      settleTimer = 0;
+      if (pageDriven) {
+        pageDriven = false;
+        return;
+      }
+      const id = activeHeadingId(targets);
+      if ((id ?? '') === currentHashId()) return;
+      const { pathname, search } = window.location;
+      history.replaceState(
+        history.state,
+        '',
+        id ? `${pathname}${search}#${encodeURIComponent(id)}` : `${pathname}${search}`,
+      );
+    };
+
+    const readerInput = () => {
+      pageDriven = false;
+    };
+    const markPageDriven = () => {
+      pageDriven = true;
+    };
+
+    // Input events fire before the scroll they cause, and a TOC click's
+    // pointerdown lands before its click, so the click can still claim the
+    // scroll that follows.
+    window.addEventListener('wheel', readerInput, { passive: true });
+    window.addEventListener('touchstart', readerInput, { passive: true });
+    window.addEventListener('pointerdown', readerInput, { passive: true });
+    window.addEventListener('keydown', readerInput);
+    window.addEventListener('section-navigation', markPageDriven);
+    window.addEventListener('hashchange', markPageDriven);
+
+    // Write once the scroll settles: one update per stop instead of one per
+    // frame, which also stays under Safari's replaceState rate limit.
+    window.addEventListener(
+      'scroll',
+      () => {
+        window.clearTimeout(settleTimer);
+        settleTimer = window.setTimeout(sync, 200);
+      },
+      { passive: true },
+    );
+  }
 </script>
