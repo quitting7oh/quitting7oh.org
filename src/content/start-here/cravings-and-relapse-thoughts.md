@@ -47,7 +47,7 @@ Pick one before you decide whether to read the rest of this page.
 ### At home
 
 - Take a hot shower and end with 30 seconds of cold water.
-- Freeze your card in your banking app for the night, or hand your keys and wallet to someone else.
+- Freeze your card in your banking app for the rest of the day, or hand your keys and wallet to someone else.
 - Do push-ups to failure, climb stairs, or take a fast walk around the block.
 - Start something that uses both hands: a game like Tetris or GTA VI, cooking dinner, or scrubbing the kitchen.
 
@@ -137,11 +137,11 @@ break autopilot and change your physical state right now:
   like Tetris, fire up GTA VI, or take a shower and shave. Skip
   scrolling your phone or zoning out in front of TV, which leaves the
   imagery loop wide open.
-- **Write out the rest of the night.** Your brain pictures the first
+- **Write out the next 24 hours.** Your brain pictures the first
   twenty minutes after dosing and cuts off the rest. Open your phone
   notes and write down what comes after: the crash a few hours later
-  when 7-OH wears off, wanting another dose before bed, waking up with
-  withdrawal symptoms back, and checking your bank balance tomorrow.
+  when 7-OH wears off, wanting a redose, waking up tomorrow with
+  withdrawal symptoms back, and checking your bank balance.
 - **Pull up your own proof.** Read the notes you wrote during acute
   withdrawal, look at what you were spending at the smoke shop, or play
   back a voice memo you recorded when you quit. Hearing your own reasons
@@ -160,10 +160,10 @@ removing options, borrowing structure, and outlasting the window:
   message you later sounding casual or saying I changed my mind, push
   back and remind me what I said right now."*
 - **Lock down money, keys, and location for the window.** Freeze your
-  card in your banking app until morning. Hand cash, cards, or keys to
-  a partner or friend for the weekend, or turn on location sharing with
-  someone who knows you are quitting so a detour to a shop stays
-  visible.
+  card in your banking app for the rest of the day. Hand cash, cards, or
+  keys to a partner or friend for the weekend, or turn on location
+  sharing with someone who knows you are quitting so a detour to a shop
+  stays visible.
 - **Outlast the closing clock.** Smoke shops lock their doors at set
   hours, and online vendors have shipping cutoffs. Name the exact time
   your nearest shop closes and hold until that hour; half the pressure
@@ -173,7 +173,8 @@ removing options, borrowing structure, and outlasting the window:
 - **Borrow someone else's day.** Attach yourself to another person's
   plans so you do not have to manufacture momentum on your own. Have
   dinner at family's house, run errands with a friend, or sit on a long
-  phone call or Discord voice channel while you get through the evening.
+  phone call or Discord voice channel while you get through the next few
+  hours.
 - **Spend two to four hours in a no-access venue.** Sit in a movie
   theater with your phone off, hike a trail away from strip malls, spend
   ninety minutes at a gym and sauna, or read at a library. Getting out
@@ -202,10 +203,10 @@ removing options, borrowing structure, and outlasting the window:
   [Discord](https://discord.gg/FDJuEPcQz5), walk a friend's dog, or help
   family with an errand. Turning your attention onto another person's
   problem interrupts the inward loop.
-- **Push the choice to tomorrow at noon and call the night early.**
-  Repeating a 10-minute timer all evening burns through your reserves.
-  Tell yourself you can revisit the decision tomorrow at noon after food
-  and sleep, eat dinner, take a hot shower, and go to bed early (using a
+- **Push the choice to tomorrow and end the day early.** Repeating a
+  10-minute timer for hours burns through your reserves. Tell yourself
+  you can revisit the decision tomorrow at noon after food and sleep. If
+  it is late, eat, take a hot shower, and go to bed early (using a
   prescribed sleep med if you have one).
 
 If you are hours in and think you might use anyway, set up basic safety
