@@ -249,10 +249,10 @@ calls for changing the conditions feeding it.
 
 ### Run a fixed daily floor
 
-Trying to defeat a weeks-long craving through willpower each morning
-burns you out. Put staying off on rails while your nervous system
-resets: fixed wake and bed times, three meals, one bout of physical
-movement, and one scheduled check-in with another person each day.
+Trying to beat a weeks-long craving with willpower each morning burns
+you out. Build a repeatable daily schedule while your nervous system
+resets: fixed wake and bed times, three meals, one bout of movement, and
+one scheduled check-in with another person each day.
 [Impending Doom](/post-acute/impending-doom-anxiety) covers the same
 steady-floor approach for sustained withdrawal symptoms.
 
