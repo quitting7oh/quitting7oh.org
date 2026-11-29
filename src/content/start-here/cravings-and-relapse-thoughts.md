@@ -85,7 +85,7 @@ In order. **In-person and voice first. Async text is the fallback.**
    7-OH-specific rooms (Kratom Anonymous and TIAWO), or join
    [SMART Recovery meetings](https://meetings.smartrecovery.org/meetings/)
    (online and in-person, non-12-step) or
-   [NA](https://www.na.org/meetingsearch/) (in-person and online).
+   [virtual NA meetings](/virtual-na-meetings-now).
 4. **A phone call to someone who knows you.** Hearing a human voice
    engages parts of your brain that texting skips. Call.
 5. **A phone call to a helpline.** The three numbers above.
@@ -178,8 +178,9 @@ removing options, borrowing structure, and outlasting the window:
   [Meeting Schedules](/resources/meeting-schedules) (Kratom Anonymous
   and TIAWO),
   [SMART Recovery](https://meetings.smartrecovery.org/meetings/), or
-  [NA](https://www.na.org/meetingsearch/) so your next anchor stays a
-  couple hours away. Joining camera-off while cooking or driving counts.
+  [virtual NA meetings](/virtual-na-meetings-now) so your next anchor
+  stays a couple hours away. Joining camera-off while cooking or driving
+  counts.
 - **Redirect the smoke-shop money.** Spend $20 of what you would have
   burned at the counter on good takeout, a movie ticket, or a game.
   Dropping the feeling of punishment takes steam out of the fuck-its.
