@@ -22,8 +22,10 @@ This page tracks substantive changes to the site: new pages, rewrites, layout wo
   from a mostly mindset page into a set of things to do. A new **While
   you wait for a reply** list follows the text-someone step, grouped by
   at work, in the car, at home, and anywhere, and covers the 7-OH
-  specifics: leaving a smoke-shop parking lot, flushing a backup stash,
-  logging out of vendor sites, the lunch-break car and the 2 p.m. slump.
+  specifics: leaving a smoke-shop parking lot, paying at the pump,
+  getting rid of a backup stash, logging out of vendor sites, the
+  lunch-break car, the 2 p.m. slump, and keeping a taper or bupe dose on
+  schedule.
 - Tightened **When ten minutes isn't enough** for cravings that last
   hours or a weekend (taking money and keys off the table, shop closing
   times, borrowing someone else's day, stacked meetings) and added

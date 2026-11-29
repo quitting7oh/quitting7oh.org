@@ -22,15 +22,30 @@ confess, not to ask permission to use, just to say:
 
 That's the whole message. Copy it if you want.
 
-If you can't think of anyone, or this feels worse than a craving,
-[Crisis Hotlines](/resources/crisis-hotlines) has people you can reach
-right now, 24/7. The Crisis button in the corner of any page goes there
-too.
+If you can't think of anyone, or this feels like a crisis, go to [Crisis Hotlines](/resources/crisis-hotlines).
 
 ## While you wait for a reply
 
 Sent the text? Do one of these while you wait. Pick whatever fits where
 you are.
+
+### Anywhere
+
+- **The 10-minute rule.** Tell yourself you can use in 10 minutes, not
+  right now. Set a timer. When it goes off, do it again. Cravings peak
+  and fall in waves of 15–30 minutes; you can outlast them. Rate the
+  urge 0 to 10 when the timer starts and again when it goes off.
+  Watching an 8 turn into a 6 is proof it's moving.
+- **HALT check + fix the easy one.** Eat. Drink water. Lie down. A
+  craving on top of low blood sugar feels twice as loud as a craving
+  fed.
+- **Keep your plan's schedule.** If you're on a leaf taper or bupe,
+  take your planned dose at its planned time. Not early, and not an
+  extra one.
+- **Play back your own reasons.** Read what you wrote during acute
+  withdrawal, look up what you were spending at the shop, or play a
+  voice memo you recorded when you quit. Your own words from a worse
+  day are harder to argue with than anything on this page.
 
 ### At work
 
@@ -38,13 +53,16 @@ you are.
 - Chew strong mint gum, eat sour candy, or crunch ice.
 - Eat lunch inside or with a coworker. Sitting alone in your car on a
   lunch break is where a lot of these start.
-- If you used to dose for energy, expect the 2 p.m. slump. Plan a walk,
-  a snack, or a call for that hour before it shows up.
+- If you used to dose for energy and the 2 p.m. slump is hitting, eat
+  something with protein, step outside for five minutes, or call
+  someone.
 
 ### In the car
 
 - Reroute around your usual smoke shop or gas station, even if it adds
   ten minutes.
+- Getting gas? Pay at the pump and don't walk inside, where the packs
+  sit by the register. Get your drink somewhere else.
 - Call someone on Bluetooth and stay on the line until you're inside.
 - Crank the AC on your face, turn the music up, or put a
   [live kratom support meeting](/next-kratom-support-meeting) or a
@@ -56,33 +74,17 @@ you are.
 
 ### At home
 
-- If there's a backup stash in the house or the glovebox, flush it or
-  hand it to someone now. Don't wait until you feel steadier.
-- Freeze your card in your banking app for the rest of the day, or hand
-  your keys and wallet to someone you live with.
+- If there's a backup 7-OH or extract stash in the house or the
+  glovebox, get rid of it now: mix it into wet coffee grounds and put it
+  in the trash, or hand it to someone. Don't wait until you feel
+  steadier. On a taper, have someone hold anything beyond your planned
+  doses.
 - Log out of vendor sites, delete saved cards, and reply STOP to promo
   texts. A package that shows up tomorrow feels safer than a shop
   tonight, and it ends the same way.
 - Do push-ups until you can't, climb the stairs, or walk the block fast.
 - Start something that needs your hands and your eyes: Tetris or GTA VI,
   cooking, scrubbing the kitchen. Scrolling your phone doesn't count.
-
-### Anywhere
-
-- **The 10-minute rule.** Tell yourself you can use in 10 minutes, not
-  right now. Set a timer. When it goes off, do it again. Cravings peak
-  and fall in waves of 15–30 minutes; you can outlast them.
-- **HALT check + fix the easy one.** Eat. Drink water. Lie down. A
-  craving on top of low blood sugar feels twice as loud as a craving
-  fed.
-- **Write out the next 24 hours.** The craving shows you the first
-  twenty minutes after a dose and stops the film there. Open your notes
-  and write what comes after: the comedown, wanting a redose, waking up
-  tomorrow with withdrawal back, the bank balance.
-- **Play back your own reasons.** Read what you wrote during acute
-  withdrawal, look up what you were spending at the shop, or play a
-  voice memo you recorded when you quit. Your own words from a worse
-  day are harder to argue with than anything on this page.
 
 ## Naming the feeling
 
@@ -120,7 +122,10 @@ Two things help while it's happening:
 
 - **Write the pitch down, word for word.** *"One pack to get through
   today."* *"Three weeks off, I earned one."* In plain text on your
-  phone, it reads like the sales pitch it is.
+  phone, it reads like the sales pitch it is. The pitch shows you the
+  first twenty minutes after a dose and stops there, so write what
+  comes after: the comedown, wanting a redose, withdrawal creeping back
+  tomorrow, the bank balance.
 - **Name the job you want 7-OH to do.** Numb out, kill boredom, get
   through a chore, sleep, feel rewarded, feel anything. Most of those
   jobs have another way to get done in the next hour: a nap, food, a
@@ -139,8 +144,9 @@ In order. **Real humans first. Digital community is the fallback.**
    [Meeting Schedules](/resources/meeting-schedules) list the kratom-
    and 7-OH-specific rooms (Kratom Anonymous and TIAWO).
    [SMART Recovery](https://meetings.smartrecovery.org/meetings/)
-   (online + in-person, no 12-step framework if that's not your thing)
-   and [virtual NA](/virtual-na-meetings-now) run all day.
+   (online + in-person, no 12-step framework if that's not your thing),
+   [virtual NA](/virtual-na-meetings-now), and
+   [in-person NA](https://www.na.org/meetingsearch/) run all day.
 4. **A phone call to a human who knows you.** Texting doesn't activate
    the same parts of your brain. Call.
 5. **A phone call to a helpline.** The
@@ -173,38 +179,37 @@ The longer version needs a different toolkit.
   my mind, that's the craving talking, push back and remind me
   what I said right now."* The choice becomes structural rather
   than something you have to re-win every hour.
-- **Take money and keys off the table.** Freeze your card for the day.
-  Hand cash, cards, or car keys to someone for the weekend, or share
-  your location with someone who knows you're quitting. If your nearest
-  shop closes at 10, hold until 10. Once buying stops being possible,
-  a lot of the pressure goes with it. (A 24-hour gas station breaks
-  this, which is why the card and keys come first.)
+- **Take money and keys off the table.** Freeze your card in your
+  banking app for the day. Hand cash, cards, or car keys to someone for
+  the weekend, or share your location with someone who knows you're
+  quitting. Once buying stops being possible, a lot of the pressure
+  goes with it. If payday was your buying day, set this up the evening
+  before the money lands.
 - **Change your environment.** Same-place fuck its are partly
   conditioned triggers (a couch, a parking lot, a drawer, the route
   home from work). A long walk, a visit to family, a coffee shop you
-  don't usually go to, a movie with your phone off, the gym, the
-  library. Relocation does work that more time at home doesn't.
+  don't usually go to, the gym, the library. Relocation does work that
+  more time at home doesn't.
 - **Plan the rest of the day, not the next ten minutes.** Sustained
   cravings respond to filled time. Make actual plans: dinner with
   someone, an errand, a movie at a specific theater at a specific
-  showtime. If you can't build a day, borrow one and tag along on
-  someone else's. On a bad Saturday, put two or three meetings on the
-  calendar so the next one is never more than a couple of hours away.
-  Joining with the camera off while you cook counts. Empty time is
+  showtime. If you can't build a day, tag along on someone else's. On
+  a bad Saturday, put two or three meetings on the calendar. A meeting
+  that starts in three hours is a time anchor bigger than any timer,
+  and joining with the camera off while you cook counts. Empty time is
   when the loop wins.
 - **A long call or an in-person hangout, not a text thread.** A
   sustained wave needs a sustained connection. 60–90 minutes of
-  voice, a Discord voice channel, or someone in the room does what
-  async text doesn't.
-- **Help someone else through their hour.** Answer a newcomer in
-  [r/stopping7oh](https://www.reddit.com/r/stopping7oh/) or the
-  Discord, walk a friend's dog, run an errand for family. Someone
+  voice, a voice channel on the Discord server, or someone in the room
+  does what async text doesn't.
+- **Help someone else through their hour.** Walk a friend's dog, run
+  an errand for family, or answer a newcomer on the Discord. Someone
   else's problem breaks the loop in your own head.
 - **Push the decision to tomorrow.** Tell yourself you'll revisit it
-  tomorrow at noon, after food and sleep. Tomorrow-you, fed and
-  rested, is better equipped than the you who's been fighting this
-  for hours. If it's late, eat, shower, and go to bed early, with a
-  prescribed sleep med if you have one.
+  tomorrow at noon, after food and sleep. Tomorrow-you, fed and slept,
+  is in better shape than the you who's been at this all day. If it's
+  late, eat, shower, and go to bed early. Take your usual meds as
+  prescribed and nothing extra.
 
 If you've been loud for many hours and none of this is catching,
 prepare for a possible slip rather than pretending you won't have
@@ -218,9 +223,9 @@ of you before you need it.
 
 ## Cravings that last days or weeks
 
-A 15–30 minute wave is a trigger spike. A craving that sits on your
-chest for four days or three weeks usually has something feeding it,
-and riding out waves won't starve it. Look for the feed:
+A craving that sits on your chest for four days or three weeks has
+something feeding it. Riding out waves won't fix that. Check what's
+behind it:
 
 - **Sleep.** Four broken hours a night keeps the urge humming all day.
   See [Sleep Recovery](/post-acute/sleep-recovery).
@@ -251,20 +256,23 @@ If the cravings are still loud weeks past acute withdrawal, tell a
 prescriber. They can adjust your bupe dose if you're on it (see
 [Why Suboxone Might Not Be Working](/mat-suboxone/why-suboxone-isnt-working)),
 and treat the sleep, depression, or anxiety that's feeding the
-craving. If you don't have one, see
+craving. A primary care doctor or psychiatrist can treat those too. If
+you don't have a prescriber, see
 [Telehealth Providers](/resources/telehealth-for-suboxone).
 
-After at least 7 to 14 days off all opioids, buprenorphine included, a
+Once you're fully off opioids, 7-OH and kratom leaf included, a
 prescriber can also discuss
 [naltrexone or Vivitrol](/post-acute/naltrexone-normal-dose) as
-recovery support. Don't start it sooner. Naltrexone taken with opioids
-still on your receptors sets off severe precipitated withdrawal.
+recovery support. That means at least 7 days off short-acting opioids,
+or 10 to 14 days off bupe or the longer-acting synthetics. Don't start
+it sooner. Naltrexone taken with opioids still on your receptors sets
+off severe precipitated withdrawal.
 
-More people helps too: daily meetings instead of weekly
+More people help too: daily meetings instead of weekly
 ([Meeting Schedules](/resources/meeting-schedules),
 [Mutual Aid](/for-you/mutual-aid)), a therapist who does CBT or DBT, an
-intensive outpatient program (IOP), or a
-[recovery coach](/resources/recovery-coaching).
+[intensive outpatient program (IOP)](/for-you/rehabilitation-centers),
+or a [recovery coach](/resources/recovery-coaching).
 
 ## After a wave
 
@@ -313,7 +321,7 @@ A few things that are documented, with sources:
   is a long-term, chronic-illness-comparable rate (compared to
   hypertension and asthma at 50–70%). **Early-window cohort
   studies report substantially higher rates.** A widely-cited
-  Irish inpatient-detox cohort
+  Irish inpatient opiate-detox cohort
   ([Smyth et al., *Ir Med J* 2010](https://pubmed.ncbi.nlm.nih.gov/20669601/))
   found that **91% of patients relapsed within the follow-up period,
   with 59% relapsing in the first week post-discharge**. The exact
