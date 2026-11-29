@@ -38,9 +38,10 @@ This page tracks substantive changes to the site: new pages, rewrites, layout wo
 - Added a two-part craving analysis section: a 60-second in-the-moment
   check and a 3-minute post-wave debrief to spot recurring triggers and
   build upstream fixes.
-- Ran a stop-slop cleanup across the page, updated the meta description
-  to remove the leftover "post-abstinence tolerance" phrasing, and added
-  a voice-memo prompt under "Save this page."
+- Ran a stop-slop cleanup across the page, trimmed the top crisis block
+  to a single link to `/resources/crisis-hotlines`, updated the meta
+  description to remove the leftover "post-abstinence tolerance"
+  phrasing, and added a voice-memo prompt under "Save this page."
 
 ## 2026-11-21
 

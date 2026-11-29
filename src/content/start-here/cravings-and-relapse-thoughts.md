@@ -21,25 +21,8 @@ moment before you act.
 
 That's the whole message. Copy it if you want.
 
-If you can't think of anyone, the next block has humans you can reach
-right now.
-
-## If this is worse than a craving
-
-If you're past a craving and into something more urgent, the right numbers:
-
-- **[988 Suicide & Crisis Lifeline](https://988lifeline.org)**: call or text **988**. 24/7. English and Spanish.
-- **[SAMHSA National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline)**: **1-800-662-4357**. Free, confidential, 24/7. Real humans, treatment
-  referrals.
-- **[Never Use Alone](https://neverusealone.com)**: **1-800-484-3731**.
-  If you've decided to use and can't talk yourself out of it, this
-  line stays on the call with you and sends EMS if you stop
-  responding.
-
-Calling one of these is the right move. More numbers, including Poison
-Control, DV Hotline, and Childhelp, live on
-[Crisis Hotlines](/resources/crisis-hotlines) or behind the Crisis
-button in the corner of any page.
+If this feels like a crisis or you need a 24/7 helpline right now, go to
+[Crisis Hotlines](/resources/crisis-hotlines).
 
 ## Quick things to do right now
 
@@ -114,7 +97,8 @@ In order. **In-person and voice first. Async text is the fallback.**
    [virtual NA meetings](/virtual-na-meetings-now).
 4. **A phone call to someone who knows you.** Hearing a human voice
    engages parts of your brain that texting skips. Call.
-5. **A phone call to a helpline.** The three numbers above.
+5. **A phone call to a helpline.** See
+   [Crisis Hotlines](/resources/crisis-hotlines) for 24/7 numbers.
 6. **Text someone who knows you**, if a call is impossible right now.
 7. **Online community:** the
    [Discord](https://discord.gg/FDJuEPcQz5) `#sos` channel and
