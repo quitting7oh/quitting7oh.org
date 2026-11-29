@@ -126,13 +126,15 @@ break autopilot and change your physical state right now:
   like Tetris, fire up GTA VI, or take a shower and shave. Skip
   scrolling your phone or zoning out in front of TV, which leaves the
   imagery loop wide open.
-- **Play the tape to tomorrow morning.** 7-OH wears off within a few
-  hours. Open your phone notes and write five blunt lines covering the
-  crash tonight, the pull to redose before bed, morning withdrawal
-  rebound, the money spent, and restarting your quit.
-- **Run a three-minute urge surf.** Sit down, locate the urge in your
-  body (tight chest, clenched jaw, buzzing legs), rate it from 1 to 10,
-  and watch it for three minutes without acting.
+- **Write out the rest of the night.** Your brain pictures the first
+  twenty minutes after dosing and cuts off the rest. Open your phone
+  notes and write down what comes after: the crash a few hours later
+  when 7-OH wears off, wanting another dose before bed, waking up with
+  withdrawal symptoms back, and checking your bank balance tomorrow.
+- **Pull up your own proof.** Read the notes you wrote during acute
+  withdrawal, look at what you were spending at the smoke shop, or play
+  back a voice memo you recorded when you quit. Hearing your own reasons
+  from a worse day cuts through the craving's sales pitch.
 
 ## Extended cravings (hours to a weekend)
 
@@ -208,8 +210,8 @@ routing are in front of you before you need them.
 The 15-to-30-minute wave describes a trigger spike. A craving that sits
 on your chest for four days or three weeks points to a depleted
 baseline: broken sleep, low dopamine and endorphins, or constant stress.
-Urge surfing helps you outlast a spike. A weeks-long deficit calls for
-changing the conditions feeding it.
+Short-term interrupts help you outlast a spike. A weeks-long deficit
+calls for changing the conditions feeding it.
 
 ### Audit what keeps the craving lit
 
