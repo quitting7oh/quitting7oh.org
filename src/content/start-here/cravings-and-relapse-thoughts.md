@@ -41,6 +41,32 @@ Control, DV Hotline, and Childhelp, live on
 [Crisis Hotlines](/resources/crisis-hotlines) or behind the Crisis
 button in the corner of any page.
 
+## Quick things to do right now
+
+Pick one before you decide whether to read the rest of this page.
+
+### At work or stuck where you are
+
+- Walk to the restroom and run cold water over your wrists and face.
+- Drink a full glass of water and eat something with protein or salt.
+- Chew strong mint gum, eat sour candy, or crunch ice.
+- Put headphones in and turn on a loud song or a podcast you have to follow.
+- Step outside for five minutes to call someone, or knock out one ten-minute task at your desk.
+
+### In the car or on your phone
+
+- Freeze your card in your banking app for the night.
+- If you are parked near a smoke shop, back out and drive somewhere else.
+- Drop into a [live kratom support meeting](/next-kratom-support-meeting) or [virtual NA meeting](/virtual-na-meetings-now) camera-off.
+- Reply STOP to vendor promo texts, close vendor tabs, and set a 10-minute timer.
+
+### At home
+
+- Take a hot shower and end with 30 seconds of cold water.
+- Hand your keys or wallet to someone else for two hours.
+- Do push-ups to failure, climb stairs, or take a fast walk around the block.
+- Start something that uses both hands: a game like Tetris or GTA VI, cooking dinner, or scrubbing the kitchen.
+
 ## Naming the feeling
 
 The "fuck its" differ from an early-withdrawal craving. Early cravings

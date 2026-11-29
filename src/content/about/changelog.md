@@ -19,9 +19,10 @@ This page tracks substantive changes to the site: new pages, rewrites, layout wo
 ### Practical craving playbook and analysis tools
 
 - Expanded [Thinking About Using? (The Fuck Its)](/start-here/cravings-and-relapse-thoughts)
-  into three craving windows: acute spikes (15 to 45 minutes), extended
-  cravings (hours to a weekend), and cravings that persist for days or
-  weeks.
+  with a top-of-page **Quick things to do right now** menu (split by at
+  work, in the car/on your phone, and at home) and three craving
+  windows: acute spikes (15 to 45 minutes), extended cravings (hours to
+  a weekend), and cravings that persist for days or weeks.
 - Added concrete behavioral and logistical moves tailored to 7-OH and
   kratom access, including leaving smoke-shop parking lots, shutting off
   vendor promo texts, freezing cards or handing off keys for a weekend,
