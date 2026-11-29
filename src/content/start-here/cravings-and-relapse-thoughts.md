@@ -197,13 +197,13 @@ removing options, borrowing structure, and outlasting the window:
   and sleep, eat dinner, take a hot shower, and go to bed early (using a
   prescribed sleep med if you have one).
 
-If the urge has stayed loud for many hours and none of these moves are
-catching, prepare for a possible slip: tell someone you are at risk,
-keep [naloxone (Narcan)](https://www.cdc.gov/stop-overdose/caring/naloxone.html)
-within reach, and read the
-[If you've already used](#if-youve-already-used) section below now so
-the don't-mix warning and [Never Use Alone](https://neverusealone.com)
-routing are in front of you before you need them.
+If you are hours in and think you might use anyway, set up basic safety
+steps now: tell someone where you are, keep
+[naloxone (Narcan)](https://www.cdc.gov/stop-overdose/caring/naloxone.html)
+nearby, and save [Never Use Alone](https://neverusealone.com)
+(**1-800-484-3731**) in your phone. Read
+[If you've already used](#if-youve-already-used) below before you dose
+so the don't-mix warning is fresh.
 
 ## Cravings that stay for days or weeks
 
