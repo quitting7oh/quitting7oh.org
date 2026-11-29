@@ -36,17 +36,18 @@ Pick one before you decide whether to read the rest of this page.
 - Put headphones in and turn on a loud song or a podcast you have to follow.
 - Step outside for five minutes to call someone, or knock out one ten-minute task at your desk.
 
-### In the car or on your phone
+### In the car
 
-- Freeze your card in your banking app for the night.
-- If you are parked near a smoke shop, back out and drive somewhere else.
-- Drop into a [live kratom support meeting](/next-kratom-support-meeting) or [virtual NA meeting](/virtual-na-meetings-now) camera-off.
-- Reply STOP to vendor promo texts, close vendor tabs, and set a 10-minute timer.
+- Reroute around your usual smoke shop or gas station, even if it adds ten minutes.
+- Call someone on Bluetooth and stay on the line until you are inside your house.
+- Pull into a drive-thru for a cold drink or food, or drive straight to a friend's place.
+- Crank the AC on your face, turn music up loud, or put a [live kratom support meeting](/next-kratom-support-meeting) or [virtual NA meeting](/virtual-na-meetings-now) on your speakers.
+- If you are sitting in a shop parking lot, put the car in reverse and pull out.
 
 ### At home
 
 - Take a hot shower and end with 30 seconds of cold water.
-- Hand your keys or wallet to someone else for two hours.
+- Freeze your card in your banking app for the night, or hand your keys and wallet to someone else.
 - Do push-ups to failure, climb stairs, or take a fast walk around the block.
 - Start something that uses both hands: a game like Tetris or GTA VI, cooking dinner, or scrubbing the kitchen.
 
