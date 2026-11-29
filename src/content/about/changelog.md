@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "Recent changes to quitting7oh.org: new pages, rewrites, design tweaks, and editorial sweeps. Newest entries first."
 category: "about"
-last_updated: "2026-11-22"
+last_updated: "2026-11-29"
 sort: 6
 ---
 
@@ -13,6 +13,32 @@ sort: 6
 -->
 
 This page tracks substantive changes to the site: new pages, rewrites, layout work, sourcing passes, editorial cleanups. Newest entries at the top. The same content lives in [`CHANGELOG.md`](https://github.com/quitting7oh/quitting7oh.org/blob/main/CHANGELOG.md) at the repo root, which is the source this page is generated from.
+
+## 2026-11-28
+
+### Practical craving playbook and analysis tools
+
+- Expanded [Thinking About Using? (The Fuck Its)](/start-here/cravings-and-relapse-thoughts)
+  into three craving windows: acute spikes (15 to 45 minutes), extended
+  cravings (hours to a weekend), and cravings that persist for days or
+  weeks.
+- Added concrete behavioral and logistical moves tailored to 7-OH and
+  kratom access, including leaving smoke-shop parking lots, shutting off
+  vendor promo texts, freezing cards or handing off keys for a weekend,
+  outlasting shop closing hours, borrowing another person's schedule,
+  stacking meetings via `/next-kratom-support-meeting` and
+  `/resources/meeting-schedules`, and redirecting smoke-shop money.
+- Added a dedicated section for days- or weeks-long cravings covering a
+  six-point baseline audit (sleep debt, anhedonia, intermittent slips,
+  daily cues, caffeine overload, and underlying conditions), cue
+  cleanup, a fixed daily floor, and prescriber or structured-support
+  escalation.
+- Added a two-part craving analysis section: a 60-second in-the-moment
+  check and a 3-minute post-wave debrief to spot recurring triggers and
+  build upstream fixes.
+- Ran a stop-slop cleanup across the page, updated the meta description
+  to remove the leftover "post-abstinence tolerance" phrasing, and added
+  a voice-memo prompt under "Save this page."
 
 ## 2026-11-21
 
