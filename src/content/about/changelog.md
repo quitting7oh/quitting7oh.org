@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "Recent changes to quitting7oh.org: new pages, rewrites, design tweaks, and editorial sweeps. Newest entries first."
 category: "about"
-last_updated: "2026-11-22"
+last_updated: "2026-11-29"
 sort: 6
 ---
 
@@ -13,6 +13,18 @@ sort: 6
 -->
 
 This page tracks substantive changes to the site: new pages, rewrites, layout work, sourcing passes, editorial cleanups. Newest entries at the top. The same content lives in [`CHANGELOG.md`](https://github.com/quitting7oh/quitting7oh.org/blob/main/CHANGELOG.md) at the repo root, which is the source this page is generated from.
+
+## 2026-11-28
+
+### The address bar follows your place on the page
+
+- On guide pages, the URL now updates to the section you've scrolled
+  to. Refreshing the page, or copying the link from the address bar,
+  brings you back to the section you were reading instead of the top
+  or the last link you clicked. It tracks the same section the "On
+  this page" list highlights.
+- Scrolling doesn't add history entries, so Back still goes to the
+  previous page or the last section link you clicked.
 
 ## 2026-11-21
 
