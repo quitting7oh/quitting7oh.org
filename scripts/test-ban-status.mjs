@@ -120,8 +120,8 @@ test('refreshes the current ban page while December 9 orders remain on public in
   assert.equal(result.status, 0, result.stderr);
   const [banner, page] = f.read();
   assert.match(banner, /^const LAST_CHECKED = '2099-01-02';$/m);
-  assert.match(banner, /Federal bans:/);
-  assert.match(banner.replace(/<[^>]*>/g, ''), /7-OH Schedule I order filed \(takes effect Dec 9\)\. Pseudo and MGM-15\/16 remain Schedule I\./);
+  assert.match(banner, /Federal ban:/);
+  assert.match(banner.replace(/<[^>]*>/g, ''), /Effective Dec 9, 7-OH, pseudo, and MGM-15\/16 are Schedule I \(illegal to possess\)\./);
   assert.match(page, /last_updated: "2099-01-02"/);
   assert.match(page, /Last verified against primary sources on January 2, 2099\./);
   assert.match(page, /As of January 2, 2099, DEA has filed the \[temporary scheduling order\]/);
@@ -204,7 +204,7 @@ test('refreshes the date without depending on or overwriting banner wording', (t
   const f = fixture(t);
   const wording = 'Fixture editorial copy independent of the date.';
   f.editBanner((banner) => banner.replace(
-    '<span class="whitespace-nowrap">7-OH</span> Schedule I order filed (takes effect <span class="whitespace-nowrap">Dec 9</span>).',
+    'Effective <span class="whitespace-nowrap">Dec 9</span>, <span class="whitespace-nowrap">7-OH</span>, pseudo, and <span class="whitespace-nowrap">MGM-15/16</span> are Schedule I (illegal to possess).',
     wording,
   ));
   assert.ok(f.read()[0].includes(wording));
