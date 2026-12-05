@@ -68,16 +68,6 @@ const EXPECTED_PUBLICATION_DATES = new Map([
   ['2026-24916', '2026-12-09'],
 ]);
 
-// Public-inspection orders and withdrawals that take legal effect when
-// published. Once any of these moves into the published documents feed,
-// stop and require a human pass to flip the copy from scheduled to in-effect.
-const PENDING_EFFECTIVE_DOCS = new Set([
-  '2026-24913',
-  '2026-24914',
-  '2026-24915',
-  '2026-24916',
-]);
-
 /**
  * Documents published before this are the pre-2026 historical record
  * (the 2016 withdrawal, WHO scheduling notices) and are not the
@@ -180,23 +170,6 @@ for (const d of inScope) {
   }
 }
 
-const newlyPublished = inScope.filter(
-  (d) => PENDING_EFFECTIVE_DOCS.has(d.document_number) && d.published,
-);
-if (newlyPublished.length > 0) {
-  console.error('PENDING ORDER(S) PUBLISHED IN THE FEDERAL REGISTER:');
-  for (const d of newlyPublished) {
-    console.error(`  ${d.publication_date} | ${d.document_number} | ${d.type} | ${d.title}`);
-    console.error(`  ${d.html_url}`);
-  }
-  console.error(
-    'Refusing to auto-update. A human needs to switch the ban page, banner, and compound pages\n' +
-      'from scheduled to in-effect, swap in the published Federal Register URLs,\n' +
-      'and clear PENDING_EFFECTIVE_DOCS in this script.',
-  );
-  process.exit(2);
-}
-
 // A reviewed document that vanishes from both feeds means the query or
 // the API changed shape; better to go red than to verify nothing.
 const seen = new Set(inScope.map((d) => d.document_number));
@@ -209,8 +182,8 @@ if (missing.length > 0) {
 
 console.log(
   `Federal Register: ${inScope.length} document(s) since ${FLOOR_DATE} across ` +
-    `${SEARCH_TERMS.length} search terms in published and public-inspection feeds, all reviewed. ` +
-    `December 9 orders remain on public inspection as of ${monthDayYear}.`,
+    `${SEARCH_TERMS.length} search terms in published and public-inspection feeds, all reviewed ` +
+    `as of ${monthDayYear}.`,
 );
 
 // The workflow runs after each of the Federal Register's publication
@@ -290,13 +263,6 @@ page = mustReplace(
   /\*\*Last verified against primary sources on [A-Z][a-z]+ \d+, \d{4}\.\*\*/,
   `**Last verified against primary sources on ${monthDayYear}.**`,
   'verified-against-sources line',
-);
-page = mustReplace(
-  PAGE,
-  page,
-  /\*\*As of [A-Z][a-z]+ \d+, \d{4}, DEA has filed the \[temporary scheduling order\]\([^)]+\) for \[7-OH\]\(\/compounds\/7-oh\) and \[mitragynine pseudoindoxyl\]\(\/compounds\/mitragynine-pseudoindoxyl\) above a threshold, scheduled to publish and take effect December 9, 2026\.\*\*/,
-  (match) => match.replace(/^(\*\*As of )[A-Z][a-z]+ \d+, \d{4}/, `$1${monthDayYear}`),
-  'status as-of line',
 );
 page = mustReplace(
   PAGE,

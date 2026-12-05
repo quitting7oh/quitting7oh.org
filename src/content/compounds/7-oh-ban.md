@@ -1,26 +1,26 @@
 ---
 title: "The Federal 7-OH Ban: Dates and Scope"
-description: "DEA filed a temporary scheduling order on December 4, 2026 placing 7-OH and pseudo above a combined threshold in Schedule I, effective December 9, 2026."
+description: "Effective December 9, 2026, 7-OH and pseudo above a combined threshold are federal Schedule I substances. MGM-15 and MGM-16 remain Schedule I."
 category: "compounds"
-last_updated: "2026-12-04"
+last_updated: "2026-12-05"
 sort: 0
 ---
 
-> **Last verified against primary sources on December 4, 2026.** This page
-> tracks published orders and filings on public inspection before publication.
+> **Last verified against primary sources on December 5, 2026.** This page
+> tracks published Federal Register orders and filings on public inspection.
 
-## Status: 7-OH order filed for December 9
+## Status: Schedule I effective December 9, 2026
 
-**As of December 4, 2026, DEA has filed the [temporary scheduling order](https://www.federalregister.gov/public-inspection/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine) for [7-OH](/compounds/7-oh) and [mitragynine pseudoindoxyl](/compounds/mitragynine-pseudoindoxyl) above a threshold, scheduled to publish and take effect December 9, 2026.** The order (document `2026-24914`, Docket **DEA-1570**) runs for two years, through **December 9, 2028**, unless DEA extends it or completes permanent scheduling first.
+**Effective December 9, 2026, [7-OH](/compounds/7-oh) and [mitragynine pseudoindoxyl](/compounds/mitragynine-pseudoindoxyl) above a combined threshold are federal Schedule I controlled substances.** DEA issued the [temporary scheduling order](https://www.federalregister.gov/d/2026-24914) (document `2026-24914`, Docket **DEA-1570**) for December 9 publication after filing it on public inspection on December 4. It runs for two years, through **December 9, 2028**, unless DEA extends it or completes permanent scheduling first.
 
-DEA filed four coordinated documents on public inspection on December 4, 2026, all scheduled to publish **December 9, 2026**:
+DEA issued four coordinated filings for **December 9, 2026**:
 
-- **7-OH and pseudo temporary scheduling order ([document 2026-24914](https://public-inspection.federalregister.gov/2026-24914.pdf), Docket DEA-1570):** places 7-OH and mitragynine pseudoindoxyl above the combined threshold in Schedule I from publication (scheduled December 9, 2026) through December 9, 2028.
-- **Withdrawal of the August 26 combined order ([document 2026-24916](https://public-inspection.federalregister.gov/2026-24916.pdf), Docket DEA-1644W):** withdraws the August 26 order effective on publication so pseudo moves from blanket Schedule I control to the combined threshold order.
-- **Standalone MGM-15 and MGM-16 order ([document 2026-24915](https://public-inspection.federalregister.gov/2026-24915.pdf), Docket DEA-1644):** keeps [MGM-15](/compounds/mgm15) and [MGM-16](/compounds/mgm16) in Schedule I without a threshold, preserving their **August 26, 2026 through August 26, 2028** term with no gap.
-- **Withdrawal of the July 6 7-OH notice ([document 2026-24913](https://public-inspection.federalregister.gov/2026-24913.pdf), Docket DEA-1570W):** withdraws the superseded July 6 notice of intent.
+- **7-OH and pseudo temporary scheduling order ([document 2026-24914](https://www.federalregister.gov/d/2026-24914), Docket DEA-1570):** places 7-OH and mitragynine pseudoindoxyl above the combined threshold in Schedule I from **December 9, 2026 through December 9, 2028**.
+- **Withdrawal of the August 26 combined order ([document 2026-24916](https://www.federalregister.gov/d/2026-24916), Docket DEA-1644W):** withdraws the August 26 order effective December 9 so pseudo moves from blanket Schedule I control to the combined threshold order.
+- **Standalone MGM-15 and MGM-16 order ([document 2026-24915](https://www.federalregister.gov/d/2026-24915), Docket DEA-1644):** keeps [MGM-15](/compounds/mgm15) and [MGM-16](/compounds/mgm16) in Schedule I without a threshold, preserving their original **August 26, 2026 through August 26, 2028** term with no gap.
+- **Withdrawal of the July 6 7-OH notice ([document 2026-24913](https://www.federalregister.gov/d/2026-24913), Docket DEA-1570W):** withdraws the superseded July 6 notice of intent.
 
-**The new controls take legal effect when the order publishes (scheduled December 9, 2026).** Until December 9 publication, covered 7-OH is not yet in federal Schedule I, and blanket Schedule I controls on pseudo, MGM-15, and MGM-16 remain active under the August 26 order. Starting on the effective date, federal law bars retail sales of covered 7-OH and pseudo products, and unauthorized possession of any quantity is unlawful with no consumer grace period.
+**Starting December 9, 2026, federal law bars retail sales of covered 7-OH and pseudo products, and unauthorized possession of any quantity is unlawful with no consumer grace period.** MGM-15 and MGM-16 remain Schedule I at any concentration (effective since August 26, 2026).
 
 <div class="ban-timeline">
 
@@ -35,15 +35,15 @@ DEA filed four coordinated documents on public inspection on December 4, 2026, a
 | **October 9, 2026** | DEA filed revised notices of intent for 7-OH/pseudo and for MGM-15/MGM-16 on public inspection. |
 | **October 14, 2026** | The two revised notices published (91 FR 65370 and 91 FR 65381), starting a new 30-day waiting period. |
 | **November 13, 2026** | The 30-day waiting period ended. |
-| **December 4, 2026** | DEA filed the temporary scheduling order for 7-OH and pseudo above the threshold (`2026-24914`), the standalone MGM-15/MGM-16 order (`2026-24915`), and withdrawals of the July 6 notice (`2026-24913`) and August 26 combined order (`2026-24916`) on public inspection. |
-| **December 9, 2026 (scheduled)** | Scheduled publication and effective date for the 7-OH/pseudo Schedule I order (through December 9, 2028) and the three companion filings. |
-| **December 4, 2026** | Latest check against the Federal Register and public inspection: the four December 9 filings are on public inspection, with no additional filings posted. |
+| **December 4, 2026** | DEA filed the 7-OH/pseudo temporary scheduling order (`2026-24914`), the standalone MGM-15/MGM-16 order (`2026-24915`), and withdrawals of the July 6 notice (`2026-24913`) and August 26 combined order (`2026-24916`) on public inspection. |
+| **December 9, 2026** | Publication and effective date for the 7-OH/pseudo Schedule I order (running through December 9, 2028) and the three companion filings. |
+| **December 5, 2026** | Latest check against the Federal Register and public inspection: all December 9 orders and withdrawals reviewed, with no additional filings posted. |
 
 </div>
 
 ## The Schedule I threshold
 
-The [temporary scheduling order, document 2026-24914](https://public-inspection.federalregister.gov/2026-24914.pdf)
+The [temporary scheduling order, document 2026-24914](https://www.federalregister.gov/d/2026-24914)
 (Docket **DEA-1570**, adding 21 CFR 1308.11(h)(96) and (97)) places
 7-OH and mitragynine pseudoindoxyl (including their isomers, esters,
 ethers, and salts) in Schedule I if **either** of these tests applies.
@@ -89,9 +89,9 @@ volume along with the amounts of mitragynine, 7-OH, and pseudo.
 
 These examples use hypothetical lab results. "Outside order" means
 outside **this federal threshold order**; it does not establish safety
-or compliance with other laws. **Until December 9 publication, pseudo
-remains Schedule I at any concentration under the August 26 order**,
-even in a product that would meet the combined tests below.
+or compliance with other laws. **Pseudo carried blanket Schedule I
+controls from August 26 until December 9, 2026**, when the combined
+threshold order replaced the August 26 order.
 
 <div class="ban-product-examples">
 
@@ -106,10 +106,9 @@ even in a product that would meet the combined tests below.
 </div>
 
 This threshold matches the October 14 notice and replaces the
-0.050% / 1 mg-per-article test DEA proposed in July. DEA filed the
-[withdrawal of the July 6 notice](https://public-inspection.federalregister.gov/2026-24913.pdf)
-(document `2026-24913`, Docket **DEA-1570W**) on December 4 alongside
-the orders.
+0.050% / 1 mg-per-article test DEA proposed in July. DEA issued the
+[withdrawal of the July 6 notice](https://www.federalregister.gov/d/2026-24913)
+(document `2026-24913`, Docket **DEA-1570W**) alongside the orders.
 
 Neither DEA nor HHS has found below-threshold products safe to use,
 and DEA states in the order that it still treats kratom, mitragynine,
@@ -129,29 +128,28 @@ including their isomers, esters, ethers, and salts:
 - **[MGM-16](/compounds/mgm16) (9-fluoro-dihydro-7-hydroxymitragynine)**,
   a fluorinated analog of MGM-15.
 
-The December 4 filings split those compounds on **December 9, 2026**:
+Effective **December 9, 2026**, DEA's companion filings split those
+compounds:
 
-- **Pseudo** moves onto the combined 7-OH/pseudo threshold order
-  ([document 2026-24914](https://public-inspection.federalregister.gov/2026-24914.pdf)),
+- **Pseudo** moves from blanket control onto the combined 7-OH/pseudo
+  threshold order ([document 2026-24914](https://www.federalregister.gov/d/2026-24914)),
   running through **December 9, 2028**, as DEA withdraws the August 26
-  combined order ([document 2026-24916](https://public-inspection.federalregister.gov/2026-24916.pdf)).
-  Blanket Schedule I controls on pseudo stay in effect until
-  December 9 publication.
+  combined order ([document 2026-24916](https://www.federalregister.gov/d/2026-24916)).
 - **MGM-15 and MGM-16** stay in Schedule I **without a threshold**
   under a standalone replacement order
-  ([document 2026-24915](https://public-inspection.federalregister.gov/2026-24915.pdf),
+  ([document 2026-24915](https://www.federalregister.gov/d/2026-24915),
   Docket **DEA-1644**). Their two-year term remains **August 26, 2026
   through August 26, 2028**, with no lapse in control.
 
 ### Enforcement and consumer rules
 
-Once a temporary scheduling order takes effect, the Controlled
-Substances Act prohibits retail sales of covered Schedule I
-substances to the general public. Unauthorized possession,
-manufacture, distribution, import, or export of any quantity of a
-covered substance is unlawful and carries federal criminal, civil,
-and administrative sanctions. Anyone who does not hold a DEA Schedule I
-registration must surrender covered stocks.
+Under these temporary scheduling orders, the Controlled Substances
+Act prohibits retail sales of covered Schedule I substances to the
+general public. Unauthorized possession, manufacture, distribution,
+import, or export of any quantity of a covered substance is unlawful
+and carries federal criminal, civil, and administrative sanctions.
+Anyone who does not hold a DEA Schedule I registration must surrender
+covered stocks.
 
 The order's compliance windows apply only to DEA registrants: a
 90-day application window for researchers already registered to
@@ -172,7 +170,7 @@ of an imminent hazard to public safety. DEA may extend a temporary
 order by up to one year if permanent scheduling proceedings under
 § 811(a) are underway.
 
-Before issuing the December 4 orders, DEA met the statutory 30-day
+Before issuing the December 9 orders, DEA met the statutory 30-day
 wait from the October 14 notices and received HHS responses confirming
 no investigational or approved new drug applications (November 13 for
 MGM-15/MGM-16; November 30 for 7-OH/pseudo). Section 811(h)(6) bars
@@ -195,7 +193,7 @@ of the Assistant Secretary for Health ran a
 (Docket **HHS-OASH-2026-0232**) on the original threshold and
 [extended the period on August 26](https://www.federalregister.gov/documents/2026/08/26/2026-17409/hydroxymitragynine-above-a-specified-threshold-in-schedule-i-extension-of-comment-period).
 
-As of December 4,
+As of December 5,
 [the docket](https://www.regulations.gov/docket/HHS-OASH-2026-0232)
 showed 30,346 comments posted.
 
@@ -206,15 +204,15 @@ OASH sought scientific data on the threshold and alternatives for
 measuring it. It did not seek comments on permanent scheduling,
 general kratom policy, or whether scheduling should happen.
 
-The December 4 temporary orders do **not** open a public comment
-period. DEA states that temporary scheduling orders under § 811(h) do
-not require notice-and-comment rulemaking.
+The temporary orders do **not** open a public comment period. DEA
+states that temporary scheduling orders under § 811(h) do not require
+notice-and-comment rulemaking.
 
 ## Planning if you use 7-OH
 
-With publication scheduled for **December 9, 2026**, retail shelves
-and online vendors may pull covered products before that date.
-Running out without a plan can mean unplanned withdrawal.
+With Schedule I controls effective **December 9, 2026**, retail
+shelves and online vendors are pulling covered products. Running out
+without a plan can mean unplanned withdrawal.
 
 The site documents several paths:
 
@@ -231,15 +229,14 @@ The site documents several paths:
 - **Cold turkey with [helper medications](/medications-supplements/helper-meds)**
   and the [quit kit](/medications-supplements/quit-kit).
 
-A steep, rushed taper makes withdrawal harder. Use the days before
-December 9 to set up a leaf transition, line up prescribed support,
-or prep a helper-med quit kit rather than waiting until supply
-disappears.
+A steep, rushed taper makes withdrawal harder. Line up a leaf
+transition, prescribed support, or a helper-med quit kit before your
+supply runs out.
 
-Stockpiling does not remove the legal risk. MGM-15 and MGM-16 are
-already Schedule I, pseudo is already Schedule I, and covered 7-OH
-enters Schedule I on the order's effective date with no possession
-grace period.
+Stockpiling does not remove the legal risk. Covered 7-OH and pseudo
+products carry Schedule I penalties effective December 9, 2026 with no
+possession grace period, and MGM-15 and MGM-16 have been Schedule I
+since August 26, 2026.
 
 Products from unregulated sellers can contain undisclosed compounds.
 Mixing 7-OH or opioids with alcohol, benzodiazepines, or other
@@ -267,10 +264,10 @@ page is to give you accurate dates, scope, and planning information.
 
 ## Sources
 
-- [Federal Register public inspection: 7-OH and pseudo temporary scheduling order, filed December 4, 2026, document 2026-24914 (DEA-1570)](https://www.federalregister.gov/public-inspection/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine) ([official PDF](https://public-inspection.federalregister.gov/2026-24914.pdf))
-- [DEA: standalone MGM-15 and MGM-16 temporary scheduling order, filed December 4, 2026, document 2026-24915 (DEA-1644, official PDF)](https://public-inspection.federalregister.gov/2026-24915.pdf)
-- [DEA: withdrawal of August 26 pseudo/MGM-15/MGM-16 temporary order, filed December 4, 2026, document 2026-24916 (DEA-1644W, official PDF)](https://public-inspection.federalregister.gov/2026-24916.pdf)
-- [DEA: withdrawal of July 6 7-OH notice of intent, filed December 4, 2026, document 2026-24913 (DEA-1570W, official PDF)](https://public-inspection.federalregister.gov/2026-24913.pdf)
+- [Federal Register: 7-OH and pseudo temporary scheduling order, effective December 9, 2026, document 2026-24914 (DEA-1570)](https://www.federalregister.gov/d/2026-24914)
+- [Federal Register: standalone MGM-15 and MGM-16 temporary scheduling order, document 2026-24915 (DEA-1644)](https://www.federalregister.gov/d/2026-24915)
+- [Federal Register: withdrawal of August 26 pseudo/MGM-15/MGM-16 temporary order, document 2026-24916 (DEA-1644W)](https://www.federalregister.gov/d/2026-24916)
+- [Federal Register: withdrawal of July 6 7-OH notice of intent, document 2026-24913 (DEA-1570W)](https://www.federalregister.gov/d/2026-24913)
 - [Federal Register: revised 7-OH/pseudo threshold notice, October 14, 2026 (DEA-1570)](https://www.federalregister.gov/documents/2026/10/14/2026-20943/schedules-of-controlled-substances-temporary-placement-of-7--hydroxymitragynine-and-mitragynine)
 - [Federal Register: companion MGM-15/MGM-16 notice, October 14, 2026 (DEA-1644)](https://www.federalregister.gov/documents/2026/10/14/2026-20942/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i)
 - [Federal Register: original 7-OH threshold notice, July 6, 2026 (DEA-1570)](https://www.federalregister.gov/documents/2026/07/06/2026-13580/schedules-of-controlled-substance-temporary-placement-of-7-hydroxymitragynine-above-a-specified)

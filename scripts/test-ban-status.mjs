@@ -124,7 +124,7 @@ test('refreshes the current ban page while December 9 orders remain on public in
   assert.match(banner.replace(/<[^>]*>/g, ''), /Effective Dec 9, 7-OH, pseudo, and MGM-15\/16 are Schedule I \(illegal to possess\)\./);
   assert.match(page, /last_updated: "2099-01-02"/);
   assert.match(page, /Last verified against primary sources on January 2, 2099\./);
-  assert.match(page, /As of January 2, 2099, DEA has filed the \[temporary scheduling order\]/);
+  assert.match(page, /Effective December 9, 2026, \[7-OH\]\(\/compounds\/7-oh\) and \[mitragynine pseudoindoxyl\]\(\/compounds\/mitragynine-pseudoindoxyl\) above a combined threshold are federal Schedule I controlled substances\./);
   assert.match(page, /\| \*\*January 2, 2099\*\* \| Latest check against the Federal Register/);
   assert.match(page, /As of January 2,\n\[the docket\][^\n]+\nshowed 45,678 comments posted\./);
   assert.ok(page.includes(submissions), 'Preserve the manual total and its verification date.');
@@ -272,13 +272,10 @@ test('requires another review if a pending order publication date changes', (t) 
 });
 
 for (const option of ['ordersPublished', 'ordersInBothFeeds']) {
-  test(`stops for human review once the December 9 orders publish (${option})`, (t) => {
+  test(`keeps verifying smoothly when the December 9 orders publish (${option})`, (t) => {
     const f = fixture(t);
-    const before = f.read();
     const result = f.run({ [option]: true });
-    assert.equal(result.status, 2, result.stderr);
-    assert.match(result.stderr, /PENDING ORDER\(S\) PUBLISHED IN THE FEDERAL REGISTER/);
-    assert.match(result.stderr, /2026-24914/);
-    assert.deepEqual(f.read(), before);
+    assert.equal(result.status, 0, result.stderr);
+    assert.match(result.stdout, /published and public-inspection feeds, all reviewed/);
   });
 }

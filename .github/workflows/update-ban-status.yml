@@ -1,9 +1,9 @@
 name: Update 7-OH ban status
 
 # Check published documents and filings on public inspection before
-# refreshing dates. New unreviewed filings, rescheduled publication dates,
-# or publication of the pending December 9 orders stop the run without edits;
-# a maintainer must update the page and reviewed-document allowlist.
+# refreshing dates. New unreviewed filings or rescheduled publication dates
+# stop the run without edits; a maintainer must update the page and
+# reviewed-document allowlist.
 #
 # Runs follow the main 8:45 AM ET slot (both EDT/EST anchors) and
 # check hourly through the US publication day for special filings,
