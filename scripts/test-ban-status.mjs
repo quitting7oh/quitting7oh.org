@@ -9,10 +9,18 @@ import test from 'node:test';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const bannerPath = 'src/components/SchedulingBanner.astro';
 const pagePath = 'src/content/compounds/7-oh-ban.md';
-const reviewedDocuments = [
-  '2026-13580', '2026-13581', '2026-13608', '2026-17429',
-  '2026-17409', '2026-13364', '2026-17531',
+const publishedReviewedDocs = [
+  { document_number: '2026-13580', publication_date: '2026-07-06' },
+  { document_number: '2026-13581', publication_date: '2026-07-06' },
+  { document_number: '2026-13608', publication_date: '2026-07-06' },
+  { document_number: '2026-17429', publication_date: '2026-08-26' },
+  { document_number: '2026-17409', publication_date: '2026-08-26' },
+  { document_number: '2026-13364', publication_date: '2026-07-01' },
+  { document_number: '2026-17531', publication_date: '2026-08-27' },
+  { document_number: '2026-20943', publication_date: '2026-10-14' },
+  { document_number: '2026-20942', publication_date: '2026-10-14' },
 ];
+const pendingOrderNumbers = ['2026-24913', '2026-24914', '2026-24915', '2026-24916'];
 
 function fixture(t, { drift = false } = {}) {
   const cwd = fs.mkdtempSync(path.join(os.tmpdir(), 'ban-status-test-'));
@@ -36,7 +44,8 @@ function fixture(t, { drift = false } = {}) {
       unreviewed = false, unreviewedInspection = false, laterPage = false,
       missingInspection = false, inspectionUnavailable = false,
       malformedInspection = false, changedPublicationDate = false,
-      noticesPublished = false, countUnavailable = false, withoutKey = false,
+      ordersPublished = false, ordersInBothFeeds = false,
+      countUnavailable = false, withoutKey = false,
       now = '2099-01-02T12:00:00Z',
     } = {}) {
       // Run the unmodified updater against real files, with only the clock and APIs replaced.
@@ -47,17 +56,21 @@ function fixture(t, { drift = false } = {}) {
         };
         globalThis.fetch = async (url) => {
           const query = new URL(url);
-          const notices = ['2026-20943', '2026-20942'].map(document_number => ({
-            document_number, publication_date: ${changedPublicationDate} ? '2026-10-15' : '2026-10-14',
-            filed_at: '2026-10-09T12:00:00-04:00', title: 'Fixture notice', type: 'Proposed Rule',
+          const pendingOrders = ${JSON.stringify(pendingOrderNumbers)}.map(document_number => ({
+            document_number,
+            publication_date: ${changedPublicationDate} ? '2026-12-10' : '2026-12-09',
+            filed_at: '2026-12-04T18:20:00-05:00',
+            title: 'Fixture pending order',
+            type: 'Rule',
+            html_url: 'https://www.federalregister.gov/d/' + document_number,
           }));
           if (query.pathname === '/api/v1/documents.json') {
-            const numbers = ${JSON.stringify(reviewedDocuments)};
-            if (${unreviewed}) numbers.push('2099-99999');
-            let results = numbers.map(document_number => ({
-              document_number, publication_date: '2026-09-01', title: 'Fixture document',
+            const docs = ${JSON.stringify(publishedReviewedDocs)}.map(d => ({
+              ...d, title: 'Fixture document',
             }));
-            if (${noticesPublished}) results.push(...notices);
+            if (${unreviewed}) docs.push({ document_number: '2099-99999', publication_date: '2026-12-05', title: 'Unreviewed doc' });
+            if (${ordersPublished} || ${ordersInBothFeeds}) docs.push(...pendingOrders);
+            let results = docs;
             const paginated = ${laterPage} && query.searchParams.get('conditions[term]') === '7-hydroxymitragynine';
             if (paginated && query.searchParams.get('page') === '2') {
               results = [{ document_number: '2099-99998', publication_date: '2099-01-02', title: 'Later-page order' }];
@@ -70,7 +83,7 @@ function fixture(t, { drift = false } = {}) {
             if (query.searchParams.get('conditions[term]') === 'SR-17018') {
               return { ok: true, json: async () => ({ description: 'No pending SR-17 filings', count: 0 }) };
             }
-            const results = ${missingInspection} || ${noticesPublished} ? [] : notices;
+            const results = (${missingInspection} || (${ordersPublished} && !${ordersInBothFeeds})) ? [] : pendingOrders;
             if (${unreviewedInspection}) results.push({
               document_number: '2099-99997', publication_date: '2099-01-05',
               filed_at: '2099-01-02T12:00:00-05:00', title: 'Unreviewed pending order',
@@ -99,7 +112,7 @@ function fixture(t, { drift = false } = {}) {
   };
 }
 
-test('refreshes the current ban page with past-tense comment wording', (t) => {
+test('refreshes the current ban page while December 9 orders remain on public inspection', (t) => {
   const f = fixture(t);
   const submissions = f.read()[1].match(/The docket reported \*\*[\d,]+ submissions received\*\* on [A-Z][a-z]+ \d+, \d{4}\./)?.[0];
   assert.ok(submissions, 'The manually verified submission total must be present.');
@@ -108,10 +121,10 @@ test('refreshes the current ban page with past-tense comment wording', (t) => {
   const [banner, page] = f.read();
   assert.match(banner, /^const LAST_CHECKED = '2099-01-02';$/m);
   assert.match(banner, /Federal bans:/);
-  assert.match(banner.replace(/<[^>]*>/g, ''), /New 7-OH\/pseudo notice\. Pseudo and MGM-15\/16 remain Schedule I\./);
+  assert.match(banner.replace(/<[^>]*>/g, ''), /7-OH Schedule I order filed \(takes effect Dec 9\)\. Pseudo and MGM-15\/16 remain Schedule I\./);
   assert.match(page, /last_updated: "2099-01-02"/);
   assert.match(page, /Last verified against primary sources on January 2, 2099\./);
-  assert.match(page, /As of January 2, 2099, \[7-OH\]\(\/compounds\/7-oh\) is not federally scheduled\./);
+  assert.match(page, /As of January 2, 2099, DEA has filed the \[temporary scheduling order\]/);
   assert.match(page, /\| \*\*January 2, 2099\*\* \| Latest check against the Federal Register/);
   assert.match(page, /As of January 2,\n\[the docket\][^\n]+\nshowed 45,678 comments posted\./);
   assert.ok(page.includes(submissions), 'Preserve the manual total and its verification date.');
@@ -191,7 +204,8 @@ test('refreshes the date without depending on or overwriting banner wording', (t
   const f = fixture(t);
   const wording = 'Fixture editorial copy independent of the date.';
   f.editBanner((banner) => banner.replace(
-    'New 7-OH/pseudo notice.', wording,
+    '<span class="whitespace-nowrap">7-OH</span> Schedule I order filed (takes effect <span class="whitespace-nowrap">Dec 9</span>).',
+    wording,
   ));
   assert.ok(f.read()[0].includes(wording));
   const result = f.run();
@@ -218,7 +232,7 @@ test('uses the New York calendar day for both the banner and page', (t) => {
   assert.match(page, /last_updated: "2099-01-03"/);
 });
 
-for (const now of ['2099-01-02T12:00:00Z', '2026-10-09T20:00:00Z']) {
+for (const now of ['2099-01-02T12:00:00Z', '2026-12-04T23:30:00Z']) {
   test(`blocks an unreviewed public-inspection filing even with current dates (${now})`, (t) => {
     const f = fixture(t);
     const before = f.read();
@@ -248,18 +262,23 @@ for (const option of ['inspectionUnavailable', 'malformedInspection', 'missingIn
   });
 }
 
-test('requires another review if a notice publication date changes', (t) => {
+test('requires another review if a pending order publication date changes', (t) => {
   const f = fixture(t);
   const before = f.read();
   const result = f.run({ changedPublicationDate: true });
   assert.equal(result.status, 2, result.stderr);
-  assert.match(result.stderr, /Publication date changed for 2026-20943/);
+  assert.match(result.stderr, /Publication date changed for 2026-24913/);
   assert.deepEqual(f.read(), before);
 });
 
-test('keeps verifying when reviewed notices move from public inspection to publication', (t) => {
-  const f = fixture(t);
-  const result = f.run({ noticesPublished: true });
-  assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /published and public-inspection feeds, all reviewed/);
-});
+for (const option of ['ordersPublished', 'ordersInBothFeeds']) {
+  test(`stops for human review once the December 9 orders publish (${option})`, (t) => {
+    const f = fixture(t);
+    const before = f.read();
+    const result = f.run({ [option]: true });
+    assert.equal(result.status, 2, result.stderr);
+    assert.match(result.stderr, /PENDING ORDER\(S\) PUBLISHED IN THE FEDERAL REGISTER/);
+    assert.match(result.stderr, /2026-24914/);
+    assert.deepEqual(f.read(), before);
+  });
+}

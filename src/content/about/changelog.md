@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "Recent changes to quitting7oh.org: new pages, rewrites, design tweaks, and editorial sweeps. Newest entries first."
 category: "about"
-last_updated: "2026-11-29"
+last_updated: "2026-12-05"
 sort: 6
 ---
 
@@ -13,6 +13,47 @@ sort: 6
 -->
 
 This page tracks substantive changes to the site: new pages, rewrites, layout work, sourcing passes, editorial cleanups. Newest entries at the top. The same content lives in [`CHANGELOG.md`](https://github.com/quitting7oh/quitting7oh.org/blob/main/CHANGELOG.md) at the repo root, which is the source this page is generated from.
+
+## 2026-12-04
+
+### DEA temporary scheduling order for 7-OH filed for December 9
+
+- On December 4, 2026, DEA filed four coordinated documents on Federal
+  Register public inspection, all scheduled to publish December 9, 2026:
+  the [temporary scheduling order](https://www.federalregister.gov/public-inspection/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine)
+  placing 7-OH and mitragynine pseudoindoxyl above the combined
+  concentration (greater than 1 mg/g solid or 1 mg/mL liquid) or
+  mitragynine-ratio (below 100:1) threshold in Schedule I through
+  December 9, 2028 (`2026-24914`, Docket DEA-1570); a standalone
+  [replacement order](https://public-inspection.federalregister.gov/2026-24915.pdf)
+  keeping MGM-15 and MGM-16 in Schedule I without a threshold through
+  August 26, 2028 (`2026-24915`, Docket DEA-1644); a
+  [withdrawal of the August 26 combined order](https://public-inspection.federalregister.gov/2026-24916.pdf)
+  (`2026-24916`, Docket DEA-1644W); and a
+  [withdrawal of the July 6 7-OH notice](https://public-inspection.federalregister.gov/2026-24913.pdf)
+  (`2026-24913`, Docket DEA-1570W).
+- Updated [The Federal 7-OH Ban](/compounds/7-oh-ban) with
+  the December 4 filings, the December 9 effective date and two-year
+  term, registrant vs. consumer rules (no possession grace period),
+  DEA's stated intent to pursue formal permanent scheduling, and
+  published links for the October 14 notices.
+- Updated the site-wide scheduling banner
+  (`src/components/SchedulingBanner.astro`) to announce the December 9
+  effective date and bumped the dismissal key in
+  `src/components/SchedulingBanner.astro` and
+  `src/components/ThemeScript.astro` so readers who dismissed the
+  October notice see the order.
+- Updated regulatory status notes on the
+  [7-OH](/compounds/7-oh),
+  [Kratom Leaf](/compounds/kratom-leaf),
+  [Mitragynine Pseudoindoxyl](/compounds/mitragynine-pseudoindoxyl),
+  [MGM-15](/compounds/mgm15), and
+  [MGM-16](/compounds/mgm16) pages.
+- Updated `scripts/update-ban-status.mjs`, `scripts/test-ban-status.mjs`,
+  and `.github/workflows/update-ban-status.yml` to register all four
+  December 4 filings, check their December 9 publication date, and stop
+  for human review once they move from public inspection to the
+  published Federal Register feed.
 
 ## 2026-11-28
 

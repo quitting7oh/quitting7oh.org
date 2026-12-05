@@ -2,7 +2,7 @@
 title: "7-OH (7-Hydroxymitragynine)"
 description: "Concentrated 7-hydroxymitragynine, how it differs from kratom leaf, why dependence builds fast, and what makes it taperable."
 category: "compounds"
-last_updated: "2026-10-09"
+last_updated: "2026-12-04"
 sort: 2
 ---
 
@@ -11,12 +11,15 @@ sort: 2
 
 <!-- Separate introductory callouts. -->
 
-> **Regulatory news:** DEA filed a new 7-OH/pseudo notice on October 9,
-> 2026, proposing combined concentration and mitragynine-ratio limits.
-> The filing lists October 14 for publication; a new order could issue
-> November 13 at the earliest if publication happens that day. Pseudo,
-> MGM-15, and MGM-16 remain Schedule I under the August 26 order.
-> [The Federal 7-OH Ban](/compounds/7-oh-ban) covers the dates and scope.
+> **Federal scheduling order filed:** On December 4, 2026, DEA filed
+> a [temporary scheduling order](https://www.federalregister.gov/public-inspection/2026-24914/schedules-of-controlled-substances-temporary-placement-of-7-hydroxymitragynine-and-mitragynine)
+> placing 7-OH and mitragynine pseudoindoxyl above a combined
+> concentration and mitragynine-ratio threshold in **Schedule I**. The
+> order is scheduled to publish and take effect **December 9, 2026**,
+> running through December 9, 2028, with no consumer grace period.
+> MGM-15 and MGM-16 remain in Schedule I without a threshold.
+> [The Federal 7-OH Ban](/compounds/7-oh-ban) covers the dates, limits,
+> and planning options.
 
 7-OH is the compound this site is named after, and the compound most
 people here are trying to get off of. **It walks and talks like an opioid.**

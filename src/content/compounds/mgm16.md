@@ -2,7 +2,7 @@
 title: "MGM-16"
 description: "The fluorinated analog of MGM-15, a 2014 medicinal-chemistry compound named in scheduling proceedings but not documented in any US consumer product to date."
 category: "compounds"
-last_updated: "2026-08-28"
+last_updated: "2026-12-04"
 sort: 4
 ---
 
@@ -138,11 +138,16 @@ community sometimes uses.
 
 ## Regulatory status
 
-- **Federal (US):** MGM-16 is in **Schedule I** by name. DEA's
-  [temporary scheduling order](https://www.federalregister.gov/documents/2026/08/26/2026-17429/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and)
-  (Docket DEA-1644) published August 26, 2026, took effect the same
-  day, and runs until August 26, 2028. It covers MGM-16 alongside
-  MGM-15 and mitragynine pseudoindoxyl at any concentration. See
+- **Federal (US):** MGM-16 is in **Schedule I** by name at any
+  concentration. DEA's [August 26, 2026 temporary scheduling order](https://www.federalregister.gov/documents/2026/08/26/2026-17429/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and)
+  (Docket DEA-1644) placed MGM-16, MGM-15, and mitragynine
+  pseudoindoxyl in Schedule I effective that day. On December 4, 2026,
+  DEA filed a [standalone replacement order](https://public-inspection.federalregister.gov/2026-24915.pdf)
+  (scheduled to publish December 9) alongside a [withdrawal of the
+  combined August 26 order](https://public-inspection.federalregister.gov/2026-24916.pdf)
+  so pseudo can move onto the 7-OH threshold order. MGM-16 and MGM-15
+  stay in Schedule I without a threshold on the original August 26,
+  2026 through August 26, 2028 term. See
   [The Federal 7-OH Ban](/compounds/7-oh-ban) for dates and process.
 - **Ohio:** covered generically under the
   [Ohio Admin Code 4729:9-1-01.1 "mitragynine-related compounds"

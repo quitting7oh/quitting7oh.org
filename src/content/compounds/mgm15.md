@@ -2,7 +2,7 @@
 title: "MGM-15"
 description: "MGM-15 (dihydro-7-hydroxymitragynine), the long-acting reduced 7-OH. The same compound sold under the labels MIT-A and (mislabeled) DHM. Chemistry, the COA-testing problem, regulatory landscape, taper plan, Suboxone induction notes."
 category: "compounds"
-last_updated: "2026-11-19"
+last_updated: "2026-12-04"
 sort: 3
 ---
 
@@ -84,7 +84,7 @@ Restrictions on standalone 7-OH at the U.S. state level in 2025 drove the market
 - **Ohio.** OAC 4729:9-1-01.1 (effective [Dec 12, 2025 per Gov. DeWine announcement](https://governor.ohio.gov/media/news-and-media/governor-dewine-updates-request-to-board-of-pharmacy-to-schedule-kratom-compounds-as-illegal-drugs)) explicitly names "7-hydroxymitragynine; Mitragynine pseudoindoxyl; **Dihydro-7-hydroxy mitragynine**; and 7-acetoxymitragynine." Ohio is the only state rule located that names MGM-15 by chemical name.
 - **Tennessee, Mississippi, South Carolina, and other states** have variously restricted 7-OH. MIT-A and DHM market presence concentrates in these jurisdictions.
 - **Older kratom-ban states** (AL, AR, IN, RI, VT, WI) have broad bans that presumptively capture MGM-15 as a kratom-derived compound.
-- **Federal.** MGM-15 is in **Schedule I**. DEA's [temporary scheduling order](https://www.federalregister.gov/documents/2026/08/26/2026-17429/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and) (Docket DEA-1644) published August 26, 2026, took effect the same day, and runs until August 26, 2028. It also covers mitragynine pseudoindoxyl and MGM-16 at any concentration. Possession of any quantity is unlawful. See [The Federal 7-OH Ban](/compounds/7-oh-ban) for dates and process.
+- **Federal.** MGM-15 is in **Schedule I** at any concentration. DEA's [August 26, 2026 temporary scheduling order](https://www.federalregister.gov/documents/2026/08/26/2026-17429/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and) (Docket DEA-1644) placed MGM-15, MGM-16, and mitragynine pseudoindoxyl in Schedule I effective that day. On December 4, 2026, DEA filed a [standalone replacement order](https://public-inspection.federalregister.gov/2026-24915.pdf) (scheduled to publish December 9) alongside a [withdrawal of the combined August 26 order](https://public-inspection.federalregister.gov/2026-24916.pdf) so pseudo can move onto the 7-OH threshold order. MGM-15 and MGM-16 stay in Schedule I without a threshold on the original August 26, 2026 through August 26, 2028 term, and possession of any quantity remains unlawful. See [The Federal 7-OH Ban](/compounds/7-oh-ban) for dates and process.
 
 **The regulatory-niche pattern.** The geographic concentration of MIT-A and DHM products in Florida specifically, where the rule names 7-OH only and the 400 ppm threshold creates space for a product that reads as "mitragynine plus trace 7-OH" on GC-MS, is the clearest example of a regulatory gap filling. Ohio's December 2025 rule, naming dihydro-7-hydroxy mitragynine by name, started closing it. The pattern is observable; producer intent is consistent with the evidence without being directly proven.
 
