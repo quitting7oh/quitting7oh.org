@@ -2,15 +2,17 @@
 title: "7-Pseudoindoxyl / MP (Mitragynine Pseudoindoxyl)"
 description: "Mitragynine pseudoindoxyl (MP, or pseudo): tighter mu-opioid binding than 7-OH, Schedule I status, overdose and labeling risks, and harder Suboxone induction."
 category: "compounds"
-last_updated: "2026-11-21"
+last_updated: "2026-12-05"
 sort: 6
 ---
-> **Pseudo is banned.** DEA placed mitragynine pseudoindoxyl in
-> Schedule I effective August 26, 2026, running through August 26,
-> 2028. Possession of any quantity is a federal offense, with no grace
-> period for consumers. See
-> [The Federal 7-OH Ban](/compounds/7-oh-ban) for the dates, the scope,
-> and what to do if you're still using.
+> **Pseudo is Schedule I.** DEA placed mitragynine pseudoindoxyl in
+> Schedule I at any concentration on August 26, 2026. Effective
+> **December 9, 2026** (through December 9, 2028), DEA's
+> [replacement order](https://www.federalregister.gov/d/2026-24914)
+> places pseudo and 7-OH above a combined threshold in Schedule I,
+> with no consumer grace period. See
+> [The Federal 7-OH Ban](/compounds/7-oh-ban) for the dates, limits,
+> and planning options.
 
 ## General risks
 - **Despite the "safer opioid" academic framing, MP is still a potent MOR agonist** with full opioid-class dependence, withdrawal, and overdose risk in real-world unregulated use.
@@ -20,7 +22,7 @@ sort: 6
 - Products labeled MP, [7-OH](/compounds/7-oh), or "pseudoindoxyl kratom" frequently contain a mix of compounds. **What's on the label is not necessarily what's in the bottle.**
 
 ## Legal status
-MP is named in state-level scheduling actions targeting mitragynine-derived semi-synthetics. It is now in **Schedule I** federally: DEA's [temporary scheduling order](https://www.federalregister.gov/documents/2026/08/26/2026-17429/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and) (Docket DEA-1644) published August 26, 2026, took effect the same day, and runs until August 26, 2028. It names MP alongside MGM-15 and MGM-16 at any concentration, and possession of any quantity is unlawful. See [The Federal 7-OH Ban](/compounds/7-oh-ban) for dates and process.
+MP is named in state-level scheduling actions targeting mitragynine-derived semi-synthetics. At the federal level, DEA's [August 26, 2026 temporary scheduling order](https://www.federalregister.gov/documents/2026/08/26/2026-17429/schedules-of-controlled-substances-temporary-placement-of-mitragynine-pseudoindoxyl-mgm-15-and) (Docket DEA-1644) placed MP in **Schedule I** at any concentration alongside MGM-15 and MGM-16. Effective **December 9, 2026**, DEA withdrew that August 26 order ([document 2026-24916](https://www.federalregister.gov/d/2026-24916), Docket DEA-1644W) and replaced it with a [combined threshold order](https://www.federalregister.gov/d/2026-24914) (Docket DEA-1570) placing MP and 7-OH in Schedule I through **December 9, 2028** whenever either compound alone, or their combined amount, exceeds 1 mg/g in solids (1 mg/mL in liquids) or has a mitragynine ratio below 100:1. See [The Federal 7-OH Ban](/compounds/7-oh-ban) for dates, threshold examples, and process.
 
 # 7-Pseudoindoxyl / MP (Mitragynine Pseudoindoxyl)
 

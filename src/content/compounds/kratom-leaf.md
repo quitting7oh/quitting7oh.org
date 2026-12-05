@@ -2,7 +2,7 @@
 title: "Kratom Leaf & Mitragynine"
 description: "Kratom basics, what mitragynine does in the body, how it relates to 7-OH, and why concentrated 7-OH products are not the same thing as leaf."
 category: "compounds"
-last_updated: "2026-08-28"
+last_updated: "2026-12-05"
 sort: 1
 ---
 
@@ -304,21 +304,22 @@ mitragynine extract product instead of plain leaf is covered on
 along with the product-contamination concerns specific to that
 route.
 
-## Regulatory status (as of 2026-07-03)
+## Regulatory status
 
 - **Kratom (mitragynine, leaf):** not federally scheduled. FDA
   considers kratom-containing dietary supplements adulterated and
   maintains [Import Alert 54-15](https://www.accessdata.fda.gov/cms_ia/importalert_1137.html)
   on bulk *M. speciosa* material
   ([FDA on kratom](https://www.fda.gov/news-events/public-health-focus/fda-and-kratom)).
-- **7-OH:** not yet federally scheduled, but the clock has run out. DEA
-  filed a notice of intent to temporarily place 7-OH above a 0.05% /
-  1 mg threshold in **Schedule I**, and the 30-day waiting period
-  expired August 5, 2026, so the order can publish any business day.
-  Three related synthetics (pseudo, MGM-15, MGM-16) went into
-  Schedule I on August 26, 2026. Leaf below the threshold is explicitly
-  outside both actions. Dates, scope, and process:
-  [The Federal 7-OH Ban](/compounds/7-oh-ban).
+- **7-OH and related synthetics:** effective **December 9, 2026**
+  (through December 9, 2028), DEA's [temporary scheduling order](https://www.federalregister.gov/d/2026-24914)
+  places 7-OH and mitragynine pseudoindoxyl in **Schedule I** when
+  either compound alone, or their combined amount, exceeds 1 mg/g in
+  solids (1 mg/mL in liquids) or has a mitragynine ratio below 100:1.
+  Plain kratom leaf that meets both limits falls outside this
+  Schedule I order. MGM-15 and MGM-16 remain in Schedule I at any
+  concentration through August 26, 2028. Dates, threshold examples,
+  and companion filings: [The Federal 7-OH Ban](/compounds/7-oh-ban).
 - **State actions:** Louisiana placed mitragynine and 7-OH in state
   Schedule I effective Aug 1, 2025. Ohio enacted an emergency rule
   Dec 12, 2025 banning kratom-related products except pure-mitragynine

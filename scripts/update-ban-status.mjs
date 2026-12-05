@@ -37,12 +37,16 @@ const REVIEWED_DOCS = new Map([
   ['2026-13580', 'Jul 6, 2026 — DEA notice of intent, 7-OH above a threshold (DEA-1570)'],
   ['2026-13581', 'Jul 6, 2026 — DEA notice of intent, pseudo / MGM-15 / MGM-16 (DEA-1644)'],
   ['2026-13608', 'Jul 6, 2026 — HHS OASH request for information (HHS-OASH-2026-0232)'],
-  ['2026-17429', 'Aug 26, 2026 — DEA temporary scheduling ORDER, pseudo / MGM-15 / MGM-16 (in effect)'],
+  ['2026-17429', 'Aug 26, 2026 — DEA temporary scheduling ORDER, pseudo / MGM-15 / MGM-16 (withdrawal scheduled Dec 9)'],
   ['2026-17409', 'Aug 26, 2026 — HHS OASH comment period extended to Sep 10, 2026'],
   ['2026-13364', 'Jul 1, 2026 — DEA notice of intent, SR-17018 and three other synthetic opioids (DEA-1665)'],
   ['2026-17531', 'Aug 27, 2026 — DEA temporary scheduling ORDER, SR-17018 / 5,6-dichloro desmethylchlorphine (in effect)'],
-  ['2026-20943', 'Filed Oct 9, 2026 — new 7-OH/pseudo threshold NOI; publication scheduled Oct 14 (DEA-1570)'],
-  ['2026-20942', 'Filed Oct 9, 2026 — companion MGM-15/MGM-16 NOI; existing controls remain (DEA-1644)'],
+  ['2026-20943', 'Oct 14, 2026 — revised 7-OH/pseudo threshold NOI (DEA-1570)'],
+  ['2026-20942', 'Oct 14, 2026 — companion MGM-15/MGM-16 NOI (DEA-1644)'],
+  ['2026-24913', 'Filed Dec 4, 2026 — withdrawal of Jul 6, 2026 7-OH NOI; publication scheduled Dec 9 (DEA-1570W)'],
+  ['2026-24914', 'Filed Dec 4, 2026 — DEA temporary scheduling ORDER, 7-OH and pseudo above threshold; publication scheduled Dec 9 (DEA-1570)'],
+  ['2026-24915', 'Filed Dec 4, 2026 — DEA temporary scheduling ORDER, MGM-15 and MGM-16; publication scheduled Dec 9 (DEA-1644)'],
+  ['2026-24916', 'Filed Dec 4, 2026 — withdrawal of Aug 26, 2026 pseudo/MGM-15/MGM-16 order; publication scheduled Dec 9 (DEA-1644W)'],
 ]);
 
 /**
@@ -53,11 +57,15 @@ const REVIEWED_DOCS = new Map([
  */
 const SEARCH_TERMS = ['7-hydroxymitragynine', 'MGM-15', 'MGM-16', 'SR-17018'];
 
-// The page's conditional earliest-order date depends on these dates.
+// Effective dates and timelines on the ban page depend on these dates.
 // A rescheduled filing needs another review before any date refresh.
 const EXPECTED_PUBLICATION_DATES = new Map([
   ['2026-20943', '2026-10-14'],
   ['2026-20942', '2026-10-14'],
+  ['2026-24913', '2026-12-09'],
+  ['2026-24914', '2026-12-09'],
+  ['2026-24915', '2026-12-09'],
+  ['2026-24916', '2026-12-09'],
 ]);
 
 /**
@@ -119,9 +127,14 @@ for (const feed of ['documents', 'public-inspection-documents']) {
           }
           const filedDate = d.filed_at?.slice(0, 10);
           if (d.publication_date >= FLOOR_DATE || filedDate >= FLOOR_DATE) {
-            // Deduplicate across terms and feeds; a pending notice is
-            // reviewed before its publication, without treating it as an order.
-            byNumber.set(d.document_number, { ...d, feed });
+            // Deduplicate across terms and feeds; preserve published=true if a
+            // filing appears in both feeds on publication morning.
+            const prev = byNumber.get(d.document_number);
+            byNumber.set(d.document_number, {
+              ...d,
+              feed,
+              published: Boolean(prev?.published || feed === 'documents'),
+            });
           }
         }
       } catch (error) {
@@ -169,8 +182,8 @@ if (missing.length > 0) {
 
 console.log(
   `Federal Register: ${inScope.length} document(s) since ${FLOOR_DATE} across ` +
-    `${SEARCH_TERMS.length} search terms in published and public-inspection feeds, all reviewed. ` +
-    `No order on the 7-OH threshold as of ${monthDayYear}.`,
+    `${SEARCH_TERMS.length} search terms in published and public-inspection feeds, all reviewed ` +
+    `as of ${monthDayYear}.`,
 );
 
 // The workflow runs after each of the Federal Register's publication
@@ -250,13 +263,6 @@ page = mustReplace(
   /\*\*Last verified against primary sources on [A-Z][a-z]+ \d+, \d{4}\.\*\*/,
   `**Last verified against primary sources on ${monthDayYear}.**`,
   'verified-against-sources line',
-);
-page = mustReplace(
-  PAGE,
-  page,
-  /\*\*As of [A-Z][a-z]+ \d+, \d{4}, (\[7-OH\]\(\/compounds\/7-oh\)|7-OH) is not federally scheduled\.\*\*/,
-  `**As of ${monthDayYear}, $1 is not federally scheduled.**`,
-  'status as-of line',
 );
 page = mustReplace(
   PAGE,
