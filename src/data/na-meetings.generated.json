@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T17:17:01.299Z",
+  "fetched_at": "2026-12-06T17:32:45.450Z",
   "source": "https://na.org/meetingsearch/virtual-meeting-search/",
   "attribution": "Data from na.org, used with NAWS permission. Not affiliated with Narcotics Anonymous.",
   "filters": {
@@ -7,25 +7,25 @@
     "language": "English"
   },
   "raw_per_day_counts": {
-    "Sunday": 1010,
-    "Monday": 1106,
+    "Sunday": 1009,
+    "Monday": 1108,
     "Tuesday": 1020,
-    "Wednesday": 1078,
-    "Thursday": 1033,
+    "Wednesday": 1076,
+    "Thursday": 1032,
     "Friday": 983,
-    "Saturday": 958
+    "Saturday": 957
   },
-  "raw_total": 7188,
-  "filtered_total": 3975,
+  "raw_total": 7185,
+  "filtered_total": 3974,
   "tag_counts": {
-    "Format Varies": 674,
+    "Format Varies": 677,
     "Topic/Discussion": 155,
     "Concepts Study": 15,
     "Guiding Principles Study": 36,
     "Step/Tradition": 55,
     "Discussion": 995,
     "Hybrid Meeting": 704,
-    "Just For Today Study": 558,
+    "Just For Today Study": 557,
     "Topic": 231,
     "Newcomer": 337,
     "Women": 183,
@@ -36,13 +36,13 @@
     "Speaker": 385,
     "Men": 65,
     "LGBTQ+": 119,
-    "Living Clean Study": 121,
+    "Living Clean Study": 120,
     "Phone Meeting": 93,
     "Questions & Answers": 44,
     "Basic Text Study": 187,
     "Traditions Study": 67,
     "It Works Study": 61,
-    "Spiritual Principle a Day Study": 61,
+    "Spiritual Principle a Day Study": 59,
     "IP Study": 62,
     "Children Welcome": 38,
     "Step Working Guides Study": 50,
@@ -57,7 +57,7 @@
     "Restricted Access": 2
   },
   "platform_counts": {
-    "Zoom": 3653,
+    "Zoom": 3652,
     "Online meeting": 36,
     "Phone Call": 90,
     "Google Meet": 12,
@@ -115,7 +115,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3032",
+      "id": "ID-ROW-3026",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -134,7 +134,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4353",
+      "id": "ID-ROW-4343",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -156,7 +156,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1393",
+      "id": "ID-ROW-1394",
       "name": "Greater Than Ourselves Group",
       "formatTags": [
         "Concepts Study",
@@ -179,7 +179,7 @@
       "city": "Huntington"
     },
     {
-      "id": "ID-ROW-6615",
+      "id": "ID-ROW-6612",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -323,7 +323,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-930",
+      "id": "ID-ROW-931",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -366,7 +366,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2427",
+      "id": "ID-ROW-2428",
       "name": "Grupo Solo no Puedo per Juntas Si",
       "formatTags": [
         "Women"
@@ -387,7 +387,7 @@
       "city": "Desert Hot Springs"
     },
     {
-      "id": "ID-ROW-2761",
+      "id": "ID-ROW-2762",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -453,7 +453,7 @@
       "city": "San Pedro"
     },
     {
-      "id": "ID-ROW-3600",
+      "id": "ID-ROW-3594",
       "name": "Message of Hope Group",
       "formatTags": [
         "Guiding Principles Study",
@@ -476,7 +476,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3655",
+      "id": "ID-ROW-3649",
       "name": "Living Principles With a Purpose Group",
       "formatTags": [
         "Topic/Discussion"
@@ -497,7 +497,7 @@
       "city": "Atlanta"
     },
     {
-      "id": "ID-ROW-4066",
+      "id": "ID-ROW-4056",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -580,7 +580,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5433",
+      "id": "ID-ROW-5429",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Newcomer",
@@ -603,7 +603,7 @@
       "city": "Orlando"
     },
     {
-      "id": "ID-ROW-5482",
+      "id": "ID-ROW-5478",
       "name": "Restless Spirits Men's Group",
       "formatTags": [
         "Discussion",
@@ -668,7 +668,7 @@
       "city": "Toms River"
     },
     {
-      "id": "ID-ROW-6017",
+      "id": "ID-ROW-6014",
       "name": "Spiritually Speaking Group",
       "formatTags": [
         "Literature Study"
@@ -710,7 +710,7 @@
       "city": "Ventura"
     },
     {
-      "id": "ID-ROW-3266",
+      "id": "ID-ROW-3260",
       "name": "Just For Today Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -860,7 +860,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-4052",
+      "id": "ID-ROW-4042",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -1032,7 +1032,7 @@
       "city": "New Brunswick"
     },
     {
-      "id": "ID-ROW-938",
+      "id": "ID-ROW-939",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -1120,7 +1120,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3524",
+      "id": "ID-ROW-3518",
       "name": "Let Them Be Group",
       "formatTags": [
         "Discussion",
@@ -1183,7 +1183,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-4696",
+      "id": "ID-ROW-4686",
       "name": "No Name Group",
       "formatTags": [
         "Speaker"
@@ -1244,7 +1244,7 @@
       "city": "Tampa"
     },
     {
-      "id": "ID-ROW-6653",
+      "id": "ID-ROW-6650",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -1328,7 +1328,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-987",
+      "id": "ID-ROW-990",
       "name": "Easy Does it Group",
       "formatTags": [
         "Format Varies",
@@ -1432,7 +1432,7 @@
       "city": "South Lake Tahoe"
     },
     {
-      "id": "ID-ROW-3082",
+      "id": "ID-ROW-3076",
       "name": "It's A We Program Group",
       "formatTags": [
         "It Works Study"
@@ -1777,7 +1777,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6249",
+      "id": "ID-ROW-6246",
       "name": "Sunday Wakeup Group",
       "formatTags": [
         "Newcomer",
@@ -2011,7 +2011,7 @@
       "city": "Vallejo"
     },
     {
-      "id": "ID-ROW-1203",
+      "id": "ID-ROW-1200",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -2473,7 +2473,7 @@
       "city": "Greenbelt"
     },
     {
-      "id": "ID-ROW-1161",
+      "id": "ID-ROW-1162",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -2837,7 +2837,7 @@
       "city": "Sonoma"
     },
     {
-      "id": "ID-ROW-5996",
+      "id": "ID-ROW-5993",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -3639,7 +3639,7 @@
       "city": "Columbus"
     },
     {
-      "id": "ID-ROW-7001",
+      "id": "ID-ROW-6998",
       "name": "Without Gods Group",
       "formatTags": [
         "Format Varies",
@@ -3898,7 +3898,7 @@
       "city": "Roxbury"
     },
     {
-      "id": "ID-ROW-1389",
+      "id": "ID-ROW-1390",
       "name": "Gratitude Gals Group",
       "formatTags": [
         "Women"
@@ -3984,7 +3984,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3448",
+      "id": "ID-ROW-3442",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -4026,7 +4026,7 @@
       "city": "Birmingham"
     },
     {
-      "id": "ID-ROW-3716",
+      "id": "ID-ROW-3710",
       "name": "Lunch Bunch Group",
       "formatTags": [
         "Discussion",
@@ -4197,7 +4197,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-5379",
+      "id": "ID-ROW-5375",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Basic Text Study",
@@ -4221,7 +4221,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5387",
+      "id": "ID-ROW-5383",
       "name": "Recovery is Possible Step Working Group",
       "formatTags": [
         "Discussion",
@@ -4287,7 +4287,7 @@
       "city": "Atlantic City"
     },
     {
-      "id": "ID-ROW-6031",
+      "id": "ID-ROW-6028",
       "name": "Spiritual Principles at Noon Group",
       "formatTags": [
         "Format Varies"
@@ -4374,7 +4374,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-6384",
+      "id": "ID-ROW-6381",
       "name": "There Seems to be This Alternative Group",
       "formatTags": [
         "Just For Today Study"
@@ -4482,7 +4482,7 @@
       "city": "South Miami"
     },
     {
-      "id": "ID-ROW-5859",
+      "id": "ID-ROW-5856",
       "name": "Silver Lining Group",
       "formatTags": [
         "Just For Today Study",
@@ -4504,7 +4504,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5971",
+      "id": "ID-ROW-5968",
       "name": "Spirit of Our Traditions Group",
       "formatTags": [
         "Guiding Principles Study",
@@ -4588,7 +4588,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-5480",
+      "id": "ID-ROW-5476",
       "name": "Renegades of NA Group",
       "formatTags": [
         "Topic/Discussion"
@@ -4609,7 +4609,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5551",
+      "id": "ID-ROW-5547",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -4651,7 +4651,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6358",
+      "id": "ID-ROW-6355",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -4675,7 +4675,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6435",
+      "id": "ID-ROW-6432",
       "name": "Tire Barn Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -4740,7 +4740,7 @@
       "city": "Tampa"
     },
     {
-      "id": "ID-ROW-7151",
+      "id": "ID-ROW-7148",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -4824,7 +4824,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-5904",
+      "id": "ID-ROW-5901",
       "name": "Snatch Patch Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -4972,7 +4972,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5332",
+      "id": "ID-ROW-5328",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Children Welcome",
@@ -4996,7 +4996,7 @@
       "city": "Dallas/Ft Worth"
     },
     {
-      "id": "ID-ROW-5885",
+      "id": "ID-ROW-5882",
       "name": "Sisters on Sundays",
       "formatTags": [
         "Literature Study",
@@ -5018,7 +5018,7 @@
       "city": "Twin Cities"
     },
     {
-      "id": "ID-ROW-5974",
+      "id": "ID-ROW-5971",
       "name": "Spirit of Tradition Group",
       "formatTags": [
         "Speaker/Discussion"
@@ -5128,7 +5128,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6876",
+      "id": "ID-ROW-6874",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -5310,7 +5310,7 @@
       "city": "Manhattan"
     },
     {
-      "id": "ID-ROW-5236",
+      "id": "ID-ROW-5232",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -5397,7 +5397,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-2806",
+      "id": "ID-ROW-2805",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -5479,7 +5479,7 @@
       "city": "Detroit"
     },
     {
-      "id": "ID-ROW-6012",
+      "id": "ID-ROW-6009",
       "name": "Spiritual Journey Women's NA Meeting",
       "formatTags": [
         "Women"
@@ -5500,7 +5500,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6193",
+      "id": "ID-ROW-6190",
       "name": "Strong Women of NA Group",
       "formatTags": [
         "Basic Text Study",
@@ -5526,7 +5526,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-6351",
+      "id": "ID-ROW-6348",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -5615,7 +5615,7 @@
       "city": "Leominster"
     },
     {
-      "id": "ID-ROW-6367",
+      "id": "ID-ROW-6364",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -5700,7 +5700,7 @@
       "city": "Houston"
     },
     {
-      "id": "ID-ROW-992",
+      "id": "ID-ROW-993",
       "name": "Easy Does It Group",
       "formatTags": [
         "Format Varies",
@@ -5723,7 +5723,7 @@
       "city": "Craig"
     },
     {
-      "id": "ID-ROW-1065",
+      "id": "ID-ROW-1066",
       "name": "Everything Under the Sun Group",
       "formatTags": [
         "Literature Study",
@@ -5768,7 +5768,7 @@
       "city": "Kihei"
     },
     {
-      "id": "ID-ROW-3493",
+      "id": "ID-ROW-3487",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -5810,7 +5810,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-3920",
+      "id": "ID-ROW-3911",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -5872,7 +5872,7 @@
       "city": "Saint Louis"
     },
     {
-      "id": "ID-ROW-5121",
+      "id": "ID-ROW-5117",
       "name": "Progress Not Perfection Group",
       "formatTags": [
         "Format Varies"
@@ -5959,7 +5959,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6182",
+      "id": "ID-ROW-6179",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -6065,7 +6065,7 @@
       "city": "Rochester"
     },
     {
-      "id": "ID-ROW-957",
+      "id": "ID-ROW-958",
       "name": "East End Group",
       "formatTags": [],
       "closed": "Open",
@@ -6084,7 +6084,7 @@
       "city": "Sag Amagansett"
     },
     {
-      "id": "ID-ROW-1110",
+      "id": "ID-ROW-1111",
       "name": "Finding Our Place Group",
       "formatTags": [
         "Format Varies",
@@ -6147,7 +6147,7 @@
       "city": "Crescent City"
     },
     {
-      "id": "ID-ROW-3703",
+      "id": "ID-ROW-3697",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Format Varies",
@@ -6210,7 +6210,7 @@
       "city": "Austin"
     },
     {
-      "id": "ID-ROW-4578",
+      "id": "ID-ROW-4568",
       "name": "New Journey Group",
       "formatTags": [
         "Basic Text Study"
@@ -6466,7 +6466,7 @@
       "city": "Nederland"
     },
     {
-      "id": "ID-ROW-1306",
+      "id": "ID-ROW-1307",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -6577,7 +6577,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-2986",
+      "id": "ID-ROW-2980",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -6703,7 +6703,7 @@
       "city": "Santa Fe"
     },
     {
-      "id": "ID-ROW-3447",
+      "id": "ID-ROW-3441",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies",
@@ -6834,7 +6834,7 @@
       "city": "Winston-Salem"
     },
     {
-      "id": "ID-ROW-4667",
+      "id": "ID-ROW-4657",
       "name": "No Matter What Meeting",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -6941,7 +6941,7 @@
       "city": "Minneapolis"
     },
     {
-      "id": "ID-ROW-5022",
+      "id": "ID-ROW-5018",
       "name": "Peace of Recovery Group",
       "formatTags": [],
       "closed": "Closed",
@@ -7043,7 +7043,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5556",
+      "id": "ID-ROW-5552",
       "name": "Rising in Recovery Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -7064,7 +7064,7 @@
       "city": "Tyler"
     },
     {
-      "id": "ID-ROW-5737",
+      "id": "ID-ROW-5734",
       "name": "Self Care Sunday Group",
       "formatTags": [
         "Discussion",
@@ -7257,7 +7257,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6449",
+      "id": "ID-ROW-6441",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -7278,7 +7278,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6498",
+      "id": "ID-ROW-6495",
       "name": "Topic of Cancer Group",
       "formatTags": [
         "Format Varies"
@@ -7324,7 +7324,7 @@
       "city": "Colorado Springs"
     },
     {
-      "id": "ID-ROW-6629",
+      "id": "ID-ROW-6626",
       "name": "Unity Virtual Group",
       "formatTags": [
         "Discussion"
@@ -7407,7 +7407,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-7079",
+      "id": "ID-ROW-7076",
       "name": "Women of Worth Group",
       "formatTags": [
         "Spiritual Principle a Day Study",
@@ -7566,7 +7566,7 @@
       "city": "Newark"
     },
     {
-      "id": "ID-ROW-1269",
+      "id": "ID-ROW-1270",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -7612,7 +7612,7 @@
       "city": "Harlem"
     },
     {
-      "id": "ID-ROW-2912",
+      "id": "ID-ROW-2913",
       "name": "Hope Rising Group",
       "formatTags": [
         "Basic Text Study",
@@ -7695,7 +7695,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5108",
+      "id": "ID-ROW-5104",
       "name": "Principles to Freedom",
       "formatTags": [
         "Discussion",
@@ -7717,7 +7717,7 @@
       "city": "Denver"
     },
     {
-      "id": "ID-ROW-5439",
+      "id": "ID-ROW-5435",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -7759,7 +7759,7 @@
       "city": "Torrance"
     },
     {
-      "id": "ID-ROW-5922",
+      "id": "ID-ROW-5919",
       "name": "Solution Seekers Group",
       "formatTags": [
         "Literature Study",
@@ -7867,7 +7867,7 @@
       "city": "Amesbury"
     },
     {
-      "id": "ID-ROW-7114",
+      "id": "ID-ROW-7111",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -8100,7 +8100,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-700",
+      "id": "ID-ROW-701",
       "name": "Conscious Contact Group",
       "formatTags": [
         "Format Varies"
@@ -8189,7 +8189,7 @@
       "city": "Athens"
     },
     {
-      "id": "ID-ROW-1398",
+      "id": "ID-ROW-1399",
       "name": "Green Mountain Men Group",
       "formatTags": [
         "Men"
@@ -8291,7 +8291,7 @@
       "city": "Tracy"
     },
     {
-      "id": "ID-ROW-3090",
+      "id": "ID-ROW-3084",
       "name": "It's A We Program Group",
       "formatTags": [
         "Format Varies",
@@ -8440,7 +8440,7 @@
       "city": "Manassas"
     },
     {
-      "id": "ID-ROW-3735",
+      "id": "ID-ROW-3726",
       "name": "Making a Healthy U",
       "formatTags": [
         "Just For Today Study"
@@ -8461,7 +8461,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-3889",
+      "id": "ID-ROW-3880",
       "name": "Miracle on 22nd Street Group",
       "formatTags": [
         "Discussion",
@@ -8677,7 +8677,7 @@
       "city": "Paradise"
     },
     {
-      "id": "ID-ROW-5119",
+      "id": "ID-ROW-5115",
       "name": "Progressive Recovery Group",
       "formatTags": [],
       "closed": "Open",
@@ -8762,7 +8762,7 @@
       "city": "Providence"
     },
     {
-      "id": "ID-ROW-5386",
+      "id": "ID-ROW-5382",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -9110,7 +9110,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-6218",
+      "id": "ID-ROW-6215",
       "name": "Sunday Funday Group",
       "formatTags": [
         "Speaker/Discussion"
@@ -9172,7 +9172,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-6241",
+      "id": "ID-ROW-6238",
       "name": "Sunday Second Chance Group",
       "formatTags": [],
       "closed": "Closed",
@@ -9420,7 +9420,7 @@
       "city": "Prescott"
     },
     {
-      "id": "ID-ROW-7124",
+      "id": "ID-ROW-7121",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Speaker/Discussion"
@@ -9567,7 +9567,7 @@
       "platform": "Zoom",
       "joinUrl": "https://us05web.zoom.us/j/85340936226?pwd=yWtjJy9a2SYzYXHGDYyOMdmMD8afKZ.1",
       "rawLink": "https://us05web.zoom.us/j/85340936226?pwd=yWtjJy9a2SYzYXHGDYyOMdmMD8afKZ.1",
-      "passcode": "",
+      "passcode": "abp",
       "hasEmbeddedPasscode": true,
       "roomNumber": "853 4093 6226",
       "notes": "",
@@ -9736,7 +9736,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4646",
+      "id": "ID-ROW-4636",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -9776,7 +9776,7 @@
       "city": "Port Allegany"
     },
     {
-      "id": "ID-ROW-5200",
+      "id": "ID-ROW-5196",
       "name": "Quarantine in Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -9797,7 +9797,7 @@
       "city": "Aurora"
     },
     {
-      "id": "ID-ROW-5965",
+      "id": "ID-ROW-5962",
       "name": "Spin Wheel of Serenity Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -9866,7 +9866,7 @@
       "city": "Westford"
     },
     {
-      "id": "ID-ROW-6314",
+      "id": "ID-ROW-6311",
       "name": "Terminally Unique Group",
       "formatTags": [
         "LGBTQ+"
@@ -10038,7 +10038,7 @@
       "city": "Hollywood"
     },
     {
-      "id": "ID-ROW-705",
+      "id": "ID-ROW-706",
       "name": "Conscious Contact Group",
       "formatTags": [
         "Discussion",
@@ -10228,7 +10228,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3832",
+      "id": "ID-ROW-3823",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -10316,7 +10316,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4822",
+      "id": "ID-ROW-4812",
       "name": "NUTS Group",
       "formatTags": [
         "It Works Study",
@@ -10379,7 +10379,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6221",
+      "id": "ID-ROW-6218",
       "name": "Sunday Literature Study Group",
       "formatTags": [
         "Literature Study"
@@ -10422,7 +10422,7 @@
       "city": "Pompano Beach"
     },
     {
-      "id": "ID-ROW-6315",
+      "id": "ID-ROW-6312",
       "name": "Terminally Unique Group",
       "formatTags": [
         "Format Varies",
@@ -10466,7 +10466,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-6391",
+      "id": "ID-ROW-6388",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Format Varies"
@@ -10487,7 +10487,7 @@
       "city": "Tyler"
     },
     {
-      "id": "ID-ROW-6409",
+      "id": "ID-ROW-6406",
       "name": "The With Group",
       "formatTags": [],
       "closed": "Closed",
@@ -10572,7 +10572,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-5204",
+      "id": "ID-ROW-5200",
       "name": "Quarantine Your Addiction Group",
       "formatTags": [
         "Basic Text Study"
@@ -10637,7 +10637,7 @@
       "city": "Hillsboro"
     },
     {
-      "id": "ID-ROW-3013",
+      "id": "ID-ROW-3007",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study"
@@ -10658,7 +10658,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-4365",
+      "id": "ID-ROW-4355",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Just For Today Study",
@@ -10769,7 +10769,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4100",
+      "id": "ID-ROW-4090",
       "name": "Musical Miracles Group",
       "formatTags": [
         "Discussion",
@@ -10795,7 +10795,7 @@
       "city": "Columbus"
     },
     {
-      "id": "ID-ROW-4565",
+      "id": "ID-ROW-4555",
       "name": "New Frontiers Group",
       "formatTags": [
         "Discussion",
@@ -10880,7 +10880,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5283",
+      "id": "ID-ROW-5279",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "Topic"
@@ -10901,7 +10901,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-5323",
+      "id": "ID-ROW-5319",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -10981,7 +10981,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-4340",
+      "id": "ID-ROW-4330",
       "name": "NA Means Necessary",
       "formatTags": [],
       "closed": "Open",
@@ -11164,7 +11164,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7144",
+      "id": "ID-ROW-7141",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -11185,7 +11185,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3515",
+      "id": "ID-ROW-3509",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
@@ -11292,7 +11292,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3038",
+      "id": "ID-ROW-3032",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -11311,7 +11311,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4352",
+      "id": "ID-ROW-4342",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -11333,7 +11333,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6614",
+      "id": "ID-ROW-6611",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -11412,7 +11412,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-2755",
+      "id": "ID-ROW-2756",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -11649,7 +11649,7 @@
       "city": "Madison"
     },
     {
-      "id": "ID-ROW-929",
+      "id": "ID-ROW-930",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -11755,7 +11755,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-1370",
+      "id": "ID-ROW-1371",
       "name": "Grace and Grit Group",
       "formatTags": [
         "Format Varies",
@@ -11884,7 +11884,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3604",
+      "id": "ID-ROW-3598",
       "name": "Message of Hope Group",
       "formatTags": [
         "Just For Today Study",
@@ -11926,7 +11926,7 @@
       "city": "Easton"
     },
     {
-      "id": "ID-ROW-4065",
+      "id": "ID-ROW-4055",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -11988,7 +11988,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5432",
+      "id": "ID-ROW-5428",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Just For Today Study",
@@ -12059,7 +12059,7 @@
       "city": "Toms River"
     },
     {
-      "id": "ID-ROW-5958",
+      "id": "ID-ROW-5955",
       "name": "SPAD Group",
       "formatTags": [
         "Discussion",
@@ -12084,7 +12084,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5985",
+      "id": "ID-ROW-5982",
       "name": "Spiritual Awakening Group",
       "formatTags": [
         "Topic"
@@ -12191,7 +12191,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-3265",
+      "id": "ID-ROW-3259",
       "name": "Just For Today Meeting",
       "formatTags": [
         "Topic/Discussion"
@@ -12363,7 +12363,7 @@
       "city": "Snellville"
     },
     {
-      "id": "ID-ROW-4050",
+      "id": "ID-ROW-4040",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -12490,7 +12490,7 @@
       "city": "Naples"
     },
     {
-      "id": "ID-ROW-937",
+      "id": "ID-ROW-938",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -12554,7 +12554,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3523",
+      "id": "ID-ROW-3517",
       "name": "Let Them Be Group",
       "formatTags": [
         "Discussion",
@@ -12682,7 +12682,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6652",
+      "id": "ID-ROW-6649",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -12743,7 +12743,7 @@
       "city": "Lompoc"
     },
     {
-      "id": "ID-ROW-986",
+      "id": "ID-ROW-989",
       "name": "Easy Does it Group",
       "formatTags": [
         "Format Varies",
@@ -12830,7 +12830,7 @@
       "city": "North Babylon"
     },
     {
-      "id": "ID-ROW-3086",
+      "id": "ID-ROW-3080",
       "name": "It's A We Program Group",
       "formatTags": [],
       "closed": "Closed",
@@ -12956,7 +12956,7 @@
       "city": "Richmond"
     },
     {
-      "id": "ID-ROW-3789",
+      "id": "ID-ROW-3780",
       "name": "Meeting Makers Make It Group",
       "formatTags": [
         "Just For Today Study",
@@ -13018,7 +13018,7 @@
       "city": "Ypsilanti"
     },
     {
-      "id": "ID-ROW-4021",
+      "id": "ID-ROW-4011",
       "name": "Morning After TMA Group",
       "formatTags": [
         "Format Varies"
@@ -13163,7 +13163,7 @@
       "city": "Charleston"
     },
     {
-      "id": "ID-ROW-1202",
+      "id": "ID-ROW-1199",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -13270,7 +13270,7 @@
       "city": "Raleigh"
     },
     {
-      "id": "ID-ROW-1387",
+      "id": "ID-ROW-1388",
       "name": "Grateful Wake",
       "formatTags": [
         "Literature Study"
@@ -13312,7 +13312,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1160",
+      "id": "ID-ROW-1161",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -13353,7 +13353,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-3105",
+      "id": "ID-ROW-3099",
       "name": "It Works, How and Why Group",
       "formatTags": [
         "It Works Study"
@@ -13433,7 +13433,7 @@
       "city": "Humboldt/Del Norte"
     },
     {
-      "id": "ID-ROW-3420",
+      "id": "ID-ROW-3414",
       "name": "Ladies in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -13456,7 +13456,7 @@
       "city": "Greenbelt"
     },
     {
-      "id": "ID-ROW-3446",
+      "id": "ID-ROW-3440",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -13477,7 +13477,7 @@
       "city": "Stockton"
     },
     {
-      "id": "ID-ROW-3835",
+      "id": "ID-ROW-3826",
       "name": "Messengers Group",
       "formatTags": [
         "Discussion"
@@ -13610,7 +13610,7 @@
       "city": "Hollywood"
     },
     {
-      "id": "ID-ROW-5314",
+      "id": "ID-ROW-5310",
       "name": "Recovery at 10am Group",
       "formatTags": [
         "Format Varies"
@@ -13688,7 +13688,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5981",
+      "id": "ID-ROW-5978",
       "name": "Spirit of Unity (Chicago) Group",
       "formatTags": [
         "Meditation",
@@ -13711,7 +13711,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-5995",
+      "id": "ID-ROW-5992",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -13760,7 +13760,7 @@
       "city": "Boston"
     },
     {
-      "id": "ID-ROW-6922",
+      "id": "ID-ROW-6919",
       "name": "We Still Need Help Group",
       "formatTags": [
         "Format Varies",
@@ -14335,7 +14335,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-2435",
+      "id": "ID-ROW-2436",
       "name": "Grupo Solo Por Hoy",
       "formatTags": [
         "Hybrid Meeting",
@@ -14485,7 +14485,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-2867",
+      "id": "ID-ROW-2868",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -14680,7 +14680,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3845",
+      "id": "ID-ROW-3836",
       "name": "Midday Miracles (Kennewick) Group",
       "formatTags": [],
       "closed": "Closed",
@@ -14718,7 +14718,7 @@
       "city": "Mays Landing"
     },
     {
-      "id": "ID-ROW-3858",
+      "id": "ID-ROW-3849",
       "name": "Midday Miracle Groups",
       "formatTags": [
         "Discussion"
@@ -15144,7 +15144,7 @@
       "city": "Charlotte"
     },
     {
-      "id": "ID-ROW-5180",
+      "id": "ID-ROW-5176",
       "name": "Quarantine Basics Group",
       "formatTags": [
         "Literature Study"
@@ -15385,7 +15385,7 @@
       "city": "Nederland"
     },
     {
-      "id": "ID-ROW-7106",
+      "id": "ID-ROW-7103",
       "name": "WTF Meeting",
       "formatTags": [
         "Discussion",
@@ -15476,7 +15476,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5337",
+      "id": "ID-ROW-5335",
       "name": "Recovery Can Happen Group",
       "formatTags": [
         "Basic Text Study",
@@ -15500,7 +15500,7 @@
       "city": "Islip Terrace"
     },
     {
-      "id": "ID-ROW-5858",
+      "id": "ID-ROW-5855",
       "name": "Silver Lining Group",
       "formatTags": [
         "Just For Today Study",
@@ -15566,7 +15566,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-3078",
+      "id": "ID-ROW-3072",
       "name": "It's a Hard Knock Life Group",
       "formatTags": [
         "Topic/Discussion"
@@ -15610,7 +15610,7 @@
       "city": "Lawrenceville"
     },
     {
-      "id": "ID-ROW-5727",
+      "id": "ID-ROW-5724",
       "name": "Secular QT's Group",
       "formatTags": [
         "Format Varies",
@@ -15653,7 +15653,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-6352",
+      "id": "ID-ROW-6349",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -15699,7 +15699,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7150",
+      "id": "ID-ROW-7147",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -15828,7 +15828,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-5331",
+      "id": "ID-ROW-5327",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Children Welcome",
@@ -15873,7 +15873,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6706",
+      "id": "ID-ROW-6703",
       "name": "Virtual Hope at Two Group",
       "formatTags": [
         "Newcomer"
@@ -15917,7 +15917,7 @@
       "city": "Daytona Beach"
     },
     {
-      "id": "ID-ROW-6882",
+      "id": "ID-ROW-6873",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -15940,7 +15940,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2959",
+      "id": "ID-ROW-2960",
       "name": "Humboldt 2 Hawaii Group",
       "formatTags": [
         "Format Varies"
@@ -15961,7 +15961,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3101",
+      "id": "ID-ROW-3095",
       "name": "It's Not the Who, It's the How Group",
       "formatTags": [
         "Discussion",
@@ -16047,7 +16047,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3589",
+      "id": "ID-ROW-3583",
       "name": "Literature of Today Group",
       "formatTags": [
         "Format Varies"
@@ -16068,7 +16068,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5235",
+      "id": "ID-ROW-5231",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -16091,7 +16091,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-6014",
+      "id": "ID-ROW-6011",
       "name": "Spiritually Connected Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -16112,7 +16112,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2805",
+      "id": "ID-ROW-2804",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -16137,7 +16137,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2849",
+      "id": "ID-ROW-2850",
       "name": "Clean, Connected & Unsupervised Group",
       "formatTags": [
         "Format Varies"
@@ -16158,7 +16158,7 @@
       "city": "Farmington"
     },
     {
-      "id": "ID-ROW-3044",
+      "id": "ID-ROW-3038",
       "name": "In Times of Illness Meeting",
       "formatTags": [
         "Discussion"
@@ -16222,7 +16222,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-5106",
+      "id": "ID-ROW-5102",
       "name": "Principles Before Personalities Group",
       "formatTags": [],
       "closed": "Closed",
@@ -16241,7 +16241,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-5763",
+      "id": "ID-ROW-5760",
       "name": "Serenity at 4:00 PM Group",
       "formatTags": [],
       "closed": "Open",
@@ -16260,7 +16260,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6350",
+      "id": "ID-ROW-6347",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -16307,7 +16307,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6366",
+      "id": "ID-ROW-6363",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -16368,7 +16368,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-1121",
+      "id": "ID-ROW-1122",
       "name": "Five O'Clock Wind Down Group",
       "formatTags": [
         "Discussion"
@@ -16389,7 +16389,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1296",
+      "id": "ID-ROW-1297",
       "name": "Get Real Group",
       "formatTags": [
         "Discussion",
@@ -16411,7 +16411,7 @@
       "city": "Cincinnati"
     },
     {
-      "id": "ID-ROW-2895",
+      "id": "ID-ROW-2896",
       "name": "Hope Not Dope Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -16432,7 +16432,7 @@
       "city": "Auburn"
     },
     {
-      "id": "ID-ROW-3492",
+      "id": "ID-ROW-3486",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -16477,7 +16477,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-3919",
+      "id": "ID-ROW-3910",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -16558,7 +16558,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-5604",
+      "id": "ID-ROW-5600",
       "name": "Rush Hour Online Group",
       "formatTags": [
         "Discussion",
@@ -16602,7 +16602,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-6181",
+      "id": "ID-ROW-6178",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -16646,7 +16646,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-2907",
+      "id": "ID-ROW-2908",
       "name": "Hope on the Horizon Meeting",
       "formatTags": [
         "Living Clean Study"
@@ -16667,7 +16667,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2792",
+      "id": "ID-ROW-2793",
       "name": "Heavy Dirty Souls Group",
       "formatTags": [],
       "closed": "Closed",
@@ -16686,7 +16686,7 @@
       "city": "Port Charlotte"
     },
     {
-      "id": "ID-ROW-3709",
+      "id": "ID-ROW-3703",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Basic Text Study",
@@ -16792,7 +16792,7 @@
       "city": "Steamboat Springs"
     },
     {
-      "id": "ID-ROW-6518",
+      "id": "ID-ROW-6515",
       "name": "Transitioning Into Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -16991,7 +16991,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-1305",
+      "id": "ID-ROW-1306",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -17055,7 +17055,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-2992",
+      "id": "ID-ROW-2986",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -17139,7 +17139,7 @@
       "city": "Lancaster"
     },
     {
-      "id": "ID-ROW-3442",
+      "id": "ID-ROW-3436",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -17181,7 +17181,7 @@
       "city": "Kelso"
     },
     {
-      "id": "ID-ROW-3619",
+      "id": "ID-ROW-3613",
       "name": "Living Clean Group",
       "formatTags": [
         "Discussion",
@@ -17293,7 +17293,7 @@
       "city": "Lynn"
     },
     {
-      "id": "ID-ROW-3892",
+      "id": "ID-ROW-3883",
       "name": "Miracle on Rio Grande Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -17361,7 +17361,7 @@
       "city": "Fairfield"
     },
     {
-      "id": "ID-ROW-4297",
+      "id": "ID-ROW-4287",
       "name": "NA East Group",
       "formatTags": [],
       "closed": "Open",
@@ -17466,7 +17466,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-5185",
+      "id": "ID-ROW-5181",
       "name": "Quarantined California Group",
       "formatTags": [
         "Discussion",
@@ -17490,7 +17490,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5261",
+      "id": "ID-ROW-5257",
       "name": "Reading Is Fundamental, Application Is Essential Group",
       "formatTags": [
         "Speaker",
@@ -17666,7 +17666,7 @@
       "city": "Pacifica"
     },
     {
-      "id": "ID-ROW-5928",
+      "id": "ID-ROW-5925",
       "name": "Somewhere I Belong Group",
       "formatTags": [
         "Basic Text Study"
@@ -17709,7 +17709,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-5973",
+      "id": "ID-ROW-5970",
       "name": "Spirit of Tradition Group",
       "formatTags": [
         "Basic Text Study"
@@ -17730,7 +17730,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6045",
+      "id": "ID-ROW-6042",
       "name": "Spiritual Squares Group",
       "formatTags": [
         "Discussion"
@@ -17855,7 +17855,7 @@
       "city": "Searcy"
     },
     {
-      "id": "ID-ROW-6448",
+      "id": "ID-ROW-6440",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -18025,7 +18025,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1268",
+      "id": "ID-ROW-1269",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -18116,7 +18116,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2911",
+      "id": "ID-ROW-2912",
       "name": "Hope Rising Group",
       "formatTags": [
         "Newcomer",
@@ -18225,7 +18225,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3430",
+      "id": "ID-ROW-3424",
       "name": "Las Cruces Hope Dealers Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -18265,7 +18265,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-3580",
+      "id": "ID-ROW-3574",
       "name": "Listen & Learn Online Group",
       "formatTags": [
         "Speaker",
@@ -18455,7 +18455,7 @@
       "city": "Pleasantville"
     },
     {
-      "id": "ID-ROW-5111",
+      "id": "ID-ROW-5107",
       "name": "Principles to Freedom",
       "formatTags": [
         "Discussion",
@@ -18502,7 +18502,7 @@
       "city": "Zionsville"
     },
     {
-      "id": "ID-ROW-5438",
+      "id": "ID-ROW-5434",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -18544,7 +18544,7 @@
       "city": "Sahuarita"
     },
     {
-      "id": "ID-ROW-5920",
+      "id": "ID-ROW-5917",
       "name": "Solution Seekers Group",
       "formatTags": [
         "Basic Text Study",
@@ -18700,7 +18700,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6717",
+      "id": "ID-ROW-6714",
       "name": "Virtual Monday Group",
       "formatTags": [
         "Concepts Study",
@@ -18766,7 +18766,7 @@
       "city": "Thomasville"
     },
     {
-      "id": "ID-ROW-7113",
+      "id": "ID-ROW-7110",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -19026,7 +19026,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-673",
+      "id": "ID-ROW-674",
       "name": "Come As You Are Group",
       "formatTags": [
         "Discussion",
@@ -19049,7 +19049,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-802",
+      "id": "ID-ROW-803",
       "name": "Daily Struggle 931 Group",
       "formatTags": [],
       "closed": "Open",
@@ -19135,7 +19135,7 @@
       "city": "Lapwai"
     },
     {
-      "id": "ID-ROW-1094",
+      "id": "ID-ROW-1095",
       "name": "Feel the Love Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -19156,7 +19156,7 @@
       "city": "Kalamazoo"
     },
     {
-      "id": "ID-ROW-1126",
+      "id": "ID-ROW-1127",
       "name": "Flipside Recovery Group",
       "formatTags": [
         "Discussion",
@@ -19373,7 +19373,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3103",
+      "id": "ID-ROW-3097",
       "name": "It Gets Better Group",
       "formatTags": [],
       "closed": "Closed",
@@ -19496,7 +19496,7 @@
       "city": "Phoenix"
     },
     {
-      "id": "ID-ROW-3422",
+      "id": "ID-ROW-3416",
       "name": "Ladies Night Group",
       "formatTags": [
         "Women"
@@ -19626,7 +19626,7 @@
       "city": "Socorro"
     },
     {
-      "id": "ID-ROW-3592",
+      "id": "ID-ROW-3586",
       "name": "LIT Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -19732,7 +19732,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-3908",
+      "id": "ID-ROW-3899",
       "name": "Miracles Group",
       "formatTags": [
         "Just For Today Study"
@@ -19973,7 +19973,7 @@
       "city": "Fredrick"
     },
     {
-      "id": "ID-ROW-4104",
+      "id": "ID-ROW-4094",
       "name": "My Gratitude Speaks Group",
       "formatTags": [
         "Format Varies"
@@ -20018,7 +20018,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4325",
+      "id": "ID-ROW-4315",
       "name": "NA in PJ's Group",
       "formatTags": [
         "Discussion",
@@ -20194,7 +20194,7 @@
       "city": "Oakdale"
     },
     {
-      "id": "ID-ROW-4852",
+      "id": "ID-ROW-4848",
       "name": "Oklahoma Connection Group",
       "formatTags": [
         "Speaker"
@@ -20258,7 +20258,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-4966",
+      "id": "ID-ROW-4962",
       "name": "Our Primary Purpose Group",
       "formatTags": [
         "Speaker/Discussion"
@@ -20528,7 +20528,7 @@
       "city": "Vallejo"
     },
     {
-      "id": "ID-ROW-5385",
+      "id": "ID-ROW-5381",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -20549,7 +20549,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5400",
+      "id": "ID-ROW-5396",
       "name": "Recovery Nation Group",
       "formatTags": [
         "Discussion",
@@ -20571,7 +20571,7 @@
       "city": "Kemmerer"
     },
     {
-      "id": "ID-ROW-5469",
+      "id": "ID-ROW-5465",
       "name": "Relapse",
       "formatTags": [],
       "closed": "Open",
@@ -20632,7 +20632,7 @@
       "city": "Atlanta"
     },
     {
-      "id": "ID-ROW-5555",
+      "id": "ID-ROW-5551",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -20789,7 +20789,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-5879",
+      "id": "ID-ROW-5876",
       "name": "Sisters in Recovery Online Meeting",
       "formatTags": [
         "Format Varies",
@@ -20963,9 +20963,9 @@
     },
     {
       "id": "OLM901-329179-233011",
-      "name": "Survivors 3.0 Group",
+      "name": "Survivors 101 Group",
       "formatTags": [
-        "Just For Today Study"
+        "Format Varies"
       ],
       "closed": "Closed",
       "day": 1,
@@ -20973,11 +20973,11 @@
       "minute": 0,
       "timezone": "US/Eastern",
       "platform": "Zoom",
-      "joinUrl": "https://zoom.us/j/83619772039?pwd=22203",
-      "rawLink": "https://zoom.us/j/83619772039",
-      "passcode": "22203",
+      "joinUrl": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "rawLink": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "passcode": "Jerrylives",
       "hasEmbeddedPasscode": true,
-      "roomNumber": "836 1977 2039",
+      "roomNumber": "571 464 2688",
       "notes": "",
       "state": "New York",
       "city": "Yonkers"
@@ -21021,7 +21021,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6332",
+      "id": "ID-ROW-6329",
       "name": "The Hope Group",
       "formatTags": [
         "Discussion"
@@ -21042,7 +21042,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6410",
+      "id": "ID-ROW-6407",
       "name": "The Womens Journey Continues Group",
       "formatTags": [],
       "closed": "Closed",
@@ -21061,7 +21061,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6496",
+      "id": "ID-ROW-6493",
       "name": "Tons Belief Seattle Group",
       "formatTags": [
         "Format Varies"
@@ -21149,7 +21149,7 @@
       "city": "Cody"
     },
     {
-      "id": "ID-ROW-6722",
+      "id": "ID-ROW-6719",
       "name": "Virtual Text Group",
       "formatTags": [],
       "closed": "Closed",
@@ -21348,7 +21348,7 @@
       "city": "Atlanta"
     },
     {
-      "id": "ID-ROW-7123",
+      "id": "ID-ROW-7120",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Literature Study"
@@ -21392,7 +21392,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6915",
+      "id": "ID-ROW-6912",
       "name": "We Overcome Group",
       "formatTags": [],
       "closed": "Open",
@@ -21732,7 +21732,7 @@
       "city": "San Antonio"
     },
     {
-      "id": "ID-ROW-2865",
+      "id": "ID-ROW-2866",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Step/Tradition"
@@ -21926,7 +21926,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4645",
+      "id": "ID-ROW-4635",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -22030,7 +22030,7 @@
       "city": "Hayward"
     },
     {
-      "id": "ID-ROW-5276",
+      "id": "ID-ROW-5272",
       "name": "Recover With Pride Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -22053,7 +22053,7 @@
       "city": "Olympia"
     },
     {
-      "id": "ID-ROW-5373",
+      "id": "ID-ROW-5369",
       "name": "Recovery in the South Group",
       "formatTags": [
         "Format Varies"
@@ -22097,7 +22097,7 @@
       "city": "Carmel"
     },
     {
-      "id": "ID-ROW-5724",
+      "id": "ID-ROW-5721",
       "name": "Second Chance Online Group",
       "formatTags": [
         "Just For Today Study",
@@ -22296,7 +22296,7 @@
       "city": "Hasbrouck Heights"
     },
     {
-      "id": "ID-ROW-7033",
+      "id": "ID-ROW-7030",
       "name": "Women's Online Group",
       "formatTags": [],
       "closed": "Closed",
@@ -22315,7 +22315,7 @@
       "city": "Charleston"
     },
     {
-      "id": "ID-ROW-7115",
+      "id": "ID-ROW-7112",
       "name": "WTS or Die Group",
       "formatTags": [
         "Step Working Guides Study"
@@ -22720,7 +22720,7 @@
       "city": "Montclair"
     },
     {
-      "id": "ID-ROW-3831",
+      "id": "ID-ROW-3822",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -22763,7 +22763,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-3911",
+      "id": "ID-ROW-3902",
       "name": "Miracles Happen Group",
       "formatTags": [
         "Format Varies"
@@ -22784,7 +22784,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-3913",
+      "id": "ID-ROW-3904",
       "name": "Miracles Happen Virtual Group",
       "formatTags": [],
       "closed": "Closed",
@@ -22934,7 +22934,7 @@
       "city": "New Iberia"
     },
     {
-      "id": "ID-ROW-5375",
+      "id": "ID-ROW-5371",
       "name": "Recovery In Virtual Reality Group",
       "formatTags": [
         "Basic Text Study",
@@ -23004,7 +23004,7 @@
       "city": "South Miami"
     },
     {
-      "id": "ID-ROW-5807",
+      "id": "ID-ROW-5804",
       "name": "She's Breaking the Chains Group",
       "formatTags": [
         "Discussion",
@@ -23050,7 +23050,7 @@
       "city": "Lake Wales"
     },
     {
-      "id": "ID-ROW-5972",
+      "id": "ID-ROW-5969",
       "name": "Spirit of Sponsorship Group",
       "formatTags": [
         "Discussion",
@@ -23182,7 +23182,7 @@
       "city": "West Palm Beach"
     },
     {
-      "id": "ID-ROW-6390",
+      "id": "ID-ROW-6387",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Format Varies"
@@ -23291,7 +23291,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-5203",
+      "id": "ID-ROW-5199",
       "name": "Quarantine Your Addiction Group",
       "formatTags": [
         "Step/Tradition"
@@ -23334,7 +23334,7 @@
       "city": "Manassas"
     },
     {
-      "id": "ID-ROW-3012",
+      "id": "ID-ROW-3006",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study"
@@ -23378,7 +23378,7 @@
       "city": "South Miami"
     },
     {
-      "id": "ID-ROW-4364",
+      "id": "ID-ROW-4354",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Literature Study",
@@ -23442,7 +23442,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5959",
+      "id": "ID-ROW-5956",
       "name": "SPAD Monday Group",
       "formatTags": [
         "Topic"
@@ -23530,7 +23530,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-3884",
+      "id": "ID-ROW-3875",
       "name": "Millennials Do Recover Group",
       "formatTags": [
         "Format Varies",
@@ -23614,7 +23614,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5282",
+      "id": "ID-ROW-5278",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "Basic Text Study"
@@ -23883,7 +23883,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-7143",
+      "id": "ID-ROW-7140",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -23904,7 +23904,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3514",
+      "id": "ID-ROW-3508",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
@@ -23990,7 +23990,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-4625",
+      "id": "ID-ROW-4615",
       "name": "NY Night Owls Group",
       "formatTags": [
         "Speaker"
@@ -24032,7 +24032,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3037",
+      "id": "ID-ROW-3031",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -24051,7 +24051,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4351",
+      "id": "ID-ROW-4341",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -24073,7 +24073,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1372",
+      "id": "ID-ROW-1373",
       "name": "Grace for Today Group",
       "formatTags": [
         "Just For Today Study",
@@ -24097,7 +24097,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6613",
+      "id": "ID-ROW-6610",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -24154,7 +24154,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-2760",
+      "id": "ID-ROW-2761",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -24220,7 +24220,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6370",
+      "id": "ID-ROW-6367",
       "name": "The Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -24393,7 +24393,7 @@
       "city": "Oceanside"
     },
     {
-      "id": "ID-ROW-928",
+      "id": "ID-ROW-929",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -24605,7 +24605,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-4064",
+      "id": "ID-ROW-4054",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -24667,7 +24667,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5431",
+      "id": "ID-ROW-5427",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Newcomer",
@@ -24844,7 +24844,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-3264",
+      "id": "ID-ROW-3258",
       "name": "Just For Today Meeting",
       "formatTags": [
         "Discussion"
@@ -24995,7 +24995,7 @@
       "city": "Snellville"
     },
     {
-      "id": "ID-ROW-4049",
+      "id": "ID-ROW-4039",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -25120,7 +25120,7 @@
       "city": "Naples"
     },
     {
-      "id": "ID-ROW-936",
+      "id": "ID-ROW-937",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -25205,7 +25205,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3522",
+      "id": "ID-ROW-3516",
       "name": "Let Them Be Group",
       "formatTags": [
         "Basic Text Study",
@@ -25331,7 +25331,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6651",
+      "id": "ID-ROW-6648",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -25392,7 +25392,7 @@
       "city": "Lompoc"
     },
     {
-      "id": "ID-ROW-985",
+      "id": "ID-ROW-988",
       "name": "Easy Does it Group",
       "formatTags": [
         "Format Varies",
@@ -25521,7 +25521,7 @@
       "city": "North Babylon"
     },
     {
-      "id": "ID-ROW-3085",
+      "id": "ID-ROW-3079",
       "name": "It's A We Program Group",
       "formatTags": [
         "Basic Text Study",
@@ -25607,7 +25607,7 @@
       "city": "Santa Clarita"
     },
     {
-      "id": "ID-ROW-3590",
+      "id": "ID-ROW-3585",
       "name": "Literature Studies Group",
       "formatTags": [
         "Discussion",
@@ -25669,7 +25669,7 @@
       "city": "Ypsilanti"
     },
     {
-      "id": "ID-ROW-4020",
+      "id": "ID-ROW-4010",
       "name": "Morning After TMA Group",
       "formatTags": [
         "Format Varies"
@@ -25773,7 +25773,7 @@
       "city": "Yucaipa"
     },
     {
-      "id": "ID-ROW-1201",
+      "id": "ID-ROW-1198",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -25859,7 +25859,7 @@
       "city": "Raleigh"
     },
     {
-      "id": "ID-ROW-1386",
+      "id": "ID-ROW-1387",
       "name": "Grateful Wake",
       "formatTags": [
         "Literature Study"
@@ -25946,7 +25946,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1159",
+      "id": "ID-ROW-1160",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -26067,7 +26067,7 @@
       "city": "Humboldt/Del Norte"
     },
     {
-      "id": "ID-ROW-3419",
+      "id": "ID-ROW-3413",
       "name": "Ladies in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -26091,7 +26091,7 @@
       "city": "Greenbelt"
     },
     {
-      "id": "ID-ROW-3441",
+      "id": "ID-ROW-3435",
       "name": "Last House On The Block Group",
       "formatTags": [],
       "closed": "Open",
@@ -26257,7 +26257,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5976",
+      "id": "ID-ROW-5973",
       "name": "Spirit of Unity (Chicago) Group",
       "formatTags": [
         "Basic Text Study",
@@ -26280,7 +26280,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-5994",
+      "id": "ID-ROW-5991",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -26329,7 +26329,7 @@
       "city": "Boston"
     },
     {
-      "id": "ID-ROW-6919",
+      "id": "ID-ROW-6916",
       "name": "We Still Need Help Group",
       "formatTags": [
         "Format Varies",
@@ -26811,7 +26811,7 @@
       "city": "Cary"
     },
     {
-      "id": "ID-ROW-1174",
+      "id": "ID-ROW-1175",
       "name": "Together We Grow Group",
       "formatTags": [
         "Basic Text Study",
@@ -26915,7 +26915,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-2770",
+      "id": "ID-ROW-2771",
       "name": "Hard Knocks Group",
       "formatTags": [
         "Discussion"
@@ -27024,7 +27024,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-2866",
+      "id": "ID-ROW-2867",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -27069,7 +27069,7 @@
       "city": "Coatesville"
     },
     {
-      "id": "ID-ROW-3043",
+      "id": "ID-ROW-3037",
       "name": "In Times of Illness Group",
       "formatTags": [
         "Literature Study"
@@ -27242,7 +27242,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3843",
+      "id": "ID-ROW-3834",
       "name": "Midday Miracles (Kennewick) Group",
       "formatTags": [],
       "closed": "Closed",
@@ -27859,7 +27859,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6845",
+      "id": "ID-ROW-6842",
       "name": "Wecovery Group",
       "formatTags": [
         "Just For Today Study"
@@ -27989,7 +27989,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-5336",
+      "id": "ID-ROW-5334",
       "name": "Recovery Can Happen Group",
       "formatTags": [
         "Basic Text Study",
@@ -28013,7 +28013,7 @@
       "city": "Islip Terrace"
     },
     {
-      "id": "ID-ROW-5857",
+      "id": "ID-ROW-5854",
       "name": "Silver Lining Group",
       "formatTags": [
         "Just For Today Study",
@@ -28058,7 +28058,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-3407",
+      "id": "ID-ROW-3401",
       "name": "Knuckleheads International Group",
       "formatTags": [
         "Topic/Discussion"
@@ -28124,7 +28124,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-6357",
+      "id": "ID-ROW-6354",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -28148,7 +28148,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7149",
+      "id": "ID-ROW-7146",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -28253,7 +28253,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-5330",
+      "id": "ID-ROW-5326",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Candlelight",
@@ -28298,7 +28298,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6703",
+      "id": "ID-ROW-6700",
       "name": "Virtual Hope at Two Group",
       "formatTags": [
         "Newcomer"
@@ -28319,7 +28319,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-6881",
+      "id": "ID-ROW-6879",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -28386,7 +28386,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-3588",
+      "id": "ID-ROW-3582",
       "name": "Literature of Today Group",
       "formatTags": [
         "Format Varies"
@@ -28407,7 +28407,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5238",
+      "id": "ID-ROW-5234",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+"
@@ -28428,7 +28428,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-6015",
+      "id": "ID-ROW-6012",
       "name": "Spiritually Connected Group",
       "formatTags": [
         "Format Varies",
@@ -28451,7 +28451,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2804",
+      "id": "ID-ROW-2803",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -28495,7 +28495,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-5105",
+      "id": "ID-ROW-5101",
       "name": "Principles Before Personalities Group",
       "formatTags": [],
       "closed": "Closed",
@@ -28514,7 +28514,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-6195",
+      "id": "ID-ROW-6192",
       "name": "Strong Women of NA Group",
       "formatTags": [
         "Discussion",
@@ -28540,7 +28540,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-6349",
+      "id": "ID-ROW-6346",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -28587,7 +28587,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6365",
+      "id": "ID-ROW-6362",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -28670,7 +28670,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-1120",
+      "id": "ID-ROW-1121",
       "name": "Five O'Clock Wind Down Group",
       "formatTags": [
         "Discussion"
@@ -28691,7 +28691,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3491",
+      "id": "ID-ROW-3485",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -28712,7 +28712,7 @@
       "city": "San Francisco"
     },
     {
-      "id": "ID-ROW-3918",
+      "id": "ID-ROW-3909",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -28774,7 +28774,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-5552",
+      "id": "ID-ROW-5548",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -28795,7 +28795,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-5605",
+      "id": "ID-ROW-5601",
       "name": "Rush Hour Online Group",
       "formatTags": [
         "Discussion",
@@ -28817,7 +28817,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6180",
+      "id": "ID-ROW-6177",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -28861,7 +28861,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-6957",
+      "id": "ID-ROW-6954",
       "name": "When Silence Ends Truth Begins Group",
       "formatTags": [
         "Discussion",
@@ -28884,7 +28884,7 @@
       "city": "Williamsport"
     },
     {
-      "id": "ID-ROW-2909",
+      "id": "ID-ROW-2910",
       "name": "Hope on the Horizon Meeting",
       "formatTags": [
         "Questions & Answers"
@@ -28969,7 +28969,7 @@
       "city": "Telluride"
     },
     {
-      "id": "ID-ROW-2970",
+      "id": "ID-ROW-2964",
       "name": "Hybrid Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -28990,7 +28990,7 @@
       "city": "Telluride"
     },
     {
-      "id": "ID-ROW-3322",
+      "id": "ID-ROW-3316",
       "name": "Kane Elua 2.0 Group",
       "formatTags": [
         "Format Varies",
@@ -29015,7 +29015,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3708",
+      "id": "ID-ROW-3702",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Format Varies",
@@ -29203,7 +29203,7 @@
       "city": "Madison"
     },
     {
-      "id": "ID-ROW-7099",
+      "id": "ID-ROW-7096",
       "name": "Write to Recover Group",
       "formatTags": [
         "Discussion",
@@ -29316,7 +29316,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-991",
+      "id": "ID-ROW-992",
       "name": "Easy Does It Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -29361,7 +29361,7 @@
       "city": "Oklahoma City"
     },
     {
-      "id": "ID-ROW-1304",
+      "id": "ID-ROW-1305",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -29406,7 +29406,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-2991",
+      "id": "ID-ROW-2985",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -29465,7 +29465,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3440",
+      "id": "ID-ROW-3434",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -29530,7 +29530,7 @@
       "city": "Los Gatos"
     },
     {
-      "id": "ID-ROW-4298",
+      "id": "ID-ROW-4288",
       "name": "NA East Group",
       "formatTags": [],
       "closed": "Open",
@@ -29655,7 +29655,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-5184",
+      "id": "ID-ROW-5180",
       "name": "Quarantined California Group",
       "formatTags": [
         "Discussion",
@@ -29766,7 +29766,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5927",
+      "id": "ID-ROW-5924",
       "name": "Somewhere I Belong Group",
       "formatTags": [
         "Literature Study",
@@ -29854,7 +29854,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6375",
+      "id": "ID-ROW-6372",
       "name": "The Meditation Group",
       "formatTags": [
         "IP Study",
@@ -29878,7 +29878,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6446",
+      "id": "ID-ROW-6445",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -29899,7 +29899,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6532",
+      "id": "ID-ROW-6529",
       "name": "Tuesday After Work Group",
       "formatTags": [
         "Just For Today Study",
@@ -29988,7 +29988,7 @@
       "city": "Walnut Creek"
     },
     {
-      "id": "ID-ROW-6946",
+      "id": "ID-ROW-6943",
       "name": "What's the 411 Group",
       "formatTags": [
         "Just For Today Study",
@@ -30200,7 +30200,7 @@
       "city": "Pittsburgh"
     },
     {
-      "id": "ID-ROW-1267",
+      "id": "ID-ROW-1268",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -30571,7 +30571,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-5437",
+      "id": "ID-ROW-5433",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -30611,7 +30611,7 @@
       "city": "Simi Valley"
     },
     {
-      "id": "ID-ROW-5919",
+      "id": "ID-ROW-5916",
       "name": "Solution Seekers Group",
       "formatTags": [
         "Literature Study"
@@ -30874,7 +30874,7 @@
       "city": "San Francisco"
     },
     {
-      "id": "ID-ROW-7112",
+      "id": "ID-ROW-7109",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -31296,7 +31296,7 @@
       "city": "Hightstown"
     },
     {
-      "id": "ID-ROW-1148",
+      "id": "ID-ROW-1149",
       "name": "Free & Clean Group",
       "formatTags": [
         "Topic"
@@ -31317,7 +31317,7 @@
       "city": "Monticello"
     },
     {
-      "id": "ID-ROW-1308",
+      "id": "ID-ROW-1309",
       "name": "Gift of Desperation (GOD) Group",
       "formatTags": [
         "Discussion",
@@ -31599,7 +31599,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3666",
+      "id": "ID-ROW-3660",
       "name": "Logging Into Recovery Group",
       "formatTags": [
         "Discussion"
@@ -31722,7 +31722,7 @@
       "city": "Framingham"
     },
     {
-      "id": "ID-ROW-4034",
+      "id": "ID-ROW-4024",
       "name": "Morning Hope Dealer Group",
       "formatTags": [],
       "closed": "Closed",
@@ -31933,7 +31933,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4804",
+      "id": "ID-ROW-4794",
       "name": "Not Just Another NA Women's Oriented Group",
       "formatTags": [
         "Literature Study",
@@ -31975,7 +31975,7 @@
       "city": "Decatur"
     },
     {
-      "id": "ID-ROW-4965",
+      "id": "ID-ROW-4961",
       "name": "Our Primary Purpose Group",
       "formatTags": [
         "Living Clean Study"
@@ -31996,7 +31996,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4983",
+      "id": "ID-ROW-4979",
       "name": "Out of the Darkness Group",
       "formatTags": [
         "Format Varies",
@@ -32129,7 +32129,7 @@
       "city": "Orlando"
     },
     {
-      "id": "ID-ROW-5209",
+      "id": "ID-ROW-5205",
       "name": "Queerly Clean Group",
       "formatTags": [
         "Discussion",
@@ -32219,7 +32219,7 @@
       "city": "Manhattan"
     },
     {
-      "id": "ID-ROW-5350",
+      "id": "ID-ROW-5346",
       "name": "Recovery First Group",
       "formatTags": [
         "Basic Text Study",
@@ -32264,7 +32264,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-5384",
+      "id": "ID-ROW-5380",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -32372,7 +32372,7 @@
       "city": "Grants Pass"
     },
     {
-      "id": "ID-ROW-5771",
+      "id": "ID-ROW-5768",
       "name": "Serenity at 7 Group",
       "formatTags": [],
       "closed": "Closed",
@@ -32391,7 +32391,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-5808",
+      "id": "ID-ROW-5805",
       "name": "She Do Recover Group",
       "formatTags": [
         "Children Welcome",
@@ -32521,7 +32521,7 @@
       "city": "Sonoma"
     },
     {
-      "id": "ID-ROW-6013",
+      "id": "ID-ROW-6010",
       "name": "Spiritual Journey Women's NA Meeting",
       "formatTags": [
         "Women"
@@ -32631,9 +32631,9 @@
     },
     {
       "id": "OLM901-329180-233011",
-      "name": "Survivors 3.0 Group",
+      "name": "Survivors 101 Group",
       "formatTags": [
-        "Living Clean Study"
+        "Format Varies"
       ],
       "closed": "Closed",
       "day": 2,
@@ -32641,11 +32641,11 @@
       "minute": 0,
       "timezone": "US/Eastern",
       "platform": "Zoom",
-      "joinUrl": "https://zoom.us/j/83619772039?pwd=22203",
-      "rawLink": "https://zoom.us/j/83619772039",
-      "passcode": "22203",
+      "joinUrl": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "rawLink": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "passcode": "Jerrylives",
       "hasEmbeddedPasscode": true,
-      "roomNumber": "836 1977 2039",
+      "roomNumber": "571 464 2688",
       "notes": "",
       "state": "New York",
       "city": "Yonkers"
@@ -32689,7 +32689,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6331",
+      "id": "ID-ROW-6328",
       "name": "The Hope Group",
       "formatTags": [
         "Literature Study"
@@ -32710,7 +32710,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6344",
+      "id": "ID-ROW-6341",
       "name": "The Last Stop Group",
       "formatTags": [],
       "closed": "Closed",
@@ -32754,7 +32754,7 @@
       "city": "Saint Petersburg"
     },
     {
-      "id": "ID-ROW-6383",
+      "id": "ID-ROW-6380",
       "name": "There Seems to be This Alternative Group",
       "formatTags": [
         "Newcomer"
@@ -33022,7 +33022,7 @@
       "city": "Sarasota"
     },
     {
-      "id": "ID-ROW-7122",
+      "id": "ID-ROW-7119",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Step/Tradition"
@@ -33043,7 +33043,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7134",
+      "id": "ID-ROW-7131",
       "name": "You're Worth Saving Group",
       "formatTags": [
         "Questions & Answers",
@@ -33065,7 +33065,7 @@
       "city": "Mount Vernon"
     },
     {
-      "id": "ID-ROW-7135",
+      "id": "ID-ROW-7132",
       "name": "You are Always Welcome Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -33131,7 +33131,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6914",
+      "id": "ID-ROW-6911",
       "name": "We Overcome Group",
       "formatTags": [],
       "closed": "Open",
@@ -33271,7 +33271,7 @@
       "platform": "Zoom",
       "joinUrl": "https://us05web.zoom.us/j/85340936226?pwd=yWtjJy9a2SYzYXHGDYyOMdmMD8afKZ.1",
       "rawLink": "https://us05web.zoom.us/j/85340936226?pwd=yWtjJy9a2SYzYXHGDYyOMdmMD8afKZ.1",
-      "passcode": "",
+      "passcode": "abp",
       "hasEmbeddedPasscode": true,
       "roomNumber": "853 4093 6226",
       "notes": "",
@@ -33473,7 +33473,7 @@
       "city": "Orange"
     },
     {
-      "id": "ID-ROW-2864",
+      "id": "ID-ROW-2865",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Literature Study"
@@ -33494,7 +33494,7 @@
       "city": "Houston"
     },
     {
-      "id": "ID-ROW-2945",
+      "id": "ID-ROW-2946",
       "name": "Hugs Not Drugs Group",
       "formatTags": [],
       "closed": "Closed",
@@ -33601,7 +33601,7 @@
       "city": "Lewisburg"
     },
     {
-      "id": "ID-ROW-3546",
+      "id": "ID-ROW-3540",
       "name": "LGBT & Allies Group",
       "formatTags": [
         "Discussion",
@@ -33734,7 +33734,7 @@
       "city": "Bellport"
     },
     {
-      "id": "ID-ROW-4644",
+      "id": "ID-ROW-4634",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -34440,7 +34440,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3830",
+      "id": "ID-ROW-3821",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -34505,7 +34505,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5070",
+      "id": "ID-ROW-5066",
       "name": "Power Greater Than Self Group",
       "formatTags": [
         "Just For Today Study",
@@ -34676,7 +34676,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-6389",
+      "id": "ID-ROW-6386",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Basic Text Study"
@@ -34697,7 +34697,7 @@
       "city": "Tyler"
     },
     {
-      "id": "ID-ROW-6520",
+      "id": "ID-ROW-6517",
       "name": "Trans Recovery Group",
       "formatTags": [
         "Format Varies",
@@ -34764,7 +34764,7 @@
       "city": "Decatur"
     },
     {
-      "id": "ID-ROW-5202",
+      "id": "ID-ROW-5198",
       "name": "Quarantine Your Addiction Group",
       "formatTags": [
         "Living Clean Study"
@@ -34849,7 +34849,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3011",
+      "id": "ID-ROW-3005",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study"
@@ -34893,7 +34893,7 @@
       "city": "Catonsville"
     },
     {
-      "id": "ID-ROW-4363",
+      "id": "ID-ROW-4353",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Just For Today Study",
@@ -35112,7 +35112,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5280",
+      "id": "ID-ROW-5276",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "Guiding Principles Study"
@@ -35133,7 +35133,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-5329",
+      "id": "ID-ROW-5325",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -35234,7 +35234,7 @@
       "city": "Spokane"
     },
     {
-      "id": "ID-ROW-4562",
+      "id": "ID-ROW-4552",
       "name": "New Day in NA Group",
       "formatTags": [
         "Discussion",
@@ -35398,7 +35398,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-6408",
+      "id": "ID-ROW-6405",
       "name": "The With Group",
       "formatTags": [],
       "closed": "Closed",
@@ -35439,7 +35439,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-7141",
+      "id": "ID-ROW-7138",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -35460,7 +35460,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3513",
+      "id": "ID-ROW-3507",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
@@ -35588,7 +35588,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3036",
+      "id": "ID-ROW-3030",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -35607,7 +35607,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4350",
+      "id": "ID-ROW-4340",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -35629,7 +35629,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1371",
+      "id": "ID-ROW-1372",
       "name": "Grace for Today Group",
       "formatTags": [
         "Just For Today Study",
@@ -35653,7 +35653,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6612",
+      "id": "ID-ROW-6609",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -35732,7 +35732,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-2759",
+      "id": "ID-ROW-2760",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -35991,7 +35991,7 @@
       "city": "Madison"
     },
     {
-      "id": "ID-ROW-927",
+      "id": "ID-ROW-928",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -36012,7 +36012,7 @@
       "city": "Ocala"
     },
     {
-      "id": "ID-ROW-931",
+      "id": "ID-ROW-932",
       "name": "Early Cup of Recovery Group",
       "formatTags": [
         "Discussion"
@@ -36243,7 +36243,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3603",
+      "id": "ID-ROW-3597",
       "name": "Message of Hope Group",
       "formatTags": [
         "Newcomer",
@@ -36286,7 +36286,7 @@
       "city": "Easton"
     },
     {
-      "id": "ID-ROW-4063",
+      "id": "ID-ROW-4053",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -36348,7 +36348,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5430",
+      "id": "ID-ROW-5426",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Just For Today Study",
@@ -36414,7 +36414,7 @@
       "city": "Toms River"
     },
     {
-      "id": "ID-ROW-5984",
+      "id": "ID-ROW-5981",
       "name": "Spiritual Awakening Group",
       "formatTags": [
         "Topic"
@@ -36523,7 +36523,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-3263",
+      "id": "ID-ROW-3257",
       "name": "Just For Today Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -36671,7 +36671,7 @@
       "city": "Snellville"
     },
     {
-      "id": "ID-ROW-4048",
+      "id": "ID-ROW-4038",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -36817,7 +36817,7 @@
       "city": "Naples"
     },
     {
-      "id": "ID-ROW-935",
+      "id": "ID-ROW-936",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -36881,7 +36881,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3521",
+      "id": "ID-ROW-3515",
       "name": "Let Them Be Group",
       "formatTags": [
         "Discussion",
@@ -37005,7 +37005,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6650",
+      "id": "ID-ROW-6647",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -37066,7 +37066,7 @@
       "city": "Lompoc"
     },
     {
-      "id": "ID-ROW-984",
+      "id": "ID-ROW-987",
       "name": "Easy Does it Group",
       "formatTags": [
         "Format Varies",
@@ -37153,7 +37153,7 @@
       "city": "North Babylon"
     },
     {
-      "id": "ID-ROW-3084",
+      "id": "ID-ROW-3078",
       "name": "It's A We Program Group",
       "formatTags": [],
       "closed": "Closed",
@@ -37258,7 +37258,7 @@
       "city": "Richmond"
     },
     {
-      "id": "ID-ROW-3788",
+      "id": "ID-ROW-3779",
       "name": "Meeting Makers Make It Group",
       "formatTags": [
         "Just For Today Study",
@@ -37322,7 +37322,7 @@
       "city": "Ypsilanti"
     },
     {
-      "id": "ID-ROW-4022",
+      "id": "ID-ROW-4012",
       "name": "Morning After TMA Group",
       "formatTags": [
         "Format Varies"
@@ -37445,7 +37445,7 @@
       "city": "Charleston"
     },
     {
-      "id": "ID-ROW-1199",
+      "id": "ID-ROW-1203",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -37595,7 +37595,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1158",
+      "id": "ID-ROW-1159",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -37716,7 +37716,7 @@
       "city": "Humboldt/Del Norte"
     },
     {
-      "id": "ID-ROW-3418",
+      "id": "ID-ROW-3412",
       "name": "Ladies in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -37740,7 +37740,7 @@
       "city": "Greenbelt"
     },
     {
-      "id": "ID-ROW-3438",
+      "id": "ID-ROW-3432",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -37911,7 +37911,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5977",
+      "id": "ID-ROW-5974",
       "name": "Spirit of Unity (Chicago) Group",
       "formatTags": [
         "Format Varies",
@@ -37933,7 +37933,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-5993",
+      "id": "ID-ROW-5990",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -37983,7 +37983,7 @@
       "city": "Boston"
     },
     {
-      "id": "ID-ROW-6897",
+      "id": "ID-ROW-6894",
       "name": "Welcome Newcomers Group",
       "formatTags": [],
       "closed": "Open",
@@ -38002,7 +38002,7 @@
       "city": "Allegan"
     },
     {
-      "id": "ID-ROW-6918",
+      "id": "ID-ROW-6915",
       "name": "We Still Need Help Group",
       "formatTags": [
         "Format Varies",
@@ -38150,7 +38150,7 @@
       "city": "Tampa"
     },
     {
-      "id": "ID-ROW-5700",
+      "id": "ID-ROW-5697",
       "name": "Schifters Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -38550,7 +38550,7 @@
       "city": "Roxbury"
     },
     {
-      "id": "ID-ROW-1173",
+      "id": "ID-ROW-1174",
       "name": "Together We Grow Group",
       "formatTags": [
         "Discussion",
@@ -38760,7 +38760,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-2863",
+      "id": "ID-ROW-2864",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Just For Today Study"
@@ -38848,7 +38848,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3413",
+      "id": "ID-ROW-3407",
       "name": "Labor of Love Group",
       "formatTags": [],
       "closed": "Open",
@@ -38976,7 +38976,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3844",
+      "id": "ID-ROW-3835",
       "name": "Midday Miracles (Kennewick) Group",
       "formatTags": [],
       "closed": "Closed",
@@ -39014,7 +39014,7 @@
       "city": "Mays Landing"
     },
     {
-      "id": "ID-ROW-3859",
+      "id": "ID-ROW-3850",
       "name": "Midday Miracle Groups",
       "formatTags": [
         "Discussion",
@@ -39484,7 +39484,7 @@
       "city": "Charlotte"
     },
     {
-      "id": "ID-ROW-5179",
+      "id": "ID-ROW-5175",
       "name": "Quarantine Basics Group",
       "formatTags": [
         "Literature Study"
@@ -39763,7 +39763,7 @@
       "city": "Fond Du Lac"
     },
     {
-      "id": "ID-ROW-6847",
+      "id": "ID-ROW-6844",
       "name": "Wecovery Group",
       "formatTags": [
         "Step Working Guides Study"
@@ -39805,7 +39805,7 @@
       "city": "Las Cruces"
     },
     {
-      "id": "ID-ROW-7105",
+      "id": "ID-ROW-7102",
       "name": "WTF Meeting",
       "formatTags": [
         "Discussion",
@@ -39896,7 +39896,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5339",
+      "id": "ID-ROW-5333",
       "name": "Recovery Can Happen Group",
       "formatTags": [
         "Basic Text Study",
@@ -39920,7 +39920,7 @@
       "city": "Islip Terrace"
     },
     {
-      "id": "ID-ROW-5856",
+      "id": "ID-ROW-5853",
       "name": "Silver Lining Group",
       "formatTags": [
         "Basic Text Study",
@@ -39989,7 +39989,7 @@
       "city": "Charles Town"
     },
     {
-      "id": "ID-ROW-3056",
+      "id": "ID-ROW-3050",
       "name": "I Qualify Group",
       "formatTags": [],
       "closed": "Open",
@@ -40073,7 +40073,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6356",
+      "id": "ID-ROW-6353",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -40118,7 +40118,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7148",
+      "id": "ID-ROW-7145",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -40244,7 +40244,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5327",
+      "id": "ID-ROW-5323",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Candlelight",
@@ -40311,7 +40311,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6705",
+      "id": "ID-ROW-6702",
       "name": "Virtual Hope at Two Group",
       "formatTags": [
         "Newcomer"
@@ -40355,7 +40355,7 @@
       "city": "Daytona Beach"
     },
     {
-      "id": "ID-ROW-6880",
+      "id": "ID-ROW-6878",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -40378,7 +40378,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2961",
+      "id": "ID-ROW-2962",
       "name": "Humboldt 2 Hawaii Group",
       "formatTags": [
         "Format Varies",
@@ -40400,7 +40400,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3100",
+      "id": "ID-ROW-3094",
       "name": "It's Not the Who, It's the How Group",
       "formatTags": [
         "Discussion",
@@ -40468,7 +40468,7 @@
       "city": "North Hollywood"
     },
     {
-      "id": "ID-ROW-3587",
+      "id": "ID-ROW-3581",
       "name": "Literature of Today Group",
       "formatTags": [
         "Format Varies"
@@ -40489,7 +40489,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5233",
+      "id": "ID-ROW-5229",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -40512,7 +40512,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-2803",
+      "id": "ID-ROW-2802",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -40577,7 +40577,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5104",
+      "id": "ID-ROW-5100",
       "name": "Principles Before Personalities Group",
       "formatTags": [],
       "closed": "Closed",
@@ -40596,7 +40596,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-6194",
+      "id": "ID-ROW-6191",
       "name": "Strong Women of NA Group",
       "formatTags": [
         "Format Varies",
@@ -40622,7 +40622,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-6348",
+      "id": "ID-ROW-6345",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -40691,7 +40691,7 @@
       "city": "Encinitas"
     },
     {
-      "id": "ID-ROW-6364",
+      "id": "ID-ROW-6361",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -40754,7 +40754,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-1119",
+      "id": "ID-ROW-1120",
       "name": "Five O'Clock Wind Down Group",
       "formatTags": [
         "Discussion"
@@ -40775,7 +40775,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1123",
+      "id": "ID-ROW-1124",
       "name": "Flat Book Study Group",
       "formatTags": [
         "Basic Text Study",
@@ -40800,7 +40800,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3490",
+      "id": "ID-ROW-3484",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -40821,7 +40821,7 @@
       "city": "San Francisco"
     },
     {
-      "id": "ID-ROW-3917",
+      "id": "ID-ROW-3908",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -40883,7 +40883,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-5554",
+      "id": "ID-ROW-5550",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -40904,7 +40904,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-5603",
+      "id": "ID-ROW-5599",
       "name": "Rush Hour Online Group",
       "formatTags": [
         "Discussion"
@@ -40925,7 +40925,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6179",
+      "id": "ID-ROW-6176",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -40969,7 +40969,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-6856",
+      "id": "ID-ROW-6853",
       "name": "Wednesday Men's Group",
       "formatTags": [
         "Discussion",
@@ -40992,7 +40992,7 @@
       "city": "Prescott"
     },
     {
-      "id": "ID-ROW-2908",
+      "id": "ID-ROW-2909",
       "name": "Hope on the Horizon Meeting",
       "formatTags": [
         "Living Clean Study"
@@ -41013,7 +41013,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3707",
+      "id": "ID-ROW-3701",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Format Varies",
@@ -41097,7 +41097,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-4659",
+      "id": "ID-ROW-4649",
       "name": "No Matter What Group",
       "formatTags": [
         "Living Clean Study"
@@ -41335,7 +41335,7 @@
       "city": "Charlotte"
     },
     {
-      "id": "ID-ROW-1303",
+      "id": "ID-ROW-1304",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -41380,7 +41380,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-2990",
+      "id": "ID-ROW-2984",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -41418,7 +41418,7 @@
       "city": "Culver City"
     },
     {
-      "id": "ID-ROW-3042",
+      "id": "ID-ROW-3036",
       "name": "In Times of Illness Group",
       "formatTags": [],
       "closed": "Open",
@@ -41458,7 +41458,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3433",
+      "id": "ID-ROW-3427",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -41479,7 +41479,7 @@
       "city": "Stockton"
     },
     {
-      "id": "ID-ROW-3593",
+      "id": "ID-ROW-3587",
       "name": "Little Girls Grow Up Group",
       "formatTags": [
         "Literature Study",
@@ -41588,7 +41588,7 @@
       "city": "Charles Town"
     },
     {
-      "id": "ID-ROW-4300",
+      "id": "ID-ROW-4290",
       "name": "NA East Group",
       "formatTags": [],
       "closed": "Open",
@@ -41626,7 +41626,7 @@
       "city": "Durham"
     },
     {
-      "id": "ID-ROW-4481",
+      "id": "ID-ROW-4471",
       "name": "Never Alone Group",
       "formatTags": [
         "Format Varies",
@@ -41670,7 +41670,7 @@
       "city": "Oakland"
     },
     {
-      "id": "ID-ROW-4861",
+      "id": "ID-ROW-4857",
       "name": "Old School Recovery Group",
       "formatTags": [
         "Speaker"
@@ -41691,7 +41691,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5183",
+      "id": "ID-ROW-5179",
       "name": "Quarantined California Group",
       "formatTags": [
         "Discussion",
@@ -41776,7 +41776,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5926",
+      "id": "ID-ROW-5923",
       "name": "Somewhere I Belong Group",
       "formatTags": [
         "Living Clean Study"
@@ -41861,7 +41861,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6445",
+      "id": "ID-ROW-6444",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -41901,7 +41901,7 @@
       "city": "Pueblo"
     },
     {
-      "id": "ID-ROW-6862",
+      "id": "ID-ROW-6859",
       "name": "",
       "formatTags": [
         "Guiding Principles Study",
@@ -41923,7 +41923,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-6953",
+      "id": "ID-ROW-6950",
       "name": "What a Wonderful Life Group",
       "formatTags": [
         "Speaker/Discussion"
@@ -42011,7 +42011,7 @@
       "city": "Arlington"
     },
     {
-      "id": "ID-ROW-733",
+      "id": "ID-ROW-734",
       "name": "Courage To Change Group",
       "formatTags": [
         "Discussion",
@@ -42033,7 +42033,7 @@
       "city": "Hoover"
     },
     {
-      "id": "ID-ROW-1266",
+      "id": "ID-ROW-1267",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -42269,7 +42269,7 @@
       "city": "Conway"
     },
     {
-      "id": "ID-ROW-5109",
+      "id": "ID-ROW-5105",
       "name": "Principles to Freedom",
       "formatTags": [
         "Discussion",
@@ -42291,7 +42291,7 @@
       "city": "Denver"
     },
     {
-      "id": "ID-ROW-5436",
+      "id": "ID-ROW-5432",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -42332,7 +42332,7 @@
       "city": "Mount Vernon"
     },
     {
-      "id": "ID-ROW-5874",
+      "id": "ID-ROW-5871",
       "name": "Sisters in Recovery Group",
       "formatTags": [
         "Format Varies",
@@ -42376,7 +42376,7 @@
       "city": "San Mateo"
     },
     {
-      "id": "ID-ROW-5918",
+      "id": "ID-ROW-5915",
       "name": "Solution Seekers Group",
       "formatTags": [],
       "closed": "Open",
@@ -42549,7 +42549,7 @@
       "city": "Olympia"
     },
     {
-      "id": "ID-ROW-7062",
+      "id": "ID-ROW-7059",
       "name": "Women Do Recover Springfield Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -42595,7 +42595,7 @@
       "city": "Altadena"
     },
     {
-      "id": "ID-ROW-7111",
+      "id": "ID-ROW-7108",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -42664,7 +42664,7 @@
       "city": "Pensacola"
     },
     {
-      "id": "ID-ROW-6850",
+      "id": "ID-ROW-6847",
       "name": "Wednesday's Wild Women Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -42965,7 +42965,7 @@
       "city": "Bennington"
     },
     {
-      "id": "ID-ROW-704",
+      "id": "ID-ROW-705",
       "name": "Conscious Contact Group",
       "formatTags": [
         "Format Varies"
@@ -43095,7 +43095,7 @@
       "city": "Alameda"
     },
     {
-      "id": "ID-ROW-1375",
+      "id": "ID-ROW-1376",
       "name": "Grand Marais Wednesday Night Group",
       "formatTags": [
         "Basic Text Study",
@@ -43247,7 +43247,7 @@
       "city": "Reno"
     },
     {
-      "id": "ID-ROW-2973",
+      "id": "ID-ROW-2967",
       "name": "I Can't, We Can (San Diego) Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -43289,7 +43289,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3089",
+      "id": "ID-ROW-3083",
       "name": "It's A We Program Group",
       "formatTags": [
         "Discussion",
@@ -43353,7 +43353,7 @@
       "city": "Waimanalo"
     },
     {
-      "id": "ID-ROW-3377",
+      "id": "ID-ROW-3371",
       "name": "Keep it Simple Group",
       "formatTags": [],
       "closed": "Closed",
@@ -43767,7 +43767,7 @@
       "city": "Fredrick"
     },
     {
-      "id": "ID-ROW-4324",
+      "id": "ID-ROW-4314",
       "name": "NA in PJ's Group",
       "formatTags": [
         "Discussion",
@@ -43812,7 +43812,7 @@
       "city": "Richmond"
     },
     {
-      "id": "ID-ROW-4566",
+      "id": "ID-ROW-4556",
       "name": "New Hope Bridgeport Group",
       "formatTags": [
         "Newcomer"
@@ -43921,7 +43921,7 @@
       "city": "Scottsdale"
     },
     {
-      "id": "ID-ROW-4964",
+      "id": "ID-ROW-4960",
       "name": "Our Primary Purpose Group",
       "formatTags": [
         "Format Varies"
@@ -44079,7 +44079,7 @@
       "city": "Indio"
     },
     {
-      "id": "ID-ROW-5273",
+      "id": "ID-ROW-5269",
       "name": "Recovering Step Sisters Group",
       "formatTags": [],
       "closed": "Closed",
@@ -44161,7 +44161,7 @@
       "city": "Newark"
     },
     {
-      "id": "ID-ROW-5383",
+      "id": "ID-ROW-5379",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -44182,7 +44182,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5399",
+      "id": "ID-ROW-5395",
       "name": "Recovery Nation Group",
       "formatTags": [
         "Discussion",
@@ -44505,9 +44505,9 @@
     },
     {
       "id": "OLM901-329181-233011",
-      "name": "Survivors 3.0 Group",
+      "name": "Survivors 101 Group",
       "formatTags": [
-        "Spiritual Principle a Day Study"
+        "Format Varies"
       ],
       "closed": "Closed",
       "day": 3,
@@ -44515,11 +44515,11 @@
       "minute": 0,
       "timezone": "US/Eastern",
       "platform": "Zoom",
-      "joinUrl": "https://zoom.us/j/83619772039?pwd=22203",
-      "rawLink": "https://zoom.us/j/83619772039",
-      "passcode": "22203",
+      "joinUrl": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "rawLink": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "passcode": "Jerrylives",
       "hasEmbeddedPasscode": true,
-      "roomNumber": "836 1977 2039",
+      "roomNumber": "571 464 2688",
       "notes": "",
       "state": "New York",
       "city": "Yonkers"
@@ -44766,7 +44766,7 @@
       "city": "Lawrenceville"
     },
     {
-      "id": "ID-ROW-6690",
+      "id": "ID-ROW-6683",
       "name": "Vigilance Club Group",
       "formatTags": [],
       "closed": "Open",
@@ -44809,7 +44809,7 @@
       "city": "Van Nuys"
     },
     {
-      "id": "ID-ROW-6795",
+      "id": "ID-ROW-6792",
       "name": "We, Not I Group",
       "formatTags": [],
       "closed": "Closed",
@@ -44828,7 +44828,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6797",
+      "id": "ID-ROW-6794",
       "name": "We're Still Here Group",
       "formatTags": [
         "Discussion",
@@ -44896,7 +44896,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6860",
+      "id": "ID-ROW-6857",
       "name": "Wednesday Night Recovery Group",
       "formatTags": [],
       "closed": "Closed",
@@ -45035,7 +45035,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-7047",
+      "id": "ID-ROW-7044",
       "name": "Women Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -45079,7 +45079,7 @@
       "city": "Cincinnati"
     },
     {
-      "id": "ID-ROW-7085",
+      "id": "ID-ROW-7082",
       "name": "Women With Choices Group",
       "formatTags": [
         "Format Varies",
@@ -45149,7 +45149,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7121",
+      "id": "ID-ROW-7118",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Topic/Discussion"
@@ -45214,7 +45214,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6912",
+      "id": "ID-ROW-6909",
       "name": "We Overcome Group",
       "formatTags": [],
       "closed": "Open",
@@ -45233,7 +45233,7 @@
       "city": "Ventura"
     },
     {
-      "id": "ID-ROW-5557",
+      "id": "ID-ROW-5553",
       "name": "Rising in Recovery Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -45447,7 +45447,7 @@
       "city": "Minneapolis"
     },
     {
-      "id": "ID-ROW-1047",
+      "id": "ID-ROW-1048",
       "name": "Esperanza Today Group",
       "formatTags": [
         "Format Varies",
@@ -45469,7 +45469,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-1151",
+      "id": "ID-ROW-1152",
       "name": "Free Birds",
       "formatTags": [
         "Format Varies"
@@ -45511,7 +45511,7 @@
       "city": "Pittsburgh"
     },
     {
-      "id": "ID-ROW-2712",
+      "id": "ID-ROW-2713",
       "name": "Grupo Vivir Limpios",
       "formatTags": [
         "Hybrid Meeting"
@@ -45554,7 +45554,7 @@
       "city": "Hyde Park"
     },
     {
-      "id": "ID-ROW-2862",
+      "id": "ID-ROW-2863",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Concepts Study"
@@ -45767,27 +45767,6 @@
       "city": "Brookfield"
     },
     {
-      "id": "G00386766-330066-231217",
-      "name": "Misery Is Optional Group",
-      "formatTags": [
-        "Spiritual Principle a Day Study"
-      ],
-      "closed": "Open",
-      "day": 3,
-      "hour": 19,
-      "minute": 30,
-      "timezone": "US/Eastern",
-      "platform": "Zoom",
-      "joinUrl": "https://zoom.us/j/434108374?pwd=024688",
-      "rawLink": "https://zoom.us/j/434108374",
-      "passcode": "024688",
-      "hasEmbeddedPasscode": true,
-      "roomNumber": "434 108 374",
-      "notes": "",
-      "state": "North Carolina",
-      "city": "Kannapolis"
-    },
-    {
       "id": "G00016528-318378-228202",
       "name": "Monterey Park Men's Stag Group",
       "formatTags": [
@@ -45871,7 +45850,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4643",
+      "id": "ID-ROW-4633",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -46072,7 +46051,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6516",
+      "id": "ID-ROW-6513",
       "name": "Transformers Group",
       "formatTags": [
         "Discussion",
@@ -46136,7 +46115,7 @@
       "city": "Kennewick"
     },
     {
-      "id": "ID-ROW-6865",
+      "id": "ID-ROW-6862",
       "name": "Wednesday Women Warriors Group",
       "formatTags": [
         "Literature Study"
@@ -46479,7 +46458,7 @@
       "city": "Irving"
     },
     {
-      "id": "ID-ROW-1236",
+      "id": "ID-ROW-1237",
       "name": "Fresh Start Group",
       "formatTags": [
         "Discussion"
@@ -46500,7 +46479,7 @@
       "city": "Raeford"
     },
     {
-      "id": "ID-ROW-3343",
+      "id": "ID-ROW-3337",
       "name": "Keeping it Real (Men's Rap) Group",
       "formatTags": [
         "Men"
@@ -46587,7 +46566,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3829",
+      "id": "ID-ROW-3820",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -46717,7 +46696,7 @@
       "city": "Vallejo"
     },
     {
-      "id": "ID-ROW-5374",
+      "id": "ID-ROW-5370",
       "name": "Recovery In Virtual Reality Group",
       "formatTags": [
         "Discussion",
@@ -46763,7 +46742,7 @@
       "city": "Bradenton"
     },
     {
-      "id": "ID-ROW-5806",
+      "id": "ID-ROW-5803",
       "name": "She's Breaking the Chains Group",
       "formatTags": [
         "Discussion",
@@ -46918,7 +46897,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-6388",
+      "id": "ID-ROW-6385",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Format Varies"
@@ -46939,7 +46918,7 @@
       "city": "Tyler"
     },
     {
-      "id": "ID-ROW-6565",
+      "id": "ID-ROW-6562",
       "name": "TWORG Group",
       "formatTags": [
         "Format Varies",
@@ -47043,7 +47022,7 @@
       "city": "Kansas City"
     },
     {
-      "id": "ID-ROW-5201",
+      "id": "ID-ROW-5197",
       "name": "Quarantine Your Addiction Group",
       "formatTags": [
         "Topic"
@@ -47085,7 +47064,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-3010",
+      "id": "ID-ROW-3004",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study",
@@ -47107,7 +47086,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-4362",
+      "id": "ID-ROW-4352",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Just For Today Study",
@@ -47215,7 +47194,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-3888",
+      "id": "ID-ROW-3879",
       "name": "Miracle of Women Online Meeting",
       "formatTags": [
         "Discussion",
@@ -47238,7 +47217,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-4564",
+      "id": "ID-ROW-4554",
       "name": "New Frontiers Group",
       "formatTags": [
         "Discussion",
@@ -47323,7 +47302,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5279",
+      "id": "ID-ROW-5275",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "Meditation"
@@ -47636,7 +47615,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-7142",
+      "id": "ID-ROW-7139",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -47657,7 +47636,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3512",
+      "id": "ID-ROW-3506",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
@@ -47744,7 +47723,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-4624",
+      "id": "ID-ROW-4614",
       "name": "NY Night Owls Group",
       "formatTags": [
         "Basic Text Study"
@@ -47786,7 +47765,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3035",
+      "id": "ID-ROW-3029",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -47805,7 +47784,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4349",
+      "id": "ID-ROW-4339",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -47827,7 +47806,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6611",
+      "id": "ID-ROW-6608",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -47903,7 +47882,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-2758",
+      "id": "ID-ROW-2759",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -47969,7 +47948,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6372",
+      "id": "ID-ROW-6369",
       "name": "The Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -48143,7 +48122,7 @@
       "city": "Oceanside"
     },
     {
-      "id": "ID-ROW-926",
+      "id": "ID-ROW-927",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -48374,7 +48353,7 @@
       "city": "Easton"
     },
     {
-      "id": "ID-ROW-4062",
+      "id": "ID-ROW-4052",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -48436,7 +48415,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5429",
+      "id": "ID-ROW-5425",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Newcomer",
@@ -48614,7 +48593,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-3261",
+      "id": "ID-ROW-3255",
       "name": "Just For Today Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -48782,7 +48761,7 @@
       "city": "Snellville"
     },
     {
-      "id": "ID-ROW-4047",
+      "id": "ID-ROW-4037",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -48886,7 +48865,7 @@
       "city": "Naples"
     },
     {
-      "id": "ID-ROW-934",
+      "id": "ID-ROW-935",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -48950,7 +48929,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3520",
+      "id": "ID-ROW-3514",
       "name": "Let Them Be Group",
       "formatTags": [
         "Discussion",
@@ -49054,7 +49033,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6649",
+      "id": "ID-ROW-6646",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -49116,7 +49095,7 @@
       "city": "Lompoc"
     },
     {
-      "id": "ID-ROW-989",
+      "id": "ID-ROW-986",
       "name": "Easy Does it Group",
       "formatTags": [
         "Format Varies",
@@ -49224,7 +49203,7 @@
       "city": "North Babylon"
     },
     {
-      "id": "ID-ROW-3083",
+      "id": "ID-ROW-3077",
       "name": "It's A We Program Group",
       "formatTags": [],
       "closed": "Closed",
@@ -49307,7 +49286,7 @@
       "city": "Santa Clarita"
     },
     {
-      "id": "ID-ROW-3591",
+      "id": "ID-ROW-3584",
       "name": "Literature Studies Group",
       "formatTags": [
         "Discussion",
@@ -49369,7 +49348,7 @@
       "city": "Ypsilanti"
     },
     {
-      "id": "ID-ROW-4019",
+      "id": "ID-ROW-4009",
       "name": "Morning After TMA Group",
       "formatTags": [
         "Format Varies"
@@ -49492,7 +49471,7 @@
       "city": "Charleston"
     },
     {
-      "id": "ID-ROW-1198",
+      "id": "ID-ROW-1202",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -49596,7 +49575,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1157",
+      "id": "ID-ROW-1158",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -49639,7 +49618,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-1384",
+      "id": "ID-ROW-1385",
       "name": "Grateful in Recovery Group",
       "formatTags": [
         "Format Varies"
@@ -49740,7 +49719,7 @@
       "city": "Humboldt/Del Norte"
     },
     {
-      "id": "ID-ROW-3416",
+      "id": "ID-ROW-3410",
       "name": "Ladies in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -49764,7 +49743,7 @@
       "city": "Greenbelt"
     },
     {
-      "id": "ID-ROW-3437",
+      "id": "ID-ROW-3431",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -49953,7 +49932,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5978",
+      "id": "ID-ROW-5975",
       "name": "Spirit of Unity (Chicago) Group",
       "formatTags": [
         "Format Varies",
@@ -49975,7 +49954,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-5992",
+      "id": "ID-ROW-5989",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -50024,7 +50003,7 @@
       "city": "Boston"
     },
     {
-      "id": "ID-ROW-6921",
+      "id": "ID-ROW-6918",
       "name": "We Still Need Help Group",
       "formatTags": [
         "Format Varies",
@@ -50235,7 +50214,7 @@
       "city": "Ferndale"
     },
     {
-      "id": "ID-ROW-7096",
+      "id": "ID-ROW-7093",
       "name": "Worldwide Step Study Group",
       "formatTags": [
         "Discussion",
@@ -50653,7 +50632,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-2769",
+      "id": "ID-ROW-2770",
       "name": "Hard Knocks Group",
       "formatTags": [
         "Discussion"
@@ -50762,7 +50741,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-2861",
+      "id": "ID-ROW-2862",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Just For Today Study"
@@ -51516,7 +51495,7 @@
       "city": "Stamford"
     },
     {
-      "id": "ID-ROW-6018",
+      "id": "ID-ROW-6015",
       "name": "Spiritual Principal of the Day Group",
       "formatTags": [],
       "closed": "Closed",
@@ -51578,7 +51557,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6419",
+      "id": "ID-ROW-6416",
       "name": "Thursday Noon Group",
       "formatTags": [
         "Hybrid Meeting"
@@ -51730,7 +51709,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-5338",
+      "id": "ID-ROW-5332",
       "name": "Recovery Can Happen Group",
       "formatTags": [
         "Basic Text Study",
@@ -51754,7 +51733,7 @@
       "city": "Islip Terrace"
     },
     {
-      "id": "ID-ROW-5855",
+      "id": "ID-ROW-5852",
       "name": "Silver Lining Group",
       "formatTags": [
         "Just For Today Study",
@@ -51799,7 +51778,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-3055",
+      "id": "ID-ROW-3049",
       "name": "I Qualify Group",
       "formatTags": [],
       "closed": "Open",
@@ -51837,7 +51816,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-3406",
+      "id": "ID-ROW-3400",
       "name": "Knuckleheads International Group",
       "formatTags": [
         "Topic/Discussion"
@@ -51858,7 +51837,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5726",
+      "id": "ID-ROW-5723",
       "name": "Secular QT's Group",
       "formatTags": [
         "Format Varies",
@@ -51901,7 +51880,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-6355",
+      "id": "ID-ROW-6352",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -51947,7 +51926,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7147",
+      "id": "ID-ROW-7144",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -52073,7 +52052,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-5328",
+      "id": "ID-ROW-5324",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Candlelight",
@@ -52119,7 +52098,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6704",
+      "id": "ID-ROW-6701",
       "name": "Virtual Hope at Two Group",
       "formatTags": [
         "Newcomer"
@@ -52140,7 +52119,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-4798",
+      "id": "ID-ROW-4788",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -52166,7 +52145,7 @@
       "city": "Ponca City"
     },
     {
-      "id": "ID-ROW-6879",
+      "id": "ID-ROW-6877",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -52189,7 +52168,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2894",
+      "id": "ID-ROW-2895",
       "name": "Hope Not Dope (Louisville) Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -52253,7 +52232,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3586",
+      "id": "ID-ROW-3580",
       "name": "Literature of Today Group",
       "formatTags": [
         "Format Varies"
@@ -52274,7 +52253,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5232",
+      "id": "ID-ROW-5228",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -52297,7 +52276,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-2802",
+      "id": "ID-ROW-2801",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -52364,7 +52343,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-5103",
+      "id": "ID-ROW-5099",
       "name": "Principles Before Personalities Group",
       "formatTags": [],
       "closed": "Closed",
@@ -52383,7 +52362,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-6347",
+      "id": "ID-ROW-6344",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -52449,7 +52428,7 @@
       "city": "Nashville"
     },
     {
-      "id": "ID-ROW-6363",
+      "id": "ID-ROW-6360",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -52491,7 +52470,7 @@
       "city": "New Haven"
     },
     {
-      "id": "ID-ROW-1118",
+      "id": "ID-ROW-1119",
       "name": "Five O'Clock Wind Down Group",
       "formatTags": [
         "Discussion"
@@ -52512,7 +52491,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3489",
+      "id": "ID-ROW-3483",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -52533,7 +52512,7 @@
       "city": "San Francisco"
     },
     {
-      "id": "ID-ROW-3916",
+      "id": "ID-ROW-3907",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -52595,7 +52574,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-5550",
+      "id": "ID-ROW-5546",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -52616,7 +52595,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-5602",
+      "id": "ID-ROW-5598",
       "name": "Rush Hour Online Group",
       "formatTags": [
         "Living Clean Study"
@@ -52637,7 +52616,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6178",
+      "id": "ID-ROW-6175",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -52681,7 +52660,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-7042",
+      "id": "ID-ROW-7039",
       "name": "Women's Virtual Group",
       "formatTags": [
         "Newcomer",
@@ -52814,7 +52793,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-3706",
+      "id": "ID-ROW-3700",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Format Varies",
@@ -53072,7 +53051,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-758",
+      "id": "ID-ROW-759",
       "name": "Dad's Place Group",
       "formatTags": [
         "Format Varies"
@@ -53136,7 +53115,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1302",
+      "id": "ID-ROW-1303",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -53227,7 +53206,7 @@
       "city": "Leominster"
     },
     {
-      "id": "ID-ROW-2989",
+      "id": "ID-ROW-2983",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -53267,7 +53246,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3443",
+      "id": "ID-ROW-3437",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -53331,7 +53310,7 @@
       "city": "Makawao"
     },
     {
-      "id": "ID-ROW-3809",
+      "id": "ID-ROW-3800",
       "name": "Men's Wrap Group",
       "formatTags": [
         "Format Varies",
@@ -53378,7 +53357,7 @@
       "city": "Sierra Vista"
     },
     {
-      "id": "ID-ROW-4299",
+      "id": "ID-ROW-4289",
       "name": "NA East Group",
       "formatTags": [],
       "closed": "Open",
@@ -53440,7 +53419,7 @@
       "city": "Winston-Salem"
     },
     {
-      "id": "ID-ROW-4588",
+      "id": "ID-ROW-4578",
       "name": "New Life Group",
       "formatTags": [
         "Basic Text Study",
@@ -53509,7 +53488,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4821",
+      "id": "ID-ROW-4811",
       "name": "NUTS Group",
       "formatTags": [
         "Speaker",
@@ -53596,7 +53575,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-5182",
+      "id": "ID-ROW-5178",
       "name": "Quarantined California Group",
       "formatTags": [
         "Discussion",
@@ -53747,7 +53726,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5624",
+      "id": "ID-ROW-5621",
       "name": "San Diego Music Group",
       "formatTags": [
         "Speaker/Discussion",
@@ -53791,7 +53770,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-5925",
+      "id": "ID-ROW-5922",
       "name": "Somewhere I Belong Group",
       "formatTags": [
         "Step Working Guides Study"
@@ -53874,7 +53853,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6374",
+      "id": "ID-ROW-6371",
       "name": "The Meditation Group",
       "formatTags": [
         "IP Study",
@@ -53919,7 +53898,7 @@
       "city": "Searcy"
     },
     {
-      "id": "ID-ROW-6444",
+      "id": "ID-ROW-6443",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -53978,7 +53957,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-7071",
+      "id": "ID-ROW-7068",
       "name": "Women in Recovery Group",
       "formatTags": [
         "Discussion",
@@ -54046,7 +54025,7 @@
       "city": "Anchorage"
     },
     {
-      "id": "ID-ROW-4898",
+      "id": "ID-ROW-4894",
       "name": "One to Another Group",
       "formatTags": [
         "Discussion"
@@ -54169,7 +54148,7 @@
       "city": "Greensboro"
     },
     {
-      "id": "ID-ROW-706",
+      "id": "ID-ROW-707",
       "name": "Convent Avenue Group",
       "formatTags": [
         "Format Varies"
@@ -54307,7 +54286,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-1265",
+      "id": "ID-ROW-1266",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -54420,7 +54399,7 @@
       "city": "Elizabeth"
     },
     {
-      "id": "ID-ROW-3053",
+      "id": "ID-ROW-3047",
       "name": "IP/Step Understanding Group",
       "formatTags": [
         "Step Study"
@@ -54462,7 +54441,7 @@
       "city": "Madison"
     },
     {
-      "id": "ID-ROW-3434",
+      "id": "ID-ROW-3428",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Women"
@@ -54697,7 +54676,7 @@
       "city": "Freeport"
     },
     {
-      "id": "ID-ROW-5113",
+      "id": "ID-ROW-5109",
       "name": "Principles to Freedom",
       "formatTags": [
         "Discussion",
@@ -54765,7 +54744,7 @@
       "city": "Columbia"
     },
     {
-      "id": "ID-ROW-5435",
+      "id": "ID-ROW-5431",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -54805,7 +54784,7 @@
       "city": "Manhattan"
     },
     {
-      "id": "ID-ROW-5917",
+      "id": "ID-ROW-5914",
       "name": "Solution Seekers Group",
       "formatTags": [
         "Literature Study"
@@ -54976,7 +54955,7 @@
       "city": "Thomasville"
     },
     {
-      "id": "ID-ROW-7020",
+      "id": "ID-ROW-7017",
       "name": "Women's Group",
       "formatTags": [
         "Women"
@@ -54997,7 +54976,7 @@
       "city": "Hallandale Beach"
     },
     {
-      "id": "ID-ROW-7110",
+      "id": "ID-ROW-7107",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -55256,7 +55235,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-703",
+      "id": "ID-ROW-704",
       "name": "Conscious Contact Group",
       "formatTags": [
         "Format Varies"
@@ -55466,7 +55445,7 @@
       "city": "Decatur"
     },
     {
-      "id": "ID-ROW-2881",
+      "id": "ID-ROW-2882",
       "name": "Hope in Claremont Group",
       "formatTags": [
         "Format Varies",
@@ -55573,7 +55552,7 @@
       "city": "Warminster"
     },
     {
-      "id": "ID-ROW-2947",
+      "id": "ID-ROW-2948",
       "name": "Hugs Not Drugs Group",
       "formatTags": [
         "Children Welcome",
@@ -55852,7 +55831,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3784",
+      "id": "ID-ROW-3775",
       "name": "Meeting in the Desert Group",
       "formatTags": [
         "Speaker"
@@ -55894,7 +55873,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-3891",
+      "id": "ID-ROW-3882",
       "name": "Miracle on Rio Grande Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -55916,7 +55895,7 @@
       "city": "Raton"
     },
     {
-      "id": "ID-ROW-3907",
+      "id": "ID-ROW-3898",
       "name": "Miracles Group",
       "formatTags": [
         "Just For Today Study"
@@ -55996,7 +55975,7 @@
       "city": "Springville"
     },
     {
-      "id": "ID-ROW-4411",
+      "id": "ID-ROW-4401",
       "name": "NA Shadows Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -56262,7 +56241,7 @@
       "city": "Cincinnati"
     },
     {
-      "id": "ID-ROW-5382",
+      "id": "ID-ROW-5378",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -56457,7 +56436,7 @@
       "city": "Pascagoula"
     },
     {
-      "id": "ID-ROW-5873",
+      "id": "ID-ROW-5870",
       "name": "Sisterhood of Steps Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -56523,7 +56502,7 @@
       "city": "Sonoma"
     },
     {
-      "id": "ID-ROW-6011",
+      "id": "ID-ROW-6008",
       "name": "Spiritual Journey Women's NA Meeting",
       "formatTags": [
         "Women"
@@ -56566,7 +56545,7 @@
     },
     {
       "id": "OLM901-329142-233011",
-      "name": "Survivors 3.0 Group",
+      "name": "Survivors 101 Group",
       "formatTags": [
         "Format Varies"
       ],
@@ -56576,11 +56555,11 @@
       "minute": 0,
       "timezone": "US/Eastern",
       "platform": "Zoom",
-      "joinUrl": "https://zoom.us/j/83619772039?pwd=22203",
-      "rawLink": "https://zoom.us/j/83619772039",
-      "passcode": "22203",
+      "joinUrl": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "rawLink": "https://us06web.zoom.us/j/5714642688?pwd=WayQ9UoIBwvXBCaRmbsC2QCKzTiXbD.1",
+      "passcode": "Jerrylives",
       "hasEmbeddedPasscode": true,
-      "roomNumber": "836 1977 2039",
+      "roomNumber": "571 464 2688",
       "notes": "",
       "state": "New York",
       "city": "Yonkers"
@@ -56643,7 +56622,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6330",
+      "id": "ID-ROW-6327",
       "name": "The Hope Group",
       "formatTags": [
         "Literature Study"
@@ -56749,7 +56728,7 @@
       "city": "Amarillo"
     },
     {
-      "id": "ID-ROW-6639",
+      "id": "ID-ROW-6636",
       "name": "Unspoken Truth Group",
       "formatTags": [
         "LGBTQ+"
@@ -56770,7 +56749,7 @@
       "city": "Jacksonville"
     },
     {
-      "id": "ID-ROW-6716",
+      "id": "ID-ROW-6713",
       "name": "Virtual Meeting Thursday Night Group",
       "formatTags": [],
       "closed": "Open",
@@ -56858,7 +56837,7 @@
       "city": "Prineville"
     },
     {
-      "id": "ID-ROW-6965",
+      "id": "ID-ROW-6962",
       "name": "Why Not Today Group",
       "formatTags": [
         "Basic Text Study",
@@ -56991,7 +56970,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-7120",
+      "id": "ID-ROW-7117",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Step/Tradition"
@@ -57012,7 +56991,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7133",
+      "id": "ID-ROW-7130",
       "name": "You're Worth Saving Group",
       "formatTags": [
         "Concepts Study",
@@ -57231,7 +57210,7 @@
       "city": "Frisco"
     },
     {
-      "id": "ID-ROW-2860",
+      "id": "ID-ROW-2861",
       "name": "Hope For The Hopeless Group",
       "formatTags": [
         "Literature Study",
@@ -57403,7 +57382,7 @@
       "city": "Lewisburg"
     },
     {
-      "id": "ID-ROW-3800",
+      "id": "ID-ROW-3791",
       "name": "Men's Courage to Change Group",
       "formatTags": [
         "Discussion",
@@ -57489,7 +57468,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4642",
+      "id": "ID-ROW-4632",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -57868,7 +57847,7 @@
       "city": "Ridley Park"
     },
     {
-      "id": "ID-ROW-7100",
+      "id": "ID-ROW-7097",
       "name": "Writing on the Steps Group",
       "formatTags": [
         "Step Study"
@@ -58298,7 +58277,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3828",
+      "id": "ID-ROW-3819",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -58363,7 +58342,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-4608",
+      "id": "ID-ROW-4598",
       "name": "New Way of Life Group",
       "formatTags": [
         "Basic Text Study",
@@ -58431,7 +58410,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5069",
+      "id": "ID-ROW-5065",
       "name": "Power Greater Than Self Group",
       "formatTags": [
         "Basic Text Study",
@@ -58455,7 +58434,7 @@
       "city": "Louisville"
     },
     {
-      "id": "ID-ROW-5266",
+      "id": "ID-ROW-5262",
       "name": "Real Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -58477,7 +58456,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5472",
+      "id": "ID-ROW-5468",
       "name": "Relationships in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -58582,7 +58561,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-6387",
+      "id": "ID-ROW-6384",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Guiding Principles Study"
@@ -58646,7 +58625,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-6521",
+      "id": "ID-ROW-6518",
       "name": "Trans Recovery Group",
       "formatTags": [
         "Format Varies",
@@ -58690,7 +58669,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-6945",
+      "id": "ID-ROW-6942",
       "name": "What's the 411 Group",
       "formatTags": [
         "Literature Study",
@@ -58734,7 +58713,7 @@
       "city": "Wilmington"
     },
     {
-      "id": "ID-ROW-5206",
+      "id": "ID-ROW-5202",
       "name": "Quarantine Your Addiction Group",
       "formatTags": [
         "Step Working Guides Study"
@@ -58755,7 +58734,7 @@
       "city": "Center Moriches"
     },
     {
-      "id": "ID-ROW-6910",
+      "id": "ID-ROW-6907",
       "name": "We Overcome Group",
       "formatTags": [],
       "closed": "Open",
@@ -58774,7 +58753,7 @@
       "city": "Ventura"
     },
     {
-      "id": "ID-ROW-6369",
+      "id": "ID-ROW-6366",
       "name": "The Masks Must Go Group",
       "formatTags": [
         "Format Varies",
@@ -58796,7 +58775,7 @@
       "city": "Tampa"
     },
     {
-      "id": "ID-ROW-3009",
+      "id": "ID-ROW-3003",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study"
@@ -58840,7 +58819,7 @@
       "city": "Webster"
     },
     {
-      "id": "ID-ROW-4361",
+      "id": "ID-ROW-4351",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Newcomer"
@@ -59095,7 +59074,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5281",
+      "id": "ID-ROW-5277",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "IP Study"
@@ -59116,7 +59095,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-5326",
+      "id": "ID-ROW-5322",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -59156,7 +59135,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-6628",
+      "id": "ID-ROW-6625",
       "name": "Unity Through Uncertainty Group",
       "formatTags": [],
       "closed": "Closed",
@@ -59215,7 +59194,7 @@
       "city": "Spokane"
     },
     {
-      "id": "ID-ROW-4797",
+      "id": "ID-ROW-4787",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -59454,7 +59433,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-7140",
+      "id": "ID-ROW-7137",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -59475,7 +59454,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3511",
+      "id": "ID-ROW-3505",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
@@ -59561,7 +59540,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-3881",
+      "id": "ID-ROW-3872",
       "name": "Midnite Miracles Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -59582,7 +59561,7 @@
       "city": "Tom Rivers"
     },
     {
-      "id": "ID-ROW-3881",
+      "id": "ID-ROW-3872",
       "name": "Midnite Miracles Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -59624,7 +59603,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3034",
+      "id": "ID-ROW-3028",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -59643,7 +59622,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4348",
+      "id": "ID-ROW-4338",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -59665,7 +59644,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6609",
+      "id": "ID-ROW-6606",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -59744,7 +59723,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-2757",
+      "id": "ID-ROW-2758",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -59980,7 +59959,7 @@
       "city": "Madison"
     },
     {
-      "id": "ID-ROW-925",
+      "id": "ID-ROW-926",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -60085,7 +60064,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-1369",
+      "id": "ID-ROW-1370",
       "name": "Grace and Grit Group",
       "formatTags": [
         "Format Varies",
@@ -60214,7 +60193,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3602",
+      "id": "ID-ROW-3596",
       "name": "Message of Hope Group",
       "formatTags": [
         "Living Clean Study",
@@ -60256,7 +60235,7 @@
       "city": "Easton"
     },
     {
-      "id": "ID-ROW-4061",
+      "id": "ID-ROW-4051",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -60318,7 +60297,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5428",
+      "id": "ID-ROW-5424",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Newcomer",
@@ -60384,7 +60363,7 @@
       "city": "Toms River"
     },
     {
-      "id": "ID-ROW-5980",
+      "id": "ID-ROW-5977",
       "name": "Spirit of Unity (Chicago) Group",
       "formatTags": [
         "Discussion",
@@ -60406,7 +60385,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-5986",
+      "id": "ID-ROW-5983",
       "name": "Spiritual Awakening Group",
       "formatTags": [
         "Speaker"
@@ -60515,7 +60494,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-3260",
+      "id": "ID-ROW-3254",
       "name": "Just For Today Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -60664,7 +60643,7 @@
       "city": "Snellville"
     },
     {
-      "id": "ID-ROW-4046",
+      "id": "ID-ROW-4036",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -60792,7 +60771,7 @@
       "city": "Naples"
     },
     {
-      "id": "ID-ROW-933",
+      "id": "ID-ROW-934",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -60875,7 +60854,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3519",
+      "id": "ID-ROW-3513",
       "name": "Let Them Be Group",
       "formatTags": [
         "Discussion",
@@ -60999,7 +60978,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6648",
+      "id": "ID-ROW-6645",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -61081,7 +61060,7 @@
       "city": "Lompoc"
     },
     {
-      "id": "ID-ROW-988",
+      "id": "ID-ROW-985",
       "name": "Easy Does it Group",
       "formatTags": [
         "Format Varies",
@@ -61168,7 +61147,7 @@
       "city": "North Babylon"
     },
     {
-      "id": "ID-ROW-3088",
+      "id": "ID-ROW-3082",
       "name": "It's A We Program Group",
       "formatTags": [
         "Literature Study",
@@ -61277,7 +61256,7 @@
       "city": "Richmond"
     },
     {
-      "id": "ID-ROW-3787",
+      "id": "ID-ROW-3778",
       "name": "Meeting Makers Make It Group",
       "formatTags": [
         "Just For Today Study",
@@ -61341,7 +61320,7 @@
       "city": "Ypsilanti"
     },
     {
-      "id": "ID-ROW-4018",
+      "id": "ID-ROW-4008",
       "name": "Morning After TMA Group",
       "formatTags": [
         "Format Varies"
@@ -61464,7 +61443,7 @@
       "city": "Charleston"
     },
     {
-      "id": "ID-ROW-1200",
+      "id": "ID-ROW-1204",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -61589,7 +61568,7 @@
       "city": "Raleigh"
     },
     {
-      "id": "ID-ROW-1385",
+      "id": "ID-ROW-1386",
       "name": "Grateful Wake",
       "formatTags": [
         "Literature Study"
@@ -61671,7 +61650,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-1156",
+      "id": "ID-ROW-1157",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -61791,7 +61770,7 @@
       "city": "Humboldt/Del Norte"
     },
     {
-      "id": "ID-ROW-3417",
+      "id": "ID-ROW-3411",
       "name": "Ladies in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -61986,7 +61965,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5979",
+      "id": "ID-ROW-5976",
       "name": "Spirit of Unity (Chicago) Group",
       "formatTags": [
         "Discussion",
@@ -62009,7 +61988,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-5991",
+      "id": "ID-ROW-5988",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -62036,7 +62015,7 @@
       "city": "Indianapolis"
     },
     {
-      "id": "ID-ROW-6920",
+      "id": "ID-ROW-6917",
       "name": "We Still Need Help Group",
       "formatTags": [
         "Format Varies",
@@ -62876,7 +62855,7 @@
       "city": "Mays Landing"
     },
     {
-      "id": "ID-ROW-3857",
+      "id": "ID-ROW-3848",
       "name": "Midday Miracle Groups",
       "formatTags": [
         "Discussion",
@@ -63278,7 +63257,7 @@
       "city": "Charlotte"
     },
     {
-      "id": "ID-ROW-5178",
+      "id": "ID-ROW-5174",
       "name": "Quarantine Basics Group",
       "formatTags": [
         "Just For Today Study"
@@ -63495,7 +63474,7 @@
       "city": "Fond Du Lac"
     },
     {
-      "id": "ID-ROW-6846",
+      "id": "ID-ROW-6843",
       "name": "Wecovery Group",
       "formatTags": [
         "Just For Today Study"
@@ -63537,7 +63516,7 @@
       "city": "New Brunswick"
     },
     {
-      "id": "ID-ROW-7107",
+      "id": "ID-ROW-7104",
       "name": "WTF Meeting",
       "formatTags": [
         "Discussion",
@@ -63668,7 +63647,7 @@
       "city": "Detroit"
     },
     {
-      "id": "ID-ROW-5335",
+      "id": "ID-ROW-5331",
       "name": "Recovery Can Happen Group",
       "formatTags": [
         "Basic Text Study",
@@ -63692,7 +63671,7 @@
       "city": "Islip Terrace"
     },
     {
-      "id": "ID-ROW-5854",
+      "id": "ID-ROW-5851",
       "name": "Silver Lining Group",
       "formatTags": [
         "Discussion",
@@ -63736,7 +63715,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-3054",
+      "id": "ID-ROW-3048",
       "name": "I Qualify Group",
       "formatTags": [],
       "closed": "Open",
@@ -63797,7 +63776,7 @@
       "city": "Lawrenceville"
     },
     {
-      "id": "ID-ROW-6354",
+      "id": "ID-ROW-6351",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -63843,7 +63822,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7146",
+      "id": "ID-ROW-7143",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -63970,7 +63949,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-4796",
+      "id": "ID-ROW-4786",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -63996,7 +63975,7 @@
       "city": "Ponca City"
     },
     {
-      "id": "ID-ROW-5325",
+      "id": "ID-ROW-5321",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Candlelight",
@@ -64042,7 +64021,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-6702",
+      "id": "ID-ROW-6699",
       "name": "Virtual Hope at Two Group",
       "formatTags": [
         "Newcomer"
@@ -64086,7 +64065,7 @@
       "city": "Daytona Beach"
     },
     {
-      "id": "ID-ROW-6878",
+      "id": "ID-ROW-6876",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -64130,7 +64109,7 @@
       "city": "Asheville"
     },
     {
-      "id": "ID-ROW-2960",
+      "id": "ID-ROW-2961",
       "name": "Humboldt 2 Hawaii Group",
       "formatTags": [
         "Format Varies",
@@ -64219,7 +64198,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-6523",
+      "id": "ID-ROW-6520",
       "name": "Transworld: Global Recovery Group",
       "formatTags": [
         "Format Varies",
@@ -64241,7 +64220,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-3585",
+      "id": "ID-ROW-3579",
       "name": "Literature of Today Group",
       "formatTags": [
         "Format Varies"
@@ -64262,7 +64241,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5231",
+      "id": "ID-ROW-5227",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -64285,7 +64264,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-2801",
+      "id": "ID-ROW-2807",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -64329,7 +64308,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-5102",
+      "id": "ID-ROW-5098",
       "name": "Principles Before Personalities Group",
       "formatTags": [],
       "closed": "Closed",
@@ -64348,7 +64327,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-6346",
+      "id": "ID-ROW-6343",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -64418,7 +64397,7 @@
       "city": "Los Gatos"
     },
     {
-      "id": "ID-ROW-6362",
+      "id": "ID-ROW-6359",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -64500,7 +64479,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-1117",
+      "id": "ID-ROW-1118",
       "name": "Five O'Clock Wind Down Group",
       "formatTags": [
         "Discussion"
@@ -64521,7 +64500,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3488",
+      "id": "ID-ROW-3482",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -64542,7 +64521,7 @@
       "city": "San Francisco"
     },
     {
-      "id": "ID-ROW-3915",
+      "id": "ID-ROW-3906",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -64583,7 +64562,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-4634",
+      "id": "ID-ROW-4624",
       "name": "No Addict Left Behind Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -64605,7 +64584,7 @@
       "city": "Sparta"
     },
     {
-      "id": "ID-ROW-5553",
+      "id": "ID-ROW-5549",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -64626,7 +64605,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-5601",
+      "id": "ID-ROW-5597",
       "name": "Rush Hour Online Group",
       "formatTags": [
         "Discussion"
@@ -64647,7 +64626,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-5728",
+      "id": "ID-ROW-5725",
       "name": "Secular Speaker Group",
       "formatTags": [
         "Format Varies",
@@ -64669,7 +64648,7 @@
       "city": "Vista"
     },
     {
-      "id": "ID-ROW-5975",
+      "id": "ID-ROW-5972",
       "name": "Spirit of Tradition Group",
       "formatTags": [],
       "closed": "Closed",
@@ -64688,7 +64667,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6177",
+      "id": "ID-ROW-6174",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -64775,7 +64754,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3705",
+      "id": "ID-ROW-3699",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Format Varies",
@@ -65073,7 +65052,7 @@
       "city": "Fort Lauderdale"
     },
     {
-      "id": "ID-ROW-716",
+      "id": "ID-ROW-717",
       "name": "Country Steppin Group",
       "formatTags": [
         "Format Varies",
@@ -65158,7 +65137,7 @@
       "city": "Selma"
     },
     {
-      "id": "ID-ROW-1241",
+      "id": "ID-ROW-1242",
       "name": "Friday Kokomo Virtual Group",
       "formatTags": [
         "Format Varies",
@@ -65203,7 +65182,7 @@
       "city": "Arlington"
     },
     {
-      "id": "ID-ROW-1301",
+      "id": "ID-ROW-1302",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -65248,7 +65227,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-2754",
+      "id": "ID-ROW-2755",
       "name": "Hana Group",
       "formatTags": [
         "Discussion",
@@ -65270,7 +65249,7 @@
       "city": "Hana"
     },
     {
-      "id": "ID-ROW-2791",
+      "id": "ID-ROW-2792",
       "name": "Heavy Dirty Souls Group",
       "formatTags": [],
       "closed": "Closed",
@@ -65289,7 +65268,7 @@
       "city": "Port Charlotte"
     },
     {
-      "id": "ID-ROW-2988",
+      "id": "ID-ROW-2982",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -65329,7 +65308,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3436",
+      "id": "ID-ROW-3430",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -65371,7 +65350,7 @@
       "city": "Los Gatos"
     },
     {
-      "id": "ID-ROW-3823",
+      "id": "ID-ROW-3814",
       "name": "Mermaids Surfin the Net for Recovery Group",
       "formatTags": [
         "Children Welcome",
@@ -65438,7 +65417,7 @@
       "city": "Las Vegas"
     },
     {
-      "id": "ID-ROW-4296",
+      "id": "ID-ROW-4286",
       "name": "NA East Group",
       "formatTags": [],
       "closed": "Open",
@@ -65497,7 +65476,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4875",
+      "id": "ID-ROW-4871",
       "name": "One is Too Many Group",
       "formatTags": [
         "Format Varies",
@@ -65521,7 +65500,7 @@
       "city": "Burney"
     },
     {
-      "id": "ID-ROW-5080",
+      "id": "ID-ROW-5076",
       "name": "Poz Group",
       "formatTags": [
         "Discussion",
@@ -65566,7 +65545,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-5181",
+      "id": "ID-ROW-5177",
       "name": "Quarantined California Group",
       "formatTags": [
         "Living Clean Study"
@@ -65667,7 +65646,7 @@
       "city": "Sunderland"
     },
     {
-      "id": "ID-ROW-5595",
+      "id": "ID-ROW-5591",
       "name": "Room for Growth Group",
       "formatTags": [],
       "closed": "Closed",
@@ -65686,7 +65665,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5903",
+      "id": "ID-ROW-5900",
       "name": "Snatch Patch Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -65708,7 +65687,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5924",
+      "id": "ID-ROW-5921",
       "name": "Somewhere I Belong Group",
       "formatTags": [
         "Format Varies",
@@ -65774,7 +65753,7 @@
       "city": "Santa Cruz"
     },
     {
-      "id": "ID-ROW-6447",
+      "id": "ID-ROW-6446",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -65941,7 +65920,7 @@
       "city": "Arlington"
     },
     {
-      "id": "ID-ROW-1031",
+      "id": "ID-ROW-1032",
       "name": "Elevator is Broken Group",
       "formatTags": [
         "Discussion",
@@ -65982,7 +65961,7 @@
       "city": "Blackwood"
     },
     {
-      "id": "ID-ROW-1264",
+      "id": "ID-ROW-1265",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -66173,7 +66152,7 @@
       "city": "Conway"
     },
     {
-      "id": "ID-ROW-5110",
+      "id": "ID-ROW-5106",
       "name": "Principles to Freedom",
       "formatTags": [
         "Discussion",
@@ -66217,7 +66196,7 @@
       "city": "Jersey City"
     },
     {
-      "id": "ID-ROW-5440",
+      "id": "ID-ROW-5436",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -66257,7 +66236,7 @@
       "city": "Waterloo"
     },
     {
-      "id": "ID-ROW-5916",
+      "id": "ID-ROW-5913",
       "name": "Solution Seekers Group",
       "formatTags": [],
       "closed": "Open",
@@ -66320,7 +66299,7 @@
       "city": "Fairmont"
     },
     {
-      "id": "ID-ROW-6625",
+      "id": "ID-ROW-6622",
       "name": "Unity is a Must Group",
       "formatTags": [
         "Women"
@@ -66362,7 +66341,7 @@
       "city": "Thomasville"
     },
     {
-      "id": "ID-ROW-7109",
+      "id": "ID-ROW-7106",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -66559,7 +66538,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-702",
+      "id": "ID-ROW-703",
       "name": "Conscious Contact Group",
       "formatTags": [
         "Format Varies"
@@ -66864,7 +66843,7 @@
       "city": "Charleston"
     },
     {
-      "id": "ID-ROW-1383",
+      "id": "ID-ROW-1384",
       "name": "Grateful in Recovery Group",
       "formatTags": [
         "Format Varies"
@@ -67459,7 +67438,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-5381",
+      "id": "ID-ROW-5377",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -67754,7 +67733,7 @@
       "city": "New Brunswick"
     },
     {
-      "id": "ID-ROW-6329",
+      "id": "ID-ROW-6326",
       "name": "The Hope Group",
       "formatTags": [
         "Format Varies"
@@ -67861,7 +67840,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-6890",
+      "id": "ID-ROW-6887",
       "name": "We Fight as One Group",
       "formatTags": [
         "Speaker/Discussion",
@@ -67883,7 +67862,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6959",
+      "id": "ID-ROW-6956",
       "name": "Where You Are At Group",
       "formatTags": [
         "Step Study"
@@ -67973,7 +67952,7 @@
       "city": "Berkeley"
     },
     {
-      "id": "ID-ROW-7078",
+      "id": "ID-ROW-7075",
       "name": "Women of Woodbridge Group (WOW)",
       "formatTags": [
         "Format Varies",
@@ -68014,7 +67993,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-7119",
+      "id": "ID-ROW-7116",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Living Clean Study"
@@ -68080,7 +68059,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6911",
+      "id": "ID-ROW-6908",
       "name": "We Overcome Group",
       "formatTags": [],
       "closed": "Open",
@@ -68338,7 +68317,7 @@
       "city": "Grinnell"
     },
     {
-      "id": "ID-ROW-2787",
+      "id": "ID-ROW-2788",
       "name": "Healing, Evolving, Recovering (HER) Group",
       "formatTags": [
         "Women"
@@ -68445,7 +68424,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4647",
+      "id": "ID-ROW-4637",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -68559,7 +68538,7 @@
       "city": "Rosemead"
     },
     {
-      "id": "ID-ROW-6405",
+      "id": "ID-ROW-6402",
       "name": "The Virtual Place to Be Group",
       "formatTags": [
         "Basic Text Study",
@@ -69090,7 +69069,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-3517",
+      "id": "ID-ROW-3511",
       "name": "Let Them Be Group",
       "formatTags": [
         "Closed On Holidays",
@@ -69156,7 +69135,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3790",
+      "id": "ID-ROW-3781",
       "name": "Meeting Up North Group",
       "formatTags": [
         "Discussion"
@@ -69177,7 +69156,7 @@
       "city": "Columbus"
     },
     {
-      "id": "ID-ROW-3827",
+      "id": "ID-ROW-3818",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -69326,7 +69305,7 @@
       "city": "Oakdale"
     },
     {
-      "id": "ID-ROW-4869",
+      "id": "ID-ROW-4865",
       "name": "One Day at a Time Group",
       "formatTags": [
         "Just For Today Study",
@@ -69414,7 +69393,7 @@
       "city": "Crystal River"
     },
     {
-      "id": "ID-ROW-5805",
+      "id": "ID-ROW-5802",
       "name": "She's Breaking the Chains Group",
       "formatTags": [
         "Discussion",
@@ -69459,7 +69438,7 @@
       "city": "Pearl River"
     },
     {
-      "id": "ID-ROW-6016",
+      "id": "ID-ROW-6013",
       "name": "Spiritually Refreshed Group",
       "formatTags": [
         "It Works Study",
@@ -69526,7 +69505,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-6386",
+      "id": "ID-ROW-6383",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Format Varies"
@@ -69547,7 +69526,7 @@
       "city": "Tyler"
     },
     {
-      "id": "ID-ROW-6524",
+      "id": "ID-ROW-6521",
       "name": "Triple Twelve Group",
       "formatTags": [
         "Concepts Study",
@@ -69637,7 +69616,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-5205",
+      "id": "ID-ROW-5201",
       "name": "Quarantine Your Addiction Group",
       "formatTags": [
         "Just For Today Study"
@@ -69702,7 +69681,7 @@
       "city": "Bethesda"
     },
     {
-      "id": "ID-ROW-3008",
+      "id": "ID-ROW-3002",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study"
@@ -69723,7 +69702,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-4360",
+      "id": "ID-ROW-4350",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Just For Today Study",
@@ -69875,7 +69854,7 @@
       "city": "Manhattan"
     },
     {
-      "id": "ID-ROW-3883",
+      "id": "ID-ROW-3874",
       "name": "Millennials Do Recover Group",
       "formatTags": [
         "Format Varies",
@@ -69901,7 +69880,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4102",
+      "id": "ID-ROW-4092",
       "name": "Musical Miracles Group",
       "formatTags": [
         "Discussion",
@@ -69989,7 +69968,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5278",
+      "id": "ID-ROW-5274",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "Step Working Guides Study"
@@ -70010,7 +69989,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-5312",
+      "id": "ID-ROW-5308",
       "name": "Recovery After Dark Group",
       "formatTags": [],
       "closed": "Closed",
@@ -70194,7 +70173,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3444",
+      "id": "ID-ROW-3438",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -70361,7 +70340,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-7139",
+      "id": "ID-ROW-7136",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -70382,7 +70361,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3510",
+      "id": "ID-ROW-3504",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
@@ -70554,7 +70533,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-4623",
+      "id": "ID-ROW-4613",
       "name": "NY Night Owls Group",
       "formatTags": [
         "Topic"
@@ -70575,7 +70554,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3880",
+      "id": "ID-ROW-3871",
       "name": "Midnite Miracles Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -70596,7 +70575,7 @@
       "city": "Tom Rivers"
     },
     {
-      "id": "ID-ROW-6407",
+      "id": "ID-ROW-6404",
       "name": "The With Group",
       "formatTags": [],
       "closed": "Closed",
@@ -70615,7 +70594,7 @@
       "city": "Delray"
     },
     {
-      "id": "ID-ROW-3880",
+      "id": "ID-ROW-3871",
       "name": "Midnite Miracles Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -70636,7 +70615,7 @@
       "city": "Tom Rivers"
     },
     {
-      "id": "ID-ROW-6407",
+      "id": "ID-ROW-6404",
       "name": "The With Group",
       "formatTags": [],
       "closed": "Closed",
@@ -70676,7 +70655,7 @@
       "city": "Lewisville"
     },
     {
-      "id": "ID-ROW-3033",
+      "id": "ID-ROW-3027",
       "name": "International Online Marathon Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -70695,7 +70674,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4347",
+      "id": "ID-ROW-4337",
       "name": "NAmeless Group",
       "formatTags": [
         "Format Varies",
@@ -70717,7 +70696,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5666",
+      "id": "ID-ROW-5663",
       "name": "Saturday Night 12 Stepping Group",
       "formatTags": [
         "Basic Text Study",
@@ -70742,7 +70721,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-6610",
+      "id": "ID-ROW-6607",
       "name": "Unity in Action Group",
       "formatTags": [],
       "closed": "Closed",
@@ -70780,7 +70759,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-6371",
+      "id": "ID-ROW-6368",
       "name": "The Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -70869,7 +70848,7 @@
       "city": "Lawrence"
     },
     {
-      "id": "ID-ROW-735",
+      "id": "ID-ROW-736",
       "name": "Creative Solutions Meeting",
       "formatTags": [
         "Discussion",
@@ -70911,7 +70890,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-924",
+      "id": "ID-ROW-925",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Newcomer"
@@ -70999,7 +70978,7 @@
       "city": "Missoula"
     },
     {
-      "id": "ID-ROW-1368",
+      "id": "ID-ROW-1369",
       "name": "Grace and Grit Group",
       "formatTags": [
         "Format Varies",
@@ -71022,7 +71001,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-2756",
+      "id": "ID-ROW-2757",
       "name": "Hanahou Group",
       "formatTags": [
         "Format Varies",
@@ -71129,7 +71108,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3601",
+      "id": "ID-ROW-3595",
       "name": "Message of Hope Group",
       "formatTags": [
         "Literature Study",
@@ -71152,7 +71131,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3656",
+      "id": "ID-ROW-3650",
       "name": "Living Principles With a Purpose Group",
       "formatTags": [
         "Topic/Discussion"
@@ -71173,7 +71152,7 @@
       "city": "Atlanta"
     },
     {
-      "id": "ID-ROW-4060",
+      "id": "ID-ROW-4050",
       "name": "Early Birds Recovery Group",
       "formatTags": [
         "Literature Study",
@@ -71256,7 +71235,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5427",
+      "id": "ID-ROW-5423",
       "name": "Recovery Warriors Group",
       "formatTags": [
         "Newcomer",
@@ -71365,7 +71344,7 @@
       "city": "Toms River"
     },
     {
-      "id": "ID-ROW-5982",
+      "id": "ID-ROW-5979",
       "name": "Spiritual Awakening Group",
       "formatTags": [
         "Spiritual Principle a Day Study"
@@ -71647,7 +71626,7 @@
       "city": "Easton"
     },
     {
-      "id": "ID-ROW-4051",
+      "id": "ID-ROW-4041",
       "name": "Morning Meditation Group",
       "formatTags": [
         "Just For Today Study",
@@ -71905,7 +71884,7 @@
       "city": "Indianapolis"
     },
     {
-      "id": "ID-ROW-932",
+      "id": "ID-ROW-933",
       "name": "Early Just for Today Check",
       "formatTags": [
         "Just For Today Study"
@@ -71971,7 +71950,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3518",
+      "id": "ID-ROW-3512",
       "name": "Let Them Be Group",
       "formatTags": [
         "Discussion",
@@ -72078,7 +72057,7 @@
       "city": "Hampstead"
     },
     {
-      "id": "ID-ROW-6647",
+      "id": "ID-ROW-6644",
       "name": "Upstate NY Morning Wake Up Group",
       "formatTags": [],
       "closed": "Closed",
@@ -72252,7 +72231,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3087",
+      "id": "ID-ROW-3081",
       "name": "It's A We Program Group",
       "formatTags": [
         "Speaker"
@@ -72359,7 +72338,7 @@
       "city": "Los Gatos"
     },
     {
-      "id": "ID-ROW-3786",
+      "id": "ID-ROW-3777",
       "name": "Meeting Makers Make It Group",
       "formatTags": [
         "Just For Today Study",
@@ -72423,7 +72402,7 @@
       "city": "Plymouth"
     },
     {
-      "id": "ID-ROW-4569",
+      "id": "ID-ROW-4559",
       "name": "New Hope Group",
       "formatTags": [
         "Literature Study"
@@ -72444,7 +72423,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-4795",
+      "id": "ID-ROW-4785",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -72513,7 +72492,7 @@
       "city": "Philadelphia"
     },
     {
-      "id": "ID-ROW-5593",
+      "id": "ID-ROW-5589",
       "name": "Roll Up Your Sleeves Group",
       "formatTags": [
         "Concepts Study",
@@ -72752,7 +72731,7 @@
       "city": "Napa"
     },
     {
-      "id": "ID-ROW-1197",
+      "id": "ID-ROW-1201",
       "name": "Freedom Through Unity Meeting",
       "formatTags": [
         "Just For Today Study"
@@ -72773,7 +72752,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3143",
+      "id": "ID-ROW-3137",
       "name": "JFT Park Group",
       "formatTags": [
         "Children Welcome",
@@ -72909,7 +72888,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-5652",
+      "id": "ID-ROW-5649",
       "name": "Saturday Moring Wake",
       "formatTags": [
         "Basic Text Study",
@@ -73114,7 +73093,7 @@
       "city": "Columbus"
     },
     {
-      "id": "ID-ROW-1125",
+      "id": "ID-ROW-1126",
       "name": "Flipside Recovery Group",
       "formatTags": [
         "Discussion",
@@ -73136,7 +73115,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-1155",
+      "id": "ID-ROW-1156",
       "name": "Freedom Fighters Group",
       "formatTags": [],
       "closed": "Open",
@@ -73180,7 +73159,7 @@
       "city": "North Fort Myers"
     },
     {
-      "id": "ID-ROW-2741",
+      "id": "ID-ROW-2742",
       "name": "Guiding Principles Literature Study Group",
       "formatTags": [
         "Literature Study"
@@ -73374,7 +73353,7 @@
       "city": "Frederick"
     },
     {
-      "id": "ID-ROW-3415",
+      "id": "ID-ROW-3409",
       "name": "Ladies in Recovery Group",
       "formatTags": [
         "Just For Today Study",
@@ -73397,7 +73376,7 @@
       "city": "Greenbelt"
     },
     {
-      "id": "ID-ROW-3439",
+      "id": "ID-ROW-3433",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -73595,7 +73574,7 @@
       "city": "Hollywood"
     },
     {
-      "id": "ID-ROW-5207",
+      "id": "ID-ROW-5203",
       "name": "Queens Do Recover Women's Meeting",
       "formatTags": [
         "Just For Today Study",
@@ -73664,7 +73643,7 @@
       "city": "Wilmington"
     },
     {
-      "id": "ID-ROW-5650",
+      "id": "ID-ROW-5647",
       "name": "Saturday Men's Stag Virtual Group",
       "formatTags": [
         "Discussion",
@@ -73838,7 +73817,7 @@
       "city": "Fort Myers"
     },
     {
-      "id": "ID-ROW-5990",
+      "id": "ID-ROW-5987",
       "name": "Spiritual Awakenings Group",
       "formatTags": [
         "Discussion",
@@ -73865,7 +73844,7 @@
       "city": "Indianapolis"
     },
     {
-      "id": "ID-ROW-6129",
+      "id": "ID-ROW-6126",
       "name": "Stepping Up Group",
       "formatTags": [
         "Discussion",
@@ -74111,7 +74090,7 @@
       "city": "Edwardsville"
     },
     {
-      "id": "ID-ROW-3644",
+      "id": "ID-ROW-3638",
       "name": "Living in the Literature Group",
       "formatTags": [
         "Format Varies"
@@ -74502,7 +74481,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-3110",
+      "id": "ID-ROW-3104",
       "name": "It Works How & Why Group",
       "formatTags": [
         "It Works Study"
@@ -74523,7 +74502,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-3168",
+      "id": "ID-ROW-3162",
       "name": "Just 4 Chicks Group",
       "formatTags": [
         "Women"
@@ -74632,7 +74611,7 @@
       "city": "Pawling"
     },
     {
-      "id": "ID-ROW-5659",
+      "id": "ID-ROW-5656",
       "name": "Saturday Morning Recovery Group",
       "formatTags": [],
       "closed": "Closed",
@@ -74691,7 +74670,7 @@
       "city": "Gaithersburg"
     },
     {
-      "id": "ID-ROW-6591",
+      "id": "ID-ROW-6588",
       "name": "United Twisted Sisters Group",
       "formatTags": [
         "Women"
@@ -75020,7 +74999,7 @@
       "city": "Lexington"
     },
     {
-      "id": "ID-ROW-732",
+      "id": "ID-ROW-733",
       "name": "Courage To Change Group",
       "formatTags": [
         "Discussion",
@@ -75124,7 +75103,7 @@
       "city": "Roxbury"
     },
     {
-      "id": "ID-ROW-1176",
+      "id": "ID-ROW-1177",
       "name": "Freedom Group",
       "formatTags": [
         "Discussion"
@@ -75420,7 +75399,7 @@
       "city": "Casa Grande"
     },
     {
-      "id": "ID-ROW-4410",
+      "id": "ID-ROW-4400",
       "name": "NA Serenity Cafe Women's Meeting",
       "formatTags": [
         "Meditation",
@@ -75934,7 +75913,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7039",
+      "id": "ID-ROW-7036",
       "name": "Women's Secular Recovery Group",
       "formatTags": [
         "Format Varies",
@@ -76022,7 +76001,7 @@
       "city": "South Miami"
     },
     {
-      "id": "ID-ROW-5853",
+      "id": "ID-ROW-5850",
       "name": "Silver Lining Group",
       "formatTags": [
         "Just For Today Study",
@@ -76107,7 +76086,7 @@
       "city": "Providence"
     },
     {
-      "id": "ID-ROW-3405",
+      "id": "ID-ROW-3399",
       "name": "Knuckleheads International Group",
       "formatTags": [
         "Speaker"
@@ -76149,7 +76128,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-5481",
+      "id": "ID-ROW-5477",
       "name": "Renegades of NA Group",
       "formatTags": [
         "Topic/Discussion"
@@ -76170,7 +76149,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5549",
+      "id": "ID-ROW-5545",
       "name": "Rise Up Group",
       "formatTags": [
         "Literature Study"
@@ -76191,7 +76170,7 @@
       "city": "Honolulu"
     },
     {
-      "id": "ID-ROW-5963",
+      "id": "ID-ROW-5960",
       "name": "Spectrum of Recovery Group",
       "formatTags": [],
       "closed": "Closed",
@@ -76210,7 +76189,7 @@
       "city": "Davie"
     },
     {
-      "id": "ID-ROW-6353",
+      "id": "ID-ROW-6350",
       "name": "The Legacy Of Unity We Do Recover Group",
       "formatTags": [
         "Discussion",
@@ -76234,7 +76213,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7145",
+      "id": "ID-ROW-7142",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -76382,7 +76361,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-1073",
+      "id": "ID-ROW-1074",
       "name": "Exhale Group",
       "formatTags": [
         "Hybrid Meeting",
@@ -76444,7 +76423,7 @@
       "city": "Poughkeepsie"
     },
     {
-      "id": "ID-ROW-3811",
+      "id": "ID-ROW-3802",
       "name": "Men Do Recover Group",
       "formatTags": [
         "Men"
@@ -76465,7 +76444,7 @@
       "city": "Newburgh"
     },
     {
-      "id": "ID-ROW-4794",
+      "id": "ID-ROW-4784",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -76491,7 +76470,7 @@
       "city": "Ponca City"
     },
     {
-      "id": "ID-ROW-5324",
+      "id": "ID-ROW-5320",
       "name": "Recovery At Work Online Meeting",
       "formatTags": [
         "Candlelight",
@@ -76516,7 +76495,7 @@
       "city": "Dallas/Ft Worth"
     },
     {
-      "id": "ID-ROW-5887",
+      "id": "ID-ROW-5884",
       "name": "Sisters With Solutions Group",
       "formatTags": [
         "Topic",
@@ -76599,7 +76578,7 @@
       "city": "Tampa"
     },
     {
-      "id": "ID-ROW-5441",
+      "id": "ID-ROW-5437",
       "name": "Recovery with Intention Group",
       "formatTags": [
         "Format Varies"
@@ -76620,7 +76599,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6877",
+      "id": "ID-ROW-6875",
       "name": "We Do Recover Online Group",
       "formatTags": [
         "Discussion",
@@ -76751,7 +76730,7 @@
       "city": "North Hollywood"
     },
     {
-      "id": "ID-ROW-6522",
+      "id": "ID-ROW-6519",
       "name": "Transworld: Global Recovery Group",
       "formatTags": [],
       "closed": "Open",
@@ -76770,7 +76749,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-5234",
+      "id": "ID-ROW-5230",
       "name": "Rainbow Rocket Recovery Group",
       "formatTags": [
         "LGBTQ+",
@@ -76793,7 +76772,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-2800",
+      "id": "ID-ROW-2806",
       "name": "High Hopes in the Badlands & Beyond Group",
       "formatTags": [
         "Discussion",
@@ -76886,7 +76865,7 @@
       "city": "Albuquerque"
     },
     {
-      "id": "ID-ROW-6345",
+      "id": "ID-ROW-6342",
       "name": "The Last Stop Group",
       "formatTags": [
         "Discussion",
@@ -76912,7 +76891,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6547",
+      "id": "ID-ROW-6544",
       "name": "Turn It Over VR Group",
       "formatTags": [],
       "closed": "Closed",
@@ -76974,7 +76953,7 @@
       "city": "Queens"
     },
     {
-      "id": "ID-ROW-6361",
+      "id": "ID-ROW-6358",
       "name": "The Lie is Dead Group",
       "formatTags": [
         "Format Varies"
@@ -77057,7 +77036,7 @@
       "city": "Riverside"
     },
     {
-      "id": "ID-ROW-1116",
+      "id": "ID-ROW-1117",
       "name": "Five O'Clock Wind Down Group",
       "formatTags": [
         "Discussion"
@@ -77078,7 +77057,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3487",
+      "id": "ID-ROW-3481",
       "name": "Leap of Faith Group",
       "formatTags": [
         "Literature Study"
@@ -77099,7 +77078,7 @@
       "city": "San Francisco"
     },
     {
-      "id": "ID-ROW-3914",
+      "id": "ID-ROW-3905",
       "name": "Miracles In Motion Group",
       "formatTags": [
         "Newcomer",
@@ -77140,7 +77119,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-4793",
+      "id": "ID-ROW-4783",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -77166,7 +77145,7 @@
       "city": "Ponca City"
     },
     {
-      "id": "ID-ROW-5344",
+      "id": "ID-ROW-5340",
       "name": "Recovery Comes First Virtual Women's Meeting",
       "formatTags": [
         "Women"
@@ -77187,7 +77166,7 @@
       "city": "Brookkyn"
     },
     {
-      "id": "ID-ROW-6176",
+      "id": "ID-ROW-6173",
       "name": "Straight Outta Chaos Group",
       "formatTags": [
         "Discussion",
@@ -77231,7 +77210,7 @@
       "city": "New Orleans"
     },
     {
-      "id": "ID-ROW-3704",
+      "id": "ID-ROW-3698",
       "name": "Love Peace Unity Group",
       "formatTags": [
         "Format Varies",
@@ -77488,7 +77467,7 @@
       "city": "Morgantown"
     },
     {
-      "id": "ID-ROW-1300",
+      "id": "ID-ROW-1301",
       "name": "Get Ya Some NA Love Group",
       "formatTags": [
         "Format Varies",
@@ -77555,7 +77534,7 @@
       "city": "Hartford"
     },
     {
-      "id": "ID-ROW-2987",
+      "id": "ID-ROW-2981",
       "name": "If You Still Feel Like You Don't Belong Group",
       "formatTags": [],
       "closed": "Closed",
@@ -77574,7 +77553,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-3435",
+      "id": "ID-ROW-3429",
       "name": "Last House On The Block Group",
       "formatTags": [
         "Format Varies"
@@ -77938,7 +77917,7 @@
       "city": "Dover"
     },
     {
-      "id": "ID-ROW-5923",
+      "id": "ID-ROW-5920",
       "name": "Somewhere I Belong Group",
       "formatTags": [
         "Speaker"
@@ -78018,7 +77997,7 @@
       "city": "East Orange"
     },
     {
-      "id": "ID-ROW-6373",
+      "id": "ID-ROW-6370",
       "name": "The Meditation Group",
       "formatTags": [
         "IP Study",
@@ -78042,7 +78021,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-6443",
+      "id": "ID-ROW-6442",
       "name": "Today You Never Have to Use Again Group",
       "formatTags": [
         "Format Varies"
@@ -78188,7 +78167,7 @@
       "city": "Brooklyn"
     },
     {
-      "id": "ID-ROW-1263",
+      "id": "ID-ROW-1264",
       "name": "FUBU For Us by US Group",
       "formatTags": [
         "Format Varies",
@@ -78311,7 +78290,7 @@
       "city": "Oro Valley"
     },
     {
-      "id": "ID-ROW-5112",
+      "id": "ID-ROW-5108",
       "name": "Principles to Freedom",
       "formatTags": [
         "Discussion",
@@ -78333,7 +78312,7 @@
       "city": "Denver"
     },
     {
-      "id": "ID-ROW-5434",
+      "id": "ID-ROW-5430",
       "name": "Recovery Warriors Group",
       "formatTags": [],
       "closed": "Closed",
@@ -78374,7 +78353,7 @@
       "city": "Delray Beach"
     },
     {
-      "id": "ID-ROW-5915",
+      "id": "ID-ROW-5912",
       "name": "Solution Seekers Group",
       "formatTags": [],
       "closed": "Open",
@@ -78457,7 +78436,7 @@
       "city": "San Diego"
     },
     {
-      "id": "ID-ROW-6531",
+      "id": "ID-ROW-6528",
       "name": "Trust the Process Group",
       "formatTags": [
         "Format Varies",
@@ -78479,7 +78458,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-7076",
+      "id": "ID-ROW-7073",
       "name": "Women of the World Group",
       "formatTags": [
         "Format Varies",
@@ -78502,7 +78481,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-7108",
+      "id": "ID-ROW-7105",
       "name": "WTF",
       "formatTags": [
         "Discussion",
@@ -78612,7 +78591,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-701",
+      "id": "ID-ROW-702",
       "name": "Conscious Contact Group",
       "formatTags": [
         "Format Varies"
@@ -78633,7 +78612,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-801",
+      "id": "ID-ROW-802",
       "name": "Daily Struggle 931 Group",
       "formatTags": [],
       "closed": "Closed",
@@ -78740,7 +78719,7 @@
       "city": "Charleroi"
     },
     {
-      "id": "ID-ROW-2421",
+      "id": "ID-ROW-2422",
       "name": "Grupo Solo no Puedo per Juntas Si",
       "formatTags": [],
       "closed": "Closed",
@@ -78818,7 +78797,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3423",
+      "id": "ID-ROW-3417",
       "name": "Ladies Night Group",
       "formatTags": [
         "Format Varies",
@@ -78840,7 +78819,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-3424",
+      "id": "ID-ROW-3418",
       "name": "Ladies Night Group",
       "formatTags": [
         "Format Varies",
@@ -78883,7 +78862,7 @@
       "city": "Mauldin"
     },
     {
-      "id": "ID-ROW-3912",
+      "id": "ID-ROW-3903",
       "name": "Miracles Happen Online Group",
       "formatTags": [
         "Basic Text Study",
@@ -78926,7 +78905,7 @@
       "city": "Buffalo"
     },
     {
-      "id": "ID-ROW-4323",
+      "id": "ID-ROW-4313",
       "name": "NA in PJ's Group",
       "formatTags": [
         "Discussion",
@@ -79057,7 +79036,7 @@
       "city": "Mesa"
     },
     {
-      "id": "ID-ROW-5380",
+      "id": "ID-ROW-5376",
       "name": "Recovery is Possible Group",
       "formatTags": [
         "Format Varies"
@@ -79140,7 +79119,7 @@
       "city": "Grants Pass"
     },
     {
-      "id": "ID-ROW-5644",
+      "id": "ID-ROW-5641",
       "name": "Saturday at Swatara Group",
       "formatTags": [
         "Discussion"
@@ -79315,7 +79294,7 @@
       "city": "Seattle"
     },
     {
-      "id": "ID-ROW-5689",
+      "id": "ID-ROW-5686",
       "name": "Saturday Speaker Group",
       "formatTags": [
         "Speaker/Discussion"
@@ -79487,7 +79466,7 @@
       "city": "Monroe"
     },
     {
-      "id": "ID-ROW-6958",
+      "id": "ID-ROW-6955",
       "name": "Where You Are At Group",
       "formatTags": [
         "Step Study"
@@ -79572,7 +79551,7 @@
       "city": "Madison"
     },
     {
-      "id": "ID-ROW-7118",
+      "id": "ID-ROW-7115",
       "name": "Yellow Submarine Group",
       "formatTags": [
         "Topic"
@@ -79639,7 +79618,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-6913",
+      "id": "ID-ROW-6910",
       "name": "We Overcome Group",
       "formatTags": [],
       "closed": "Open",
@@ -79786,7 +79765,7 @@
       "city": "Toms River"
     },
     {
-      "id": "ID-ROW-2711",
+      "id": "ID-ROW-2712",
       "name": "Grupo Vivir Limpios",
       "formatTags": [
         "Hybrid Meeting",
@@ -79831,7 +79810,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3262",
+      "id": "ID-ROW-3256",
       "name": "Just For Today Meeting",
       "formatTags": [],
       "closed": "Open",
@@ -79850,7 +79829,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3369",
+      "id": "ID-ROW-3363",
       "name": "Keep It Simple (Oxon Hill) Group",
       "formatTags": [
         "Format Varies",
@@ -79932,7 +79911,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4641",
+      "id": "ID-ROW-4631",
       "name": "No Matter What/Intimate Connection Group",
       "formatTags": [],
       "closed": "Open",
@@ -80033,7 +80012,7 @@
       "city": "Vidalia"
     },
     {
-      "id": "ID-ROW-6515",
+      "id": "ID-ROW-6512",
       "name": "Transformative Recovery Group",
       "formatTags": [
         "Format Varies",
@@ -80056,7 +80035,7 @@
       "city": "Chicago"
     },
     {
-      "id": "ID-ROW-6559",
+      "id": "ID-ROW-6556",
       "name": "Twelve Steps to Freedom Group",
       "formatTags": [
         "Basic Text Study",
@@ -80123,7 +80102,7 @@
       "city": "Westbury"
     },
     {
-      "id": "ID-ROW-7169",
+      "id": "ID-ROW-7166",
       "name": "Zoom Miracles Group",
       "formatTags": [],
       "closed": "Closed",
@@ -80503,7 +80482,7 @@
       "city": "Portland"
     },
     {
-      "id": "ID-ROW-2983",
+      "id": "ID-ROW-2977",
       "name": "I Can't We Can Group",
       "formatTags": [
         "Discussion",
@@ -80570,7 +80549,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-3826",
+      "id": "ID-ROW-3817",
       "name": "Message in the Music Group",
       "formatTags": [
         "Format Varies"
@@ -80658,7 +80637,7 @@
       "city": "Tampa"
     },
     {
-      "id": "ID-ROW-4662",
+      "id": "ID-ROW-4652",
       "name": "No Matter What Group",
       "formatTags": [
         "Newcomer"
@@ -80679,7 +80658,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-4682",
+      "id": "ID-ROW-4672",
       "name": "No Matter What Online Group",
       "formatTags": [],
       "closed": "Closed",
@@ -80982,7 +80961,7 @@
       "city": "Baltimore"
     },
     {
-      "id": "ID-ROW-6385",
+      "id": "ID-ROW-6382",
       "name": "There Seems To Be This Alternative Group",
       "formatTags": [
         "Topic"
@@ -81003,7 +80982,7 @@
       "city": "Tyler"
     },
     {
-      "id": "ID-ROW-3007",
+      "id": "ID-ROW-3001",
       "name": "In Spirit",
       "formatTags": [
         "Literature Study"
@@ -81024,7 +81003,7 @@
       "city": "Los Angeles"
     },
     {
-      "id": "ID-ROW-4359",
+      "id": "ID-ROW-4349",
       "name": "NA New Way Of Life (NANWOL) Group",
       "formatTags": [
         "Newcomer",
@@ -81135,7 +81114,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3887",
+      "id": "ID-ROW-3878",
       "name": "Miracle of Women Online Meeting",
       "formatTags": [
         "Discussion",
@@ -81158,7 +81137,7 @@
       "city": "Washington"
     },
     {
-      "id": "ID-ROW-4101",
+      "id": "ID-ROW-4091",
       "name": "Musical Miracles Group",
       "formatTags": [
         "Basic Text Study",
@@ -81223,7 +81202,7 @@
       "city": "Sarasota"
     },
     {
-      "id": "ID-ROW-4792",
+      "id": "ID-ROW-4782",
       "name": "Nothin Changes if Nothin Changes Group",
       "formatTags": [
         "Basic Text Study",
@@ -81311,7 +81290,7 @@
       "city": "Huntsville"
     },
     {
-      "id": "ID-ROW-5277",
+      "id": "ID-ROW-5273",
       "name": "Recovery @ 9pm Group",
       "formatTags": [
         "Living Clean Study"
@@ -81332,7 +81311,7 @@
       "city": "Camden"
     },
     {
-      "id": "ID-ROW-5311",
+      "id": "ID-ROW-5307",
       "name": "Recovery After Dark Group",
       "formatTags": [],
       "closed": "Closed",
@@ -81351,7 +81330,7 @@
       "city": "New York"
     },
     {
-      "id": "ID-ROW-5392",
+      "id": "ID-ROW-5388",
       "name": "Recovery Mamas Group",
       "formatTags": [
         "LGBTQ+",
@@ -81602,7 +81581,7 @@
       "city": "Oklahoma City"
     },
     {
-      "id": "ID-ROW-4766",
+      "id": "ID-ROW-4759",
       "name": "Northside Group",
       "formatTags": [],
       "closed": "Open",
@@ -81621,7 +81600,7 @@
       "city": "Dallas"
     },
     {
-      "id": "ID-ROW-7138",
+      "id": "ID-ROW-7135",
       "name": "You Are Worth It Group",
       "formatTags": [
         "Discussion"
@@ -81642,7 +81621,7 @@
       "city": ""
     },
     {
-      "id": "ID-ROW-3509",
+      "id": "ID-ROW-3503",
       "name": "Let Go and Let G.O.D. Group",
       "formatTags": [
         "Basic Text Study",
