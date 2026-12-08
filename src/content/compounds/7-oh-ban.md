@@ -2,11 +2,11 @@
 title: "The Federal 7-OH Ban: Dates and Scope"
 description: "Effective December 9, 2026, 7-OH and pseudo above a combined threshold are federal Schedule I substances. MGM-15 and MGM-16 remain Schedule I."
 category: "compounds"
-last_updated: "2026-12-05"
+last_updated: "2026-12-07"
 sort: 0
 ---
 
-> **Last verified against primary sources on December 5, 2026.** This page
+> **Last verified against primary sources on December 7, 2026.** This page
 > tracks published Federal Register orders and filings on public inspection.
 
 ## Status: Schedule I effective December 9, 2026
@@ -37,7 +37,7 @@ DEA issued four coordinated filings for **December 9, 2026**:
 | **November 13, 2026** | The 30-day waiting period ended. |
 | **December 4, 2026** | DEA filed the 7-OH/pseudo temporary scheduling order (`2026-24914`), the standalone MGM-15/MGM-16 order (`2026-24915`), and withdrawals of the July 6 notice (`2026-24913`) and August 26 combined order (`2026-24916`) on public inspection. |
 | **December 9, 2026** | Publication and effective date for the 7-OH/pseudo Schedule I order (running through December 9, 2028) and the three companion filings. |
-| **December 5, 2026** | Latest check against the Federal Register and public inspection: all December 9 orders and withdrawals reviewed, with no additional filings posted. |
+| **December 7, 2026** | Latest check against the Federal Register and public inspection: all December 9 orders and withdrawals reviewed, with no additional filings posted. |
 
 </div>
 
@@ -193,7 +193,7 @@ of the Assistant Secretary for Health ran a
 (Docket **HHS-OASH-2026-0232**) on the original threshold and
 [extended the period on August 26](https://www.federalregister.gov/documents/2026/08/26/2026-17409/hydroxymitragynine-above-a-specified-threshold-in-schedule-i-extension-of-comment-period).
 
-As of December 5,
+As of December 7,
 [the docket](https://www.regulations.gov/docket/HHS-OASH-2026-0232)
 showed 30,346 comments posted.
 
